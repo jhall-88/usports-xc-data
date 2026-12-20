@@ -1,0 +1,513 @@
+team_raw,how,n_rows
+Unattached,nonus,441
+Whitworth,none,151
+Western Washington,none,133
+Dordt,none,131
+Whitman,none,126
+Central Washington,none,107
+Minnesota-Duluth,none,106
+Club Northwest,none,101
+Minnesota Running Club,none,101
+Northern Michigan,none,96
+Indiana Wesleyan,none,94
+Michigan Tech,none,92
+Wisconsin Track Club,none,90
+Pacific (Ore.),none,88
+Simon Fraser,none,84
+Minn State Mankato,none,83
+Northwest U.,none,82
+Minot State,none,78
+Minnesota- Duluth,none,78
+Puget Sound,none,76
+Central Missouri,none,73
+Seattle Pacific,none,70
+Winona State,none,69
+Concordia Nebraska,none,68
+Pacific Lutheran,none,68
+Lewis & Clark,none,65
+St Cloud State,none,64
+Regina,proposed,61
+University of Mary,none,60
+Northern State,none,60
+Jamestown,none,59
+Green River,none,57
+Corban,none,57
+Pacific Luthera,none,56
+Linfield,none,55
+George Fox,none,55
+Minnesota,none,53
+Alaska Anchorage,none,52
+Wis.-La Crosse,none,52
+Everett CC,none,51
+Southwest Baptist,none,49
+UO Running Cl,none,49
+Central College,none,49
+Eastern Oregon,none,48
+Sioux Falls,none,47
+North Iowa Area CC,none,47
+Gonzaga,none,47
+Minnesota State,none,47
+St. Scholastica,none,47
+Dakota State,none,46
+St. Benedict,none,45
+Treasure Valley,none,44
+Portland,none,43
+Western Washington Univ,none,40
+Viterbo,none,40
+Northwest Chris,none,40
+Black Hills State,none,39
+Western Orego,none,39
+Gonzaga University,none,38
+Augustana (SD),none,38
+Minnesota RunningClub,none,38
+Saint Martin's,none,37
+University of,ambiguous,37
+South Dakota St.,none,37
+South Dakota Mines,none,37
+Seattle U.,none,36
+Grand View,none,35
+Humboldt State,none,35
+Willamette,none,35
+UC Santa Barbara,none,35
+Bemidji State,none,34
+U-Mary,none,34
+Portland State,none,34
+Vancouver Thu,proposed,34
+Nebraska- Kearney,none,33
+Lane CC,none,33
+Northwestern (Iowa),none,33
+St. Martin's,none,32
+Morningside College,none,31
+U C San Diego,none,31
+Cal Poly,none,31
+Oregon Tech,none,31
+Spokane CC,none,31
+Huntington,none,29
+Concordia (Ore.,none,29
+Iowa State Running Cl,none,28
+Concordia-Moorhead,none,28
+Western Wash,none,27
+Clackamas CC,none,27
+ISU Run Club,none,27
+Concordia-St. Paul,none,27
+Azusa Pacific,none,26
+NWest Missouri State,none,26
+Arizona State,none,26
+Multnomah,none,26
+Iowa Central,none,25
+Alaska Fairbanks,none,25
+Upper Iowa,none,25
+UW-Parkside,none,24
+Boise State,none,24
+Lewis-Clark State,none,24
+Buena Vista,none,24
+Pittsburg State,none,23
+Seattle Runn,none,23
+MSU-Moorhead,none,23
+Valley City State,none,22
+Morningside,none,22
+Clark College,none,22
+SW Oregon CC,none,22
+Unattached Briti,none,22
+St. Norbert,none,22
+Univ Victoria BC,proposed,21
+Univ Alaska Anchorage,none,21
+Northwest,none,21
+Iowa,none,21
+Drake,none,21
+Olivet Nazarene,none,21
+Wis.-Parkside,none,21
+North Dakota State,none,21
+Central Washington Univ,none,20
+Univ British Columbia,proposed,20
+Iowa State,none,20
+North Dakota,none,20
+Concordia (Neb.),none,20
+U of R,proposed,20
+RDC,none,20
+New Mexico St.,none,20
+Biola,none,20
+Saint Martins,none,20
+Ucla,none,20
+Montana,none,19
+Club Northwest A,none,19
+Truman State,none,19
+MSU-Billings,none,19
+Augustana (S.D.),none,19
+Warner Pacific,none,19
+Mt. SAC,none,19
+Adams State,none,19
+CBU,unsafe,19
+UBC Thunderbi,proposed,19
+Concordia St Paul,none,18
+Club Northwest WA,none,18
+Duke,none,18
+Dickinson State,none,18
+Graceland University,none,18
+Great Falls,none,18
+Claremont-Mu,none,18
+Olympic College,none,18
+Lewis-Clark St.,none,17
+Simon Fraser Univ BC,none,17
+Benedictine (Kan.),none,17
+Central Washin,none,17
+UC Santa Cruz,none,17
+URC,none,16
+Eastern Wash,none,16
+Saint Martin's Univ WA,none,16
+Rogers State,none,16
+U of S,proposed,16
+Fresno Pacific,none,16
+Southern Utah,none,16
+San Diego,none,16
+Mile One Running,none,15
+Washington St.,none,15
+Spokane Cc,none,15
+Western Oregon,none,15
+Southwest Minn State,none,15
+Run N Fun,none,15
+CUE,none,15
+Stanford,none,15
+San Jose St.,none,15
+Seattle Running,none,15
+Northern Iowa,none,15
+Ocean Athletics,none,14
+Unattached/Gonzaga X,none,14
+South Dakota,none,14
+Alaska Fairb,none,14
+Green River CC,none,14
+Fort Lewis,none,14
+Mt. Sac,none,14
+Utsa,none,14
+Cal St. Mont,none,14
+Minnesota-Crookston,none,14
+North Central (Minn.),none,14
+Flathead Val. CC,none,13
+Jamestown College,none,13
+Eastern Washington,none,13
+South Dakota State,none,13
+Central Michigan,none,13
+UW-Stout,none,13
+Grant McEwan,none,13
+San Francisco State,none,13
+Truman,none,13
+open,nonus,13
+Hawaii Pacific,none,13
+Carroll,none,13
+Columbia,none,13
+San Francisco,none,13
+Bethany Lutheran,none,13
+Edmonds College,none,13
+TBIR,none,13
+CC of Spokane,none,12
+Toledo,none,12
+Queen City,none,12
+Academy of Art,none,12
+North Carolina,none,12
+Us Naval Academy,none,12
+Kansas,none,12
+Idaho,none,12
+Wayne State,none,12
+College of St Mary,none,12
+RRAC,none,12
+Wayne St. (Neb.),none,12
+Alaska Fairban,none,12
+Providence (Gr,none,12
+LA Harbor,none,12
+Calvin,none,12
+Wash. State,none,11
+Excel Athletica,none,11
+Trinity Western Univ BC,proposed,11
+Michigan State,none,11
+Bison Track Club,none,11
+Colorado Springs,none,11
+U. of Victor,proposed,11
+Evergreen St,none,11
+Run n Fun,none,11
+GPRC,none,11
+LCK,none,11
+UAA,nonus,11
+Mt. Hood,none,11
+Mt. Hood CC,none,11
+Simpson (Cal.),none,11
+UC Riverside,none,11
+St. Cloud State,none,11
+UNIVERSITY OF VICTORIA TR,none,10
+Bow Valley,none,10
+Utah Valley,none,10
+Minn State Moorhead,none,10
+Club Northwe,none,10
+Seattle Paci,none,10
+Olympic Coll,none,10
+Evergreen St.,none,10
+Club Northwest B,none,10
+UW-La Crosse,none,10
+Marquette RunningClub,none,10
+Northwood (Mich.),none,10
+U of Manitoba Gold,proposed,10
+Southeastern Oklahoma,none,10
+Penn State,none,9
+Colorado State,none,9
+Highline CC,none,9
+U of Manitoba Brown,proposed,9
+Soka,none,9
+Point Loma,none,9
+Lewis-Clark,none,9
+Washington,none,9
+San Bernardi,none,9
+Lansing CC,none,9
+Hawkeye CC,none,9
+Unattached British Columbia,none,8
+PRAIRIE INN HARRIERS RACI,none,8
+Long Beach State,none,8
+U of Washington,none,8
+Augustana (Sd),none,8
+Utah State,none,8
+Trinity Lutheran,none,8
+Skagit Valley,none,8
+Club Northwest C,none,8
+Bethel Indiana,none,8
+UofC,proposed,8
+Rogue Commu,none,8
+UMHB,none,8
+VFAC,none,8
+United Tribes TC,none,7
+Uof Sask Green,proposed,7
+Victoria,proposed,7
+Eastside Runners,none,7
+Club Northwest WA M50,none,7
+U.McGilI,proposed,7
+Arizona,none,7
+Butler,none,7
+Uw-Parkside,none,7
+Metro State,none,7
+Lake Superior,none,7
+Johnson County,none,7
+Weber State,none,7
+SAIT,none,7
+Colorado,none,7
+Pomona-Pitzer,none,7
+Oiselle Running,none,7
+UNA-Minnesota,none,7
+Pacific,none,7
+Michigan,none,7
+Dakota Wesleyan,none,7
+Una./Eastern Wa. X,none,6
+University of Idaho,none,6
+U of C Athletics,nonus,6
+Phoenix Striders,none,6
+Alberta Bears B,proposed,6
+Club Northwest WA M40,none,6
+California,none,6
+Kansas State,none,6
+North Iowa Area,none,6
+Minn State,none,6
+QC Striders,none,6
+Alberrta,none,6
+Dark Horse Internat,none,6
+MSU- Moorhead,none,6
+OC,none,6
+Hawaii,none,6
+UNA-Michigan,none,6
+Premature Ac,none,6
+Bellingham D,none,6
+VANCOUVER FALCONS ATHLETI,none,5
+Jaleta Pacers 1,none,5
+Una./CC of Spo. X,none,5
+Valley City SU,none,5
+U of Sask White,proposed,5
+Alberta Bears C,proposed,5
+Illinois State,none,5
+Georgia College,none,5
+Robert Morris,none,5
+Riversdale,none,5
+Huskie Bite,none,5
+UW- Parkside,none,5
+Killer Beez,none,5
+United Tribes Tech,none,5
+Upper Iowa University,none,5
+Open,nonus,5
+Hawaii-Hilo,none,5
+Una-Stanford,none,5
+Plu Alumni,none,5
+Queen City Striders,none,4
+Moose Jaw Intern,none,4
+Running Room,none,4
+Caltaf Athletic,none,4
+Victoria BC,proposed,4
+Seattle Running Club,none,4
+Vancouver T-Birds BC,none,4
+Bison Track &,none,4
+STFC,none,4
+Huskie Bark,none,4
+Lewis,none,4
+The Killer Beez,none,4
+Umpqua CC,none,4
+Strava TC,none,4
+UNA-South Dakota St.,none,4
+Vancouver Falc,none,4
+Windsor,proposed,4
+Pierce College,none,4
+Valley Royals Track & Field,none,3
+POINT GREY TRACK & FIELD,none,3
+Bison Track,none,3
+Excel Athletika,none,3
+Riversdale Athle,none,3
+Saskatoon T&F,none,3
+Edmonton Thunder,none,3
+Iowa State Run,none,3
+Graceland,none,3
+Spirit of Or,none,3
+WOA-Rad,none,3
+Mile2Marathon,none,3
+Kajaks Track &,none,3
+Eastern Michigan,none,3
+Hillsdale,none,3
+Wwu Alumni,none,3
+Coquitlam Cheetahs,none,2
+ROADS & RUNNERS RACING,none,2
+YLTC,none,2
+RS Unattached,none,2
+unattatched,none,2
+TURC,none,2
+St. Albert Track,none,2
+Yorkton Legion,none,2
+Saskatoon Track,none,2
+Moose Jaw,none,2
+Univ Alaska Fairbanks,none,2
+Eastside Runners WA,none,2
+CSL-CSLR,none,2
+Bison Track & Field,none,2
+Central Athletics,none,2
+Augustana,none,2
+Belmont Abbey,none,2
+Tacoma City,none,2
+Indiana,none,2
+UNA- Augustana (S.D.),none,2
+UNATTACHED,nonus,2
+UNA-Northern State,none,2
+UNA-Augustana (S.D.),none,2
+QCST,none,2
+Bison Athletics,none,2
+UCAC,nonus,2
+LAKE,none,2
+NB,none,2
+OPEN,nonus,2
+RIVA,none,2
+Pacific Track CI,none,2
+Victoria Endura,none,2
+Lions Gate Roa,none,2
+Prairie Inn Harri,none,2
+University of To,none,2
+Whatcom CC,none,2
+Pacific Nort,none,2
+LIONS GATE ROAD RUNNERS,none,2
+Walnut Grove Secondary School,none,1
+Vernon Amateur Athletics,none,1
+Kelowna Track & Field Club,none,1
+PEGGY ELIZABETHOcean Athletics,none,1
+Golden Ears Athletics,none,1
+Kamloops Track & Field Club,none,1
+Unattached BC,none,1
+Brookswood,none,1
+Oceanside Running Club,none,1
+Nike PGTF Club,none,1
+Running Room Athletic Club,none,1
+Kajaks Track & Field Club,none,1
+SA Tough,none,1
+RIV,none,1
+Una./Montana X,none,1
+Waldorf TC,none,1
+TC Running,none,1
+U of A Alumni,none,1
+Calgary Roadrunners,none,1
+Unity HS,none,1
+Lanigan HS,none,1
+Valley Royals BC,none,1
+Bailey,none,1
+Seattle Running Club WA,none,1
+Golden Gate,none,1
+U.McGill,proposed,1
+Idaho State,none,1
+Elmwood High,none,1
+Stride Ahead,none,1
+St.John's High,none,1
+Yellow Snow TC,none,1
+Iowa State c,none,1
+Concordia,unsafe,1
+QC Stride4rs,none,1
+NBLT,none,1
+Tisdale,none,1
+Yorkton,none,1
+Marauders,none,1
+Hershey Harr,none,1
+U of C Athletic,nonus,1
+UAAC,none,1
+Bowerman AC,none,1
+Crosse,none,1
+UW-La Crosse Pittsburg,none,1
+State San Francisco State,none,1
+Manitoba Pittsburg,none,1
+Azusa Pacific North Iowa,none,1
+Area CC Dordt,none,1
+Michigan Tech Olivet,none,1
+Nazarene Central Missouri,none,1
+Azusa Pacific Southwest,none,1
+Baptist University of Mary,none,1
+Francisco State,none,1
+Paul Dordt,none,1
+Southwest Baptist Jamestown,none,1
+Bison Track Club Lewis,none,1
+Dordt Southwest,none,1
+Minn State Wisconsin Track Club,none,1
+Black Hills,none,1
+State,none,1
+Saskatoon Track & Field,none,1
+UNA- Southwest Baptist,none,1
+Mac-Groveland Track Club,none,1
+Wisconsin,none,1
+UNA-Lakehead University,none,1
+Northwestern,none,1
+UNA- Minnesota- Morris,none,1
+Running Club,none,1
+(Kan.),none,1
+Bison Track & Field Club,none,1
+UNA-Minnesota State,none,1
+Third Wave Triathlon,none,1
+CITC,none,1
+CPS,none,1
+Ultimook Track,none,1
+Multnomah Uni,none,1
+Hoka Aggies,none,1
+Valor TC,none,1
+Cal Poly Dis,none,1
+Wolfpack Run,none,1
+Syria National,none,1
+LWTF - London,none,1
+West Vancouve,none,1
+NorWesters Tra,none,1
+Athletics Yukon,none,1
+Fraser Street R,none,1
+Sea to Sky Athl,none,1
+Unattached Briti (38),none,1
+Greyhounds Ma,none,1
+Royal City Trac,none,1
+JL Crowe Seco,none,1
+Kootenay Chao,none,1
+CALGARY SPA,none,1
+Penticton Track,none,1
+Victoria Speed,none,1
+Coquitlam Che,none,1
+Valley Royals T,none,1
+RunGR Elite,none,1
+UNA-Calvin,none,1
+Lincoln Running Company,none,1
+Oiselle Runn,none,1
+Unattached-M,none,1
+Red River Nordic,none,1
+Roadkill Run,none,1
+UNIVERSAL ATHLETICS,none,1
+KAJAKS,none,1
+UBC0,proposed,1
+GREYHOUNDS,none,1
+RUNNIN' OFF THE TORTILLAS,none,1

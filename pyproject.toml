@@ -1,0 +1,19 @@
+[project]
+name = "xc-data"
+version = "2026.1"
+description = "U SPORTS cross-country results 2010-2026: parsed from public result files, linked and merged into one dataset"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+# Exact versions: the parsers' output depends on the PDF libraries, so the build is only reproducible with these.
+dependencies = ["pandas==3.1.1", "numpy==2.5.5", "pdfplumber==0.11.11", "pdfminer.six==20260107", "pypdfium2==5.15.2",
+                "pillow==13.0.0", "beautifulsoup4==4.15.0", "lxml==6.2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.setuptools.packages.find]
+include = ["xc_data*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

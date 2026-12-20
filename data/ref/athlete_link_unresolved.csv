@@ -1,0 +1,6 @@
+sex,athlete_ids,seasons,team,reason,scope
+M,M:ikram-shoamir | M:ikram-sohanir | M:ikram-shohaib | M:ikram-sohaib | M:ikram-so,2010-2012,WLAU,"Two Laurier brothers, Shoaib/Shohaib and Sohaib/Soaib Ikram, race together 2010-11. The 2010 CIS file has 'Shoamir' (88th) and 'Sohanir' (92nd), and 2012 has 'So Ikram'; which brother each one is can't be told from the names",dev
+M,M:maclennan-julian | M:maclean-jullian,2010,STFX,"Julian MacLennan (AUS 8th) and Jullian MacLean (Moncton, UNB Open, CIS 112th), StFX 2010, never in one race. MacLean and MacLennan are both real surnames, so the spelling alone doesn't settle it",dev
+F,F:stpierre-pamelaann | F:x:stpierre-pamela,2013,LAVA,"Pamela-Ann St-Pierre (Laval 2013) vs Pamela St-Pierre at the 2013 McGill Open listed for Gérald-Godin (a cégep): another team is listed, so not linked",dev
+M,M:comeau-aidan | M:comeau-aiden,2019,ALBE,"Aiden Comeau (Alberta, 2019 Sled Dog) vs Aidan Comeau (2019 Canada West champs, no team listed): one letter apart and the champs row has no team, so nothing but the name links them",dev
+F,F:vanderberg-kate | F:vanderberg-katya,2022,UBCO,"Kate vs Katya Vander Berg, UBC Okanagan 2022, one race each: Kate may be short for Katya, or they may be sisters",test

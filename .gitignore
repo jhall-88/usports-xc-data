@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Raw result files: kept locally, listed with checksums in sources/raw_manifest.csv
+data/raw/
+
+# Everything the pipeline generates on the way to dataset/
+data/interim/*
+!data/interim/merged/
+data/interim/merged/*
+!data/interim/merged/review_decisions.json
+data/meets/races_parts/*
+!data/meets/races_parts/gapfill.csv
+data/meets/races*.csv
+data/meets/meets_2010_*.csv
+data/meets/*_REPORT.md
+data/meets/team_alias_audit.md
+data/meets/parse_log_*.md
+data/meets/team_gaps_*.csv
+data/meets/needs_ocr_*.csv
+data/staging/*/results_parts/
+data/staging/*/races.csv
+data/test_seasons/*/results_parts/
+data/test_seasons/*/races.csv
+
+# The compiled macOS OCR helper (build it from xc_data/ocr/pdf_ocr.swift)
+xc_data/ocr/pdf_ocr
+xc_data.egg-info/
+!data/meets/races_stub.csv
+data/staging/*/PARSE_LOG.md
+data/test_seasons/*/PARSE_LOG.md

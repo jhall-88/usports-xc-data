@@ -1,0 +1,9 @@
+sex,name_keys,season_from,season_to,team_code,team_raw_regex,athlete_id,reason
+M,zachariedube|zacharydube,2021,2023,UQTR,,M:dube-zachary,"Zacharie/Zachary Dubé, UQTR: same runner, first name spelt two ways (2023 RSEQ champs vs Rouge et Or 2023)"
+M,christanbarida|christianbarida,2022,2023,,,M:barida-christian,"Christan (typo) / Christian Barida: TMU at 2022 OUA champs, same runner as BARIDA, christian (no team listed)"
+M,wicox|willcox,2021,2023,DALH,,M:cox-will,"'Wi11 Cox' (digits for letters) is Will Cox, Dalhousie"
+F,savastefanivichtho|avastefanivichtho|avastefanovichtho|avastefanovichthomson|avastefvanovichth,2021,2023,ACAD,,F:stefanovichthomson-ava,"Ava Stefanovich-Thomson, Acadia: surname cut and misspelt across files ('S Ava Stefanivich-Tho', 'Stefvanovichth')"
+M,tadiwanashewhingwi|tadiwanashewhingwiri,2023,2023,STMA,,M:whingwiri-tadiwanashe,"Tadiwanashe Whingwiri, Saint Mary's 2023 (surname cut to 'Whingwi')"
+M,mitchdelange|mitchelldelange,2021,2023,,,M:delange-mitchell,"Mitchell Delange (Queen's 2017-19) = Mitch De Lange (Western 2021-22) = 'De Lange, Mitch' Unattached British Columbia at the 2023 BC champs: one runner (confirmed as the same runner; living in BC since). Surname spacing and short first name split him in three"
+M,joshuakozelj|joshkozelj,2021,2023,,,M:kozelj-josh,"Joshua Kozelj (Victoria 2016-19, UBC 2021): his 2022 TWU Open row (Vancouver Thunderbirds, a club) and 2023 BC champs row (Unattached British Columbia) are the same runner. Non-U SPORTS rows"
+M,simonberube,2021,2022,UQTR,,M:berube-simon@2021UQTR,"Simon Bérubé, UQTR 2021-22: split from Simon Berube (Manitoba 2016-19). In 2021-22 the Manitoba-side rows (Bisons time trial, Sled Dog Open) and the UQTR rows fall days apart in Sept-Oct, so they are two runners. The Manitoba id keeps its own rows"

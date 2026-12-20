@@ -1,0 +1,53 @@
+host,policy,reason,n_race_copies,parts,obtained
+athletic.net,manual_only,JavaScript app,2,manual_r2,manual_save
+athleticlive.com,manual_only,JavaScript app,0,,
+athleticsmanitoba.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",19,gapfill_cw|test_2024_2026,script
+athleticsontario.ca,manual_only,406 to scripts,0,,
+athletisme-quebec.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",8,pdfA|test_2021_2023,script
+bcathletics.org,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",4,gapfill_cw,script
+bearsandpandas.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,test_2024_2026,script
+cloudfront.net,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",44,gapfill_cw|test_2024_2026,script
+dirtyfeet.ca,manual_only,403 to scripts,0,,
+dreamhosters.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,test_2024_2026,script
+gobisons.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",11,test_2021_2023|test_2024_2026,script
+gocugo.com,manual_only,403 to scripts,0,,
+godinos.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",12,gapfill_cw|test_2024_2026,script
+gogaelsgo.com,manual_only,403 to scripts,0,,
+goheat.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,test_2021_2023,script
+golancers.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",10,test_2021_2023|test_2024_2026,script
+itsyourrace.com,manual_only,403 to scripts,0,,
+leonetiming.com,manual_only,JavaScript app,8,manual_r2,manual_save
+mcgillathletics.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",8,test_2024_2026,script|script+ocr
+milesplit.com,manual_only,403 to scripts,0,,
+oceanathletics.club,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",4,gapfill_cw,script+ocr
+prestosports.com,manual_only,403 to scripts,0,,
+psbin.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",4,gapfill_cw,script
+pttiming.com,manual_only,JavaScript app,0,,
+racedaytiming.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",38,gapfill_cw|html|test_2021_2023,script
+raceresult.com,manual_only,JavaScript app,0,,
+raceroster.com,manual_only,JavaScript app,0,,
+rseq-stats.ca,direct_file_only,directory pages 403; files by direct URL only,10,backfill|test_2021_2023,script
+rtspt.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,gapfill_cw,script
+runhigh.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",11,html|pdfB,script
+runnerspace.com,manual_only,saved by hand,2,manual_r2,manual_save
+runsignup.com,manual_only,"400 to a plain request; the 2019 pages were saved by hand (both races, every row)",2,gapfill,manual_save
+speedrivertiming.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",14,html,script
+sportetudiant-stats.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",4,gapfill,manual_save|script
+sportmadesimple.com,manual_only,465 to scripts (2014-19 pages were cached before the block was seen),5,html,script
+sportstats.ca,manual_only,JavaScript app,0,,
+sportstats.one,manual_only,403 to scripts (see docs/data_ethics.md),0,,
+startlinetiming.com,manual_only,403 to scripts,0,,
+swanracing.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",6,test_2021_2023,script
+tfmeetpro.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",5,html,script
+tfrrs.org,manual_only,403 to scripts,8,manual_r2,manual_save
+trackie.com,direct_file_only,"Trackie season lists and meet pages: registry only, no crawler ships. Result files on files.trackie.com are fetched by direct URL.",758,backfill|gapfill_cw|html|ocr|pdfA|pdfB|test_2021_2023|test_2024_2026,inline_trackie|script|script+ocr
+truenorthtiming.com,manual_only,JavaScript app,0,,
+ulaval.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,test_2024_2026,script
+usask.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,test_2024_2026,script
+usports.ca,manual_only,403 to scripts,0,,
+varsityblues.ca,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",4,test_2024_2026,script
+web.archive.org,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",14,gapfill_cw,wayback
+webscorer.com,manual_only,403 to scripts,0,,
+windsortiming.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",2,html,script
+world-track.org,manual_only,403 to scripts,0,,
+wwuvikings.com,scripted,"public files by direct URL; cache-first, ~1 request/s, honest User-Agent",4,test_2024_2026,script

@@ -1,0 +1,13 @@
+race_pattern,alias_normalised,team_code,note
+2014-st-lawrence-college-invitational-,QUEEN S EXH,QUEE,"OCAA college meet (race_id -col, so the collegial rule zeroes it); Queen's exhibition squad; 16 of 17 names are QUEE elsewhere"
+2014-st-lawrence-college-invitational-,RMC EXH,RMC,"OCAA college meet; RMC exhibition squad; 12 of 14 names are RMC elsewhere"
+2015-saint-lawrence-college-invitational-,U OF OTTAWA,OTTA,"OCAA college meet; 26 of 44 names are OTTA elsewhere"
+2015-saint-lawrence-college-invitational-,CARLETON UNIVERSITY,CARL,"OCAA college meet; 7 of 11 names are CARL elsewhere"
+2016-sault-college-invitational-,ALGOMA U,ALGO,"OCAA college meet; Algoma counts under the edge-team rule"
+2015-running-room-grand-prix-,UOFA,ALBE,"ACAC-hosted meet with a meet-wide non-U SPORTS override in src/teams.py (for the college codes STMU/LAKE/LETH/CUE); UOFA = University of Alberta, 22 of 22 names are ALBE elsewhere"
+2015-running-room-grand-prix-,GMU,MACE,"same meet; GMU = Grant MacEwan University (Canada West from 2014); 11 of 11 names are MACE elsewhere"
+2011-cougar-trot-x-country-,URC,REGI,"Regina's own meet; no other Regina entry in the race (University of Alberta, Saskatchewan, clubs); 12 of 14 names are REGI elsewhere"
+2014-don-mills-invitational-,LANCERS,WIND,"Don Mills prints mascots only (src/teams.py maps the others); Lancers = Windsor"
+2018-sherbrooke-xc-open-,U DE M,UdeM,"Quebec meet, so 'U de M' is Montreal, not Moncton; 4 of 4 names are UdeM elsewhere"
+2019-invitation-vert-or-,SEPH MCGILL UNIV,MCGI,"'(Seph) McGill (univ.)': the runner's nickname spilled into the team column; McGill (univ.) = MCGI"
+20,U OF C ATHLE,,"University of Calgary athletics club, not the Dinos: none of the 9 runners at the 2014/2016 Stewart Cups was on Calgary's varsity roster that season (alumni such as Pyke, Kanuka, Macarthur, or other schools' runners). Overrides the src/teams.py Stewart Cup rule; blank team_code = non-U SPORTS"

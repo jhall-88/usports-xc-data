@@ -1,0 +1,217 @@
+{
+ "2010-bc-cross-country-championships": [
+  "race dropped (not selected by meet config): 'Race 1        Masters Women 8000 Metre Run CC      10:45' 22 rows",
+  "race dropped (not selected by meet config): 'Race 1        Masters Men 8000 Metre Run CC        10:45' 100 rows",
+  "race dropped (not selected by meet config): 'Race 2        2001 Girls 1500 Metre Run CC         11:44' 31 rows",
+  "race dropped (not selected by meet config): 'Race 2        2001 Boys 1500 Metre Run CC          11:44' 17 rows",
+  "race dropped (not selected by meet config): 'Race 3        2000  Girls 2000 Metre Run CC        12:01' 18 rows",
+  "race dropped (not selected by meet config): 'Race 3        2000 Boys 2000 Metre Run CC          12:01' 16 rows",
+  "race dropped (not selected by meet config): 'Race 4        1999 Girls 2000 Metre Run CC         12:16' 25 rows",
+  "race dropped (not selected by meet config): 'Race 4        1999 Boys 2000 Metre Run CC          12:16' 17 rows",
+  "race dropped (not selected by meet config): 'Race 5        1998 Girls 2000 Metre Run CC         12:30' 22 rows",
+  "race dropped (not selected by meet config): 'Race 5        1998 Boys 2000 Metre Run CC          12:30' 13 rows",
+  "race dropped (not selected by meet config): 'Race 6        1997 Girls 3000 Metre Run CC         12:45' 13 rows",
+  "race dropped (not selected by meet config): 'Race 6        1996 Girls 3000 Metre Run CC         12:45' 7 rows",
+  "race dropped (not selected by meet config): 'Race 6        1995 Girls 3000 Metre Run CC         12:45' 11 rows",
+  "race dropped (not selected by meet config): 'Race 7        1997 Boys  3000 Metre Run CC         13:05' 9 rows",
+  "race dropped (not selected by meet config): 'Race 7        1996 Boys  3000 Metre Run CC         13:05' 10 rows",
+  "race dropped (not selected by meet config): 'Race 7        1995 Boys  3000 Metre Run CC         13:05' 12 rows",
+  "race dropped (not selected by meet config): 'Race 8        Youth Women 4000 Metre Run CC        13:23' 16 rows",
+  "race dropped (not selected by meet config): 'Race 10       Youth  Men 5000 Metre Run CC         13:50' 11 rows"
+ ],
+ "2010-chris-mccubbins-age-group-xc-championship": [
+  "race dropped (not selected by meet config): 'Event 1 Women 2000 Meter Run CC PeeWee' 13 rows",
+  "race dropped (not selected by meet config): 'Event 2 Men 2000 Meter Run CC PeeWee' 13 rows",
+  "race dropped (not selected by meet config): 'Event 3 Women 2000 Meter Run CC Bantam' 7 rows",
+  "race dropped (not selected by meet config): 'Event 8 Men 5k Run CC Youth' 1 rows",
+  "race dropped (not selected by meet config): 'Results - Men | Event 4 Men 2000 Meter Run CC Bantam 1 Neufeld, Levi 9' 4 rows",
+  "race dropped (not selected by meet config): 'Event 12 Men 8k Run CC Masters' 10 rows"
+ ],
+ "2010-cougar-trot": [
+  "race dropped (not selected by meet config): 'Results - Women' 8 rows",
+  "race dropped (not selected by meet config): 'Girls 2000 Meter Run CC Bantam' 7 rows",
+  "race dropped (not selected by meet config): 'Girls 3k Run CC Midget' 14 rows",
+  "race dropped (not selected by meet config): 'Girls 4k Run CC Juvenile' 8 rows",
+  "race dropped (not selected by meet config): 'Results - Men' 6 rows",
+  "race dropped (not selected by meet config): 'Boys 2000 Meter Run CC Bantam' 6 rows",
+  "race dropped (not selected by meet config): 'Boys 3k Run CC Midget' 5 rows",
+  "race dropped (not selected by meet config): 'Boys 6k Run CC Juvenile' 7 rows",
+  "race dropped (not selected by meet config): 'Mixed 6k Run CC Masters' 5 rows"
+ ],
+ "2010-stewart-cup-alberta-provincial": [
+  "duplicate race dropped (same rows as an earlier list): 'Event 13 Women 5200 Meter Run CC Open'",
+  "duplicate race dropped (same rows as an earlier list): 'Event 14 Men 10k Run CC Open'",
+  "race dropped (not selected by meet config): 'Event 7 Girls 17 & Under 4k Run CC Youth' 25 rows",
+  "race dropped (not selected by meet config): 'Event 8 Boys 17 & Under 6k Run CC Youth' 27 rows",
+  "race dropped (not selected by meet config): 'Last Completed Event | Event 5 Girls 15 & Under 3200 Meter Run CC Midg' 27 rows",
+  "race dropped (not selected by meet config): 'Event 6 Boys 15 & Under 4k Run CC Midget' 34 rows",
+  "race dropped (not selected by meet config): 'Last Completed Event | Event 3 Girls 13 & Under 2000 Meter Run CC Bant' 24 rows",
+  "race dropped (not selected by meet config): 'Last Completed Event | Event 4 Boys 13 & Under 2000 Meter Run CC Banta' 25 rows",
+  "race dropped (not selected by meet config): 'Last Completed Event | Event 1 Girls 11 & Under 1700 Meter Run CC PeeW' 41 rows",
+  "race dropped (not selected by meet config): 'Last Completed Event | Event 2 Boys 11 & Under 1700 Meter Run CC PeeWe' 51 rows"
+ ],
+ "2010-uofs-open": [
+  "duplicate race dropped (same rows as an earlier list): 'Event 7 Women 4500 Meter Run CC University'",
+  "duplicate race dropped (same rows as an earlier list): 'Results - Women | Event 8 Men 7500 Meter Run CC University'"
+ ],
+ "2011-british-columbia-xc-champs": [
+  "not parsed: only the team-awards page survives (TeamAwards2011.html), no individual results"
+ ],
+ "2011-chris-mccubbins-age-group-xc-championship": [
+  "race dropped (not selected by meet config): 'Women 1000 Meter CC PeeWee' 25 rows",
+  "race dropped (not selected by meet config): 'Women 2000 Meter CC Bantam' 13 rows",
+  "race dropped (not selected by meet config): 'Women 3k CC Midget' 6 rows",
+  "race dropped (not selected by meet config): 'Men 2000 Meter CC PeeWee' 17 rows",
+  "race dropped (not selected by meet config): 'Men 2000 Meter CC Bantam' 9 rows",
+  "race dropped (not selected by meet config): 'Men 3k CC Midget' 4 rows",
+  "race dropped (not selected by meet config): 'Men 5k CC Youth' 4 rows",
+  "race dropped (not selected by meet config): 'Men 7500 Meter CC Masters' 6 rows"
+ ],
+ "2011-saskatchewan-age-class-championships": [
+  "not parsed: age-class sheet (Last / First / team / time, no place column, page per category); pre-2014 and only a few university runners: not parsed"
+ ],
+ "2011-university-of-british-columbia-open": [
+  "not parsed: original files are old BIFF .xls (UBCXCM.xls / UBCXCW.xls); the repo venv has no xlrd, so they are not read here (pre-2014, low priority)"
+ ],
+ "2012-chris-mccubbins-age-group-xc-championship": [
+  "race dropped (not selected by meet config): 'Women 2k CC PeeWee' 31 rows",
+  "race dropped (not selected by meet config): 'Women 3k CC Midget' 13 rows",
+  "race dropped (not selected by meet config): 'Men 2k CC PeeWee' 33 rows",
+  "race dropped (not selected by meet config): 'Men 3k CC Midget' 12 rows",
+  "race dropped (not selected by meet config): 'Men 5k CC Youth' 6 rows",
+  "race dropped (not selected by meet config): 'Men 7.5k Meter CC Masters' 4 rows"
+ ],
+ "2012-sask-provincial-xc-championship": [
+  "race dropped (not selected by meet config): 'Pee Wee Girls (2km)' 8 rows",
+  "race dropped (not selected by meet config): 'Pee Wee Boys (2km)' 7 rows",
+  "race dropped (not selected by meet config): 'Bantam Girls (2km)' 17 rows",
+  "race dropped (not selected by meet config): 'Bantam Boys (2km)' 11 rows",
+  "race dropped (not selected by meet config): 'Midget Women (3km)' 11 rows",
+  "race dropped (not selected by meet config): 'Midget Men (4km)' 13 rows",
+  "race dropped (not selected by meet config): 'Youth Women (4km)' 13 rows",
+  "race dropped (not selected by meet config): 'Masters Women (6km)' 2 rows",
+  "race dropped (not selected by meet config): 'Masters Men (6km)' 4 rows"
+ ],
+ "2012-st-martins-invite": [
+  "file not used: 1671_3691cea2.html"
+ ],
+ "2012-western-washington-classic": [
+  "file not used: 1675_83d2aee4.html"
+ ],
+ "2014-cougar-trot": [
+  "race dropped (not selected by meet config): 'Girls\\t2000\\tMeter\\tRun\\tCC\\tPee\\tWee' 28 rows",
+  "race dropped (not selected by meet config): '#2\\tBoys\\t2000\\tMeter\\tRun\\tCC\\tPee\\tWee' 16 rows",
+  "race dropped (not selected by meet config): '#3\\tGirls\\t2000\\tMeter\\tRun\\tCC\\tBantam' 12 rows",
+  "race dropped (not selected by meet config): '#4\\tBoys\\t2000\\tMeter\\tRun\\tCC\\tBantam' 12 rows",
+  "race dropped (not selected by meet config): '#7\\tGirls\\t3k\\tRun\\tCC\\tMidget' 18 rows",
+  "race dropped (not selected by meet config): '#8\\tBoys\\t3k\\tRun\\tCC\\tMidget' 13 rows",
+  "race dropped (not selected by meet config): '#9\\tGirls\\t3k\\tRun\\tCC\\tYouth' 8 rows",
+  "race dropped (not selected by meet config): '#10\\tWomen\\t4k\\tRun\\tCC\\tJunior' 4 rows",
+  "race dropped (not selected by meet config): '#11\\tBoys\\t4k\\tRun\\tCC\\tYouth' 7 rows",
+  "race dropped (not selected by meet config): '#14\\tMen\\t6k\\tRun\\tCC\\tMasters' 4 rows"
+ ],
+ "2014-saskatchewan-cross-country-provincials": [
+  "race dropped (not selected by meet config): 'PEE WEE FEMALE' 10 rows",
+  "race dropped (not selected by meet config): 'PEE WEE MALE' 6 rows",
+  "race dropped (not selected by meet config): 'BANTAM FEMALE' 15 rows",
+  "race dropped (not selected by meet config): 'BANTAM MALE' 12 rows",
+  "race dropped (not selected by meet config): 'MIDGET FEMALE' 14 rows",
+  "race dropped (not selected by meet config): 'MIDGET MALE' 18 rows",
+  "race dropped (not selected by meet config): 'YOUTH FEMALE' 9 rows",
+  "race dropped (not selected by meet config): 'YOUTH MALE' 11 rows",
+  "race dropped (not selected by meet config): 'MASTER MALE' 1 rows"
+ ],
+ "2015-chris-mccubbins-manitoba-cross-country-champs": [
+  "race dropped (not selected by meet config): 'Pee Wee Women 2km' 12 rows",
+  "race dropped (not selected by meet config): 'Pee Wee Men 2km' 7 rows",
+  "race dropped (not selected by meet config): 'Bantam Women 2km' 19 rows",
+  "race dropped (not selected by meet config): 'Bantam Men 2km' 16 rows",
+  "race dropped (not selected by meet config): 'Midget Women 3km' 6 rows",
+  "race dropped (not selected by meet config): 'Midget Men 3km' 8 rows",
+  "race dropped (not selected by meet config): 'Youth Women 3km' 10 rows",
+  "race dropped (not selected by meet config): 'Youth Men 5km' 7 rows",
+  "race dropped (not selected by meet config): 'Masters Men 7.5km' 9 rows"
+ ],
+ "2015-saskatchewan-age-class-championships": [
+  "race dropped (not selected by meet config): 'Pee Wee Girls' 8 rows",
+  "race dropped (not selected by meet config): 'Pee Wee Boys' 9 rows",
+  "race dropped (not selected by meet config): 'Bantam Girls' 6 rows",
+  "race dropped (not selected by meet config): 'Bantam Boys' 10 rows",
+  "race dropped (not selected by meet config): 'Midget Girls' 12 rows",
+  "race dropped (not selected by meet config): 'Midget Boys' 12 rows",
+  "race dropped (not selected by meet config): 'Youth Women' 10 rows",
+  "race dropped (not selected by meet config): 'Youth Men' 12 rows",
+  "race dropped (not selected by meet config): 'Master’s Women' 2 rows",
+  "race dropped (not selected by meet config): 'Master’s Men' 8 rows"
+ ],
+ "2016-northwest-inland-cross-country-classic": [
+  "not parsed: godinos copy is the same Non-NCAA races already parsed from Trackie (2016-northwest-inland-cross-country-classic-M/F: same 84/63 rows)"
+ ],
+ "2016-university-of-saskatchewan-open": [
+  "not parsed: already parsed from Trackie (2016-university-of-saskatchewan-open-M/F, full school names); the Huskies Hy-Tek copy is a cross-check only"
+ ],
+ "2017-northwest-inland-classic": [
+  "not parsed: godinos Non-D1 files are the same races already parsed (2017-northwest-inland-classic-M/F: same 139/129 rows)"
+ ],
+ "2017-u-of-s-sled-dog-open-cross-country": [
+  "file not used: sleddogxcountry.pdf"
+ ],
+ "2017-vancouver-spirit-run": [
+  "rdt: no races found in 6K_20_28Open_20Women_29_3d1df3eb.html"
+ ],
+ "2018-invitation-rouge-et-or": [
+  "file not used: xc--invitation-rouge-et-or--resultats-par-equipe-22-09-2018.pdf"
+ ],
+ "2018-northwest-inland-classic": [
+  "not parsed: same races as the existing Trackie copy (2018-northwest-inland-classic-M/F)"
+ ],
+ "2018-stanford-invitational": [
+  "file not used: 180929F013C.htm",
+  "file not used: 180929F014C.htm"
+ ],
+ "2019-sask-provincial-age-class-xc": [
+  "not parsed: age-class results with club printed before the name on wrapped lines; only ~4 university runners (junior/open); not parsed"
+ ],
+ "2021-bc-cross-country-championships": [
+  "race dropped (not selected by meet config): 'R4 - 6 km [F]' 8 rows",
+  "race dropped (not selected by meet config): 'R5 - 6 km [M]' 3 rows",
+  "file not used: 21-BCXC-Team_20Scoring.pdf"
+ ],
+ "2021-sask-provincial-age-class-xc": [
+  "not parsed: age-class results; only a couple of U of R Track Club runners; not parsed"
+ ],
+ "2021-vancouver-spirit-run": [
+  "race dropped (youth/junior/masters/collegial race): '6K (U20 Women) [F]' 6 rows"
+ ],
+ "2022-bc-cross-country-championships": [
+  "file not used: ResultsBCXC2022-Masters706KM.pdf"
+ ],
+ "2022-emu-fall-classic": [
+  "file not used: 2022_10_21_EMU_Fall_Classic_Women_s_Team.pdf"
+ ],
+ "2022-pacific-lutheran-invitational": [
+  "race dropped (not selected by meet config): '....Event 5 Men 8000 Meter Run | Event 5 Men 8000 Meter Run Varsity' 104 rows",
+  "race dropped (not selected by meet config): 'Event 5 Men 8000 Meter Run Junior Varsity' 104 rows",
+  "race dropped (not selected by meet config): 'Event 6 Women 6000 Meter Run Varsity' 91 rows",
+  "race dropped (not selected by meet config): 'Event 6 Women 6000 Meter Run Junior Varsity' 91 rows"
+ ],
+ "2022-sask-provincial-age-class-xc": [
+  "not parsed: age-class results; ~3 university runners in U20/open; not parsed"
+ ],
+ "2022-stewart-cup": [
+  "not parsed: Regina's copy adds only the Open 8k races (Events 15/16): club and alumni runners (U of C Athletics Club, Cochrane Endurance; birth years 1973-2004), no varsity entries; the Varsity races are already in the data from Trackie (2022-stewart-cup-M/F), so nothing new for U SPORTS"
+ ],
+ "2023-manitoba-championships": [
+  "race dropped (not selected by meet config): 'Women 2000 Meter Run CC U12' 5 rows",
+  "race dropped (not selected by meet config): 'Women 6k Run CC Masters' 1 rows",
+  "race dropped (not selected by meet config): 'Results - Women' 1 rows",
+  "race dropped (not selected by meet config): 'Women 8k Run CC Masters | Results - Women' 2 rows",
+  "race dropped (not selected by meet config): '5 Buzunis, Stella 11 Unattached-M 8:48.1 Men 2000 Meter Run CC U12 | 7' 4 rows",
+  "race dropped (not selected by meet config): 'Women 3k Run CC U16' 5 rows",
+  "race dropped (not selected by meet config): 'Women 5k Run CC U18' 10 rows",
+  "race dropped (not selected by meet config): 'Results - Men ... (Men 3k Run CC U16) 8 Flett, Gordon 60 Roadkill Run ' 4 rows",
+  "race dropped (not selected by meet config): 'Men 5k Run CC U18' 11 rows",
+  "race dropped (not selected by meet config): 'Men 6k Run CC Masters' 3 rows",
+  "race dropped (not selected by meet config): 'Men 8k Run CC Masters' 7 rows"
+ ]
+}

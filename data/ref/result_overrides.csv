@@ -1,0 +1,328 @@
+race_id,name_raw,field,new_value,reason
+2019-rseq-cross-country-champs-F,Jessy Lacourse,status,DNF,chip read after she stopped near the mat; official time is not a finish
+2019-rseq-cross-country-champs-F,Jessy Lacourse,time_s,,chip read after she stopped near the mat; official time is not a finish
+2019-rseq-cross-country-champs-F,Jessy Lacourse,place,,chip read after she stopped near the mat; official time is not a finish
+2010-28e-classique-de-cross-country-de-l-universite-de-moncton-M,"Doiron, Jean",first,Jean-Marc,"surname spilled into the team column ('Doiron, Jean' + team string); split back"
+2010-28e-classique-de-cross-country-de-l-universite-de-moncton-M,"Doiron, Jean",name_raw,"Doiron, Jean-Marc","surname spilled into the team column ('Doiron, Jean' + team string); split back"
+2010-28e-classique-de-cross-country-de-l-universite-de-moncton-M,"Doiron, Jean",team_raw,Université de Moncton,"surname spilled into the team column ('Doiron, Jean' + team string); split back"
+2013-interlock-xc-F,"Deschenes St-PIerre,",first,Bea,"surname spilled into the team column ('Deschenes St-PIerre,' + team string); split back"
+2013-interlock-xc-F,"Deschenes St-PIerre,",name_raw,"Deschenes St-Pierre, Bea","surname spilled into the team column ('Deschenes St-PIerre,' + team string); split back"
+2013-interlock-xc-F,"Deschenes St-PIerre,",team_raw,Laval,"surname spilled into the team column ('Deschenes St-PIerre,' + team string); split back"
+2014-don-mills-invitational-M,Jelmer Van,last,Van Den Hadelkamp,surname spilled into the team column ('Jelmer Van' + team string); split back
+2014-don-mills-invitational-M,Jelmer Van,name_raw,Jelmer Van Den Hadelkamp,surname spilled into the team column ('Jelmer Van' + team string); split back
+2014-don-mills-invitational-M,Jelmer Van,team_raw,Brock University,surname spilled into the team column ('Jelmer Van' + team string); split back
+2016-brock-open-M,Jelmer Van,last,Van Den Hadelkamp,surname spilled into the team column ('Jelmer Van' + team string); split back
+2016-brock-open-M,Jelmer Van,name_raw,Jelmer Van Den Hadelkamp,surname spilled into the team column ('Jelmer Van' + team string); split back
+2016-brock-open-M,Jelmer Van,team_raw,Brock University,surname spilled into the team column ('Jelmer Van' + team string); split back
+2015-invitation-des-inuks-M,Vincent Mai,last,Mai Hoa,surname spilled into the team column ('Vincent Mai' + team string); split back
+2015-invitation-des-inuks-M,Vincent Mai,name_raw,Vincent Mai Hoa,surname spilled into the team column ('Vincent Mai' + team string); split back
+2015-invitation-des-inuks-M,Vincent Mai,team_raw,Laval,surname spilled into the team column ('Vincent Mai' + team string); split back
+2015-invitation-des-inuks-M,Doan Tran,first,Doan Bang,"'Bang' spilled into the team column ('Doan Tran' + 'Bang Uqam'); split back. Name order as the official RSEQ lists print it ('Tran, Doan Bang': 2015 and 2017 provincials), so the row links to his other races (was 'Doan Tran Bang' before re-baseline r3)"
+2015-invitation-des-inuks-M,Doan Tran,name_raw,Doan Bang Tran,"'Bang' spilled into the team column ('Doan Tran' + 'Bang Uqam'); split back. Name order as the official RSEQ lists print it ('Tran, Doan Bang': 2015 and 2017 provincials), so the row links to his other races (was 'Doan Tran Bang' before re-baseline r3)"
+2015-invitation-des-inuks-M,Doan Tran,team_raw,Uqam,"'Bang' spilled into the team column ('Doan Tran' + 'Bang Uqam'); split back. Name order as the official RSEQ lists print it ('Tran, Doan Bang': 2015 and 2017 provincials), so the row links to his other races (was 'Doan Tran Bang' before re-baseline r3)"
+2016-rseq-aus-interlock-unb-stu-xc-invitational-F,McGill Fleurent-Gregoire,first,,surname spilled into the team column ('McGill Fleurent-Gregoire' + team string); split back
+2016-rseq-aus-interlock-unb-stu-xc-invitational-F,McGill Fleurent-Gregoire,name_raw,Fleurent-Gregoire,surname spilled into the team column ('McGill Fleurent-Gregoire' + team string); split back
+2016-rseq-aus-interlock-unb-stu-xc-invitational-F,McGill Fleurent-Gregoire,team_raw,McGill U,surname spilled into the team column ('McGill Fleurent-Gregoire' + team string); split back
+2016-rseq-aus-interlock-unb-stu-xc-invitational-M,McGill Marshall-Burghardt,first,,surname spilled into the team column ('McGill Marshall-Burghardt' + team string); split back
+2016-rseq-aus-interlock-unb-stu-xc-invitational-M,McGill Marshall-Burghardt,name_raw,Marshall-Burghardt,surname spilled into the team column ('McGill Marshall-Burghardt' + team string); split back
+2016-rseq-aus-interlock-unb-stu-xc-invitational-M,McGill Marshall-Burghardt,team_raw,McGill U,surname spilled into the team column ('McGill Marshall-Burghardt' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Isabella Barreto,last,Barreto-Cote,surname spilled into the team column ('Isabella Barreto' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Isabella Barreto,name_raw,Isabella Barreto-Cote,surname spilled into the team column ('Isabella Barreto' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Isabella Barreto,team_raw,U. Montreal,surname spilled into the team column ('Isabella Barreto' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Frederique Kiomi,last,Kiomi Labelle,surname spilled into the team column ('Frederique Kiomi' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Frederique Kiomi,name_raw,Frederique Kiomi Labelle,surname spilled into the team column ('Frederique Kiomi' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Frederique Kiomi,team_raw,Laval,surname spilled into the team column ('Frederique Kiomi' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Camille Desrochers,last,Desrochers Laflamme,surname spilled into the team column ('Camille Desrochers' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Camille Desrochers,name_raw,Camille Desrochers Laflamme,surname spilled into the team column ('Camille Desrochers' + team string); split back
+2017-invitation-rouge-et-or-cross-country-F,Camille Desrochers,team_raw,Uqam,surname spilled into the team column ('Camille Desrochers' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Ziyad El,last,El Hankouri,surname spilled into the team column ('Ziyad El' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Ziyad El,name_raw,Ziyad El Hankouri,surname spilled into the team column ('Ziyad El' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Ziyad El,team_raw,Ottawa,surname spilled into the team column ('Ziyad El' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Marc Alexandre,first,Marc Alexandre,surname spilled into the team column ('Marc Alexandre' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Marc Alexandre,last,Belanger,surname spilled into the team column ('Marc Alexandre' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Marc Alexandre,name_raw,Marc Alexandre Belanger,surname spilled into the team column ('Marc Alexandre' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Marc Alexandre,team_raw,Carleton,surname spilled into the team column ('Marc Alexandre' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Vincent Gosselin,last,Gosselin Boucher,surname spilled into the team column ('Vincent Gosselin' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Vincent Gosselin,name_raw,Vincent Gosselin Boucher,surname spilled into the team column ('Vincent Gosselin' + team string); split back
+2017-invitation-rouge-et-or-cross-country-M,Vincent Gosselin,team_raw,Uqam,surname spilled into the team column ('Vincent Gosselin' + team string); split back
+2017-capital-xc-challenge-open-university-F,Vliet Van,first,Jenna,surname spilled into the team column ('Vliet Van' + team string); split back
+2017-capital-xc-challenge-open-university-F,Vliet Van,last,Van Vliet,surname spilled into the team column ('Vliet Van' + team string); split back
+2017-capital-xc-challenge-open-university-F,Vliet Van,name_raw,Jenna Van Vliet,surname spilled into the team column ('Vliet Van' + team string); split back
+2017-capital-xc-challenge-open-university-F,Vliet Van,team_raw,Carleton,surname spilled into the team column ('Vliet Van' + team string); split back
+2017-capital-xc-challenge-open-university-F,Morin Pilon,first,Helene,surname spilled into the team column ('Morin Pilon' + team string); split back
+2017-capital-xc-challenge-open-university-F,Morin Pilon,last,Morin Pilon,surname spilled into the team column ('Morin Pilon' + team string); split back
+2017-capital-xc-challenge-open-university-F,Morin Pilon,name_raw,Helene Morin Pilon,surname spilled into the team column ('Morin Pilon' + team string); split back
+2017-capital-xc-challenge-open-university-F,Morin Pilon,team_raw,Laval,surname spilled into the team column ('Morin Pilon' + team string); split back
+2017-capital-xc-challenge-open-university-F,Coene De,first,Elodie,surname spilled into the team column ('Coene De' + team string); split back
+2017-capital-xc-challenge-open-university-F,Coene De,last,De Coene,surname spilled into the team column ('Coene De' + team string); split back
+2017-capital-xc-challenge-open-university-F,Coene De,name_raw,Elodie De Coene,surname spilled into the team column ('Coene De' + team string); split back
+2017-capital-xc-challenge-open-university-F,Coene De,team_raw,Montreal,surname spilled into the team column ('Coene De' + team string); split back
+2018-und-ron-pynn-invitational-F,Danika Passler,last,Passler Bates,surname spilled into the team column ('Danika Passler' + team string); split back
+2018-und-ron-pynn-invitational-F,Danika Passler,name_raw,Danika Passler Bates,surname spilled into the team column ('Danika Passler' + team string); split back
+2018-und-ron-pynn-invitational-F,Danika Passler,team_raw,U of Manitoba,surname spilled into the team column ('Danika Passler' + team string); split back
+2018-brock-open-M,Cameron Smeed,last,Smeed Griffiths,surname spilled into the team column ('Cameron Smeed' + team string); split back
+2018-brock-open-M,Cameron Smeed,name_raw,Cameron Smeed Griffiths,surname spilled into the team column ('Cameron Smeed' + team string); split back
+2018-brock-open-M,Cameron Smeed,team_raw,Trent University,surname spilled into the team column ('Cameron Smeed' + team string); split back
+2019-course-uqam-aus-rseq-interlock-F,"Desrochers Laflamme,",first,Camille,"surname spilled into the team column ('Desrochers Laflamme,' + team string); split back"
+2019-course-uqam-aus-rseq-interlock-F,"Desrochers Laflamme,",name_raw,"Desrochers Laflamme, Camille","surname spilled into the team column ('Desrochers Laflamme,' + team string); split back"
+2019-course-uqam-aus-rseq-interlock-F,"Desrochers Laflamme,",team_raw,Uqam Citadins,"surname spilled into the team column ('Desrochers Laflamme,' + team string); split back"
+2014-cis-championships-F,Lisanne Guérin,team_raw,Université du Québec à Trois-Rivières,OCR team string 'Université du Québec à R' was read as UQAR (Rimouski); bib 249 sits in the UQTR block (Bergeron-Larouche 248) and she ran for UQTR at every other 2014 meet
+2016-rseq-aus-interlock-unb-stu-xc-invitational-M,Boglioni Beaulieu,first,Guillaume,"the source prints no first name on this row ('Boglioni Beaulieu, Club U. Montréal'); the only Boglioni Beaulieu in the data is Guillaume (Club UdeM / Montréal, 2012-16), so the row links to him. Team string unchanged"
+2016-rseq-aus-interlock-unb-stu-xc-invitational-M,Boglioni Beaulieu,name_raw,Guillaume Boglioni Beaulieu,"the source prints no first name on this row ('Boglioni Beaulieu, Club U. Montréal'); the only Boglioni Beaulieu in the data is Guillaume (Club UdeM / Montréal, 2012-16), so the row links to him. Team string unchanged"
+2021-aus-rseq-interlock-F,"Campbell ( Rookie), Ell 1",first,Ella,"OCR: rookie tag in the surname and 'Ell 1' for Ella; Ella Campbell, Acadia 2021-23"
+2021-aus-rseq-interlock-F,"Campbell ( Rookie), Ell 1",last,Campbell,"OCR: rookie tag in the surname and 'Ell 1' for Ella; Ella Campbell, Acadia 2021-23"
+2021-aus-rseq-interlock-F,"Campbell ( Rookie), Ell 1",name_raw,"Campbell, Ella","OCR: rookie tag in the surname and 'Ell 1' for Ella; Ella Campbell, Acadia 2021-23"
+2016-aus-cross-country-championships-M,"Goodyear ( R ), Ste] ep",first,Stephen,"OCR: rookie tag in the surname and 'Ste] ep' for Stephen; Stephen Goodyear, Saint Mary's 2016-18 (rookie in 2016)"
+2016-aus-cross-country-championships-M,"Goodyear ( R ), Ste] ep",last,Goodyear,"OCR: rookie tag in the surname and 'Ste] ep' for Stephen; Stephen Goodyear, Saint Mary's 2016-18 (rookie in 2016)"
+2016-aus-cross-country-championships-M,"Goodyear ( R ), Ste] ep",name_raw,"Goodyear, Stephen","OCR: rookie tag in the surname and 'Ste] ep' for Stephen; Stephen Goodyear, Saint Mary's 2016-18 (rookie in 2016)"
+2012-aus-cross-country-championships-M,Colby (rookie),last,Craig,"Surname not printed, '(rookie)' in its place; the only Colby at UNB in 2012 is Colby Craig, a UNB rookie that season (2012-15), not in this race under his full name"
+2012-aus-cross-country-championships-M,Colby (rookie),name_raw,Colby Craig,"Surname not printed, '(rookie)' in its place; the only Colby at UNB in 2012 is Colby Craig, a UNB rookie that season (2012-15), not in this race under his full name"
+2010-oua-cross-country-championships-M,Stewart Michael (David),first,Michael,"Printed surname first with a bracketed middle name; Michael Stewart, Waterloo 2011-14 (Waterloo here too), not in this race otherwise"
+2010-oua-cross-country-championships-M,Stewart Michael (David),last,Stewart,"Printed surname first with a bracketed middle name; Michael Stewart, Waterloo 2011-14 (Waterloo here too), not in this race otherwise"
+2010-oua-cross-country-championships-M,Stewart Michael (David),name_raw,Michael Stewart,"Printed surname first with a bracketed middle name; Michael Stewart, Waterloo 2011-14 (Waterloo here too), not in this race otherwise"
+2016-rseq-aus-interlock-unb-stu-xc-invitational-F,Sonia (sop Butseva,first,Sofia,"Garbled first name ('Sonia (sop'); Sofia Butseva, McGill 2016-17, the only Butseva in the data, not in this race otherwise"
+2016-rseq-aus-interlock-unb-stu-xc-invitational-F,Sonia (sop Butseva,name_raw,Sofia Butseva,"Garbled first name ('Sonia (sop'); Sofia Butseva, McGill 2016-17, the only Butseva in the data, not in this race otherwise"
+2013-hamilton-college-invitational-M,Julien Pinsonneault SO 27,first,Julien,"class tag and a number glued to the name, surname slot holds the number; Julien Pinsonneault, Ottawa 2012-14"
+2013-hamilton-college-invitational-M,Julien Pinsonneault SO 27,last,Pinsonneault,"class tag and a number glued to the name, surname slot holds the number; Julien Pinsonneault, Ottawa 2012-14"
+2013-hamilton-college-invitational-M,Julien Pinsonneault SO 27,name_raw,Julien Pinsonneault,"class tag and a number glued to the name, surname slot holds the number; Julien Pinsonneault, Ottawa 2012-14"
+2014-hamilton-college-invitational-M,Pinsonneault Julien JR 22,first,Julien,"class tag and a number glued to the name, surname slot holds the number; Julien Pinsonneault, Ottawa 2012-14 (printed surname first)"
+2014-hamilton-college-invitational-M,Pinsonneault Julien JR 22,last,Pinsonneault,"class tag and a number glued to the name, surname slot holds the number; Julien Pinsonneault, Ottawa 2012-14 (printed surname first)"
+2014-hamilton-college-invitational-M,Pinsonneault Julien JR 22,name_raw,Julien Pinsonneault,"class tag and a number glued to the name, surname slot holds the number; Julien Pinsonneault, Ottawa 2012-14 (printed surname first)"
+2013-hamilton-college-invitational-M,Pier-Alexandre Laca SO 29,first,Pier-Alexandre,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2013-hamilton-college-invitational-M,Pier-Alexandre Laca SO 29,last,Lacasse,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2013-hamilton-college-invitational-M,Pier-Alexandre Laca SO 29,name_raw,Pier-Alexandre Lacasse,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2014-hamilton-college-invitational-M,Pier-Alexandre Laca JR 14,first,Pier-Alexandre,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2014-hamilton-college-invitational-M,Pier-Alexandre Laca JR 14,last,Lacasse,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2014-hamilton-college-invitational-M,Pier-Alexandre Laca JR 14,name_raw,Pier-Alexandre Lacasse,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2015-hamilton-college-invitational-M,Pier-Alexandre Laca SR 11,first,Pier-Alexandre,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2015-hamilton-college-invitational-M,Pier-Alexandre Laca SR 11,last,Lacasse,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2015-hamilton-college-invitational-M,Pier-Alexandre Laca SR 11,name_raw,Pier-Alexandre Lacasse,"class tag and a number glued to the name, surname slot holds the number; Pier-Alexandre Lacasse, RMC 2012-15 (surname cut at the column)"
+2013-hamilton-college-invitational-M,Kiernan Broda-Milia SO 32,first,Kiernan,"class tag and a number glued to the name, surname slot holds the number; Kiernan Broda-Milian, RMC 2013-14 (surname cut at the column)"
+2013-hamilton-college-invitational-M,Kiernan Broda-Milia SO 32,last,Broda-Milian,"class tag and a number glued to the name, surname slot holds the number; Kiernan Broda-Milian, RMC 2013-14 (surname cut at the column)"
+2013-hamilton-college-invitational-M,Kiernan Broda-Milia SO 32,name_raw,Kiernan Broda-Milian,"class tag and a number glued to the name, surname slot holds the number; Kiernan Broda-Milian, RMC 2013-14 (surname cut at the column)"
+2013-hamilton-college-invitational-M,Jean-Philippe Welsh FR 41,first,Jean-Philippe,"class tag and a number glued to the name, surname slot holds the number; Jean-Philippe Welsh, Ottawa 2013"
+2013-hamilton-college-invitational-M,Jean-Philippe Welsh FR 41,last,Welsh,"class tag and a number glued to the name, surname slot holds the number; Jean-Philippe Welsh, Ottawa 2013"
+2013-hamilton-college-invitational-M,Jean-Philippe Welsh FR 41,name_raw,Jean-Philippe Welsh,"class tag and a number glued to the name, surname slot holds the number; Jean-Philippe Welsh, Ottawa 2013"
+2015-hamilton-college-invitational-F,Chrystelle Cloutier SO 37,first,Chrystelle,"class tag and a number glued to the name, surname slot holds the number; Chrystelle Cloutier, RMC 2015"
+2015-hamilton-college-invitational-F,Chrystelle Cloutier SO 37,last,Cloutier,"class tag and a number glued to the name, surname slot holds the number; Chrystelle Cloutier, RMC 2015"
+2015-hamilton-college-invitational-F,Chrystelle Cloutier SO 37,name_raw,Chrystelle Cloutier,"class tag and a number glued to the name, surname slot holds the number; Chrystelle Cloutier, RMC 2015"
+2014-harry-anderson-invitational-F,Charlotte Van Walra SR 29,first,Charlotte,"class tag and a number glued to the name, surname slot holds the number; name / class / number columns read as one name; surname cut by the source, kept as printed"
+2014-harry-anderson-invitational-F,Charlotte Van Walra SR 29,last,Van Walra,"class tag and a number glued to the name, surname slot holds the number; name / class / number columns read as one name; surname cut by the source, kept as printed"
+2014-harry-anderson-invitational-F,Charlotte Van Walra SR 29,name_raw,Charlotte Van Walra,"class tag and a number glued to the name, surname slot holds the number; name / class / number columns read as one name; surname cut by the source, kept as printed"
+2014-hamilton-college-invitational-F,Dominique Martel-La FR 41,first,Dominique,"class tag and a number glued to the name, surname slot holds the number; name / class / number columns read as one name; surname cut by the source, kept as printed"
+2014-hamilton-college-invitational-F,Dominique Martel-La FR 41,last,Martel-La,"class tag and a number glued to the name, surname slot holds the number; name / class / number columns read as one name; surname cut by the source, kept as printed"
+2014-hamilton-college-invitational-F,Dominique Martel-La FR 41,name_raw,Dominique Martel-La,"class tag and a number glued to the name, surname slot holds the number; name / class / number columns read as one name; surname cut by the source, kept as printed"
+2014-invitation-vert-or-F,JHON CARVAJAL PARRA 19,first,Jhon,"class tag and a number glued to the name, surname slot holds the number; name and number columns read as one name"
+2014-invitation-vert-or-F,JHON CARVAJAL PARRA 19,last,Carvajal Parra,"class tag and a number glued to the name, surname slot holds the number; name and number columns read as one name"
+2014-invitation-vert-or-F,JHON CARVAJAL PARRA 19,name_raw,Jhon Carvajal Parra,"class tag and a number glued to the name, surname slot holds the number; name and number columns read as one name"
+2022-stewart-cup-M,Podbielski Jonathan 04,first,Jonathan,"class tag and a number glued to the name, surname slot holds the number; printed surname first with a birth year; Jonathan Podbielski, Regina 2022"
+2022-stewart-cup-M,Podbielski Jonathan 04,last,Podbielski,"class tag and a number glued to the name, surname slot holds the number; printed surname first with a birth year; Jonathan Podbielski, Regina 2022"
+2022-stewart-cup-M,Podbielski Jonathan 04,name_raw,Jonathan Podbielski,"class tag and a number glued to the name, surname slot holds the number; printed surname first with a birth year; Jonathan Podbielski, Regina 2022"
+2022-st-fx-invitational-xc-aus-1-F,Maya Abou E1 Naja,first,Maya,"OCR read 'El' as 'E1'; Maya Abou El Naja, UPEI 2022-23"
+2022-st-fx-invitational-xc-aus-1-F,Maya Abou E1 Naja,last,Abou El Naja,"OCR read 'El' as 'E1'; Maya Abou El Naja, UPEI 2022-23"
+2022-st-fx-invitational-xc-aus-1-F,Maya Abou E1 Naja,name_raw,Maya Abou El Naja,"OCR read 'El' as 'E1'; Maya Abou El Naja, UPEI 2022-23"
+2021-capital-xc-challenge-F,"De Landevoisin Campb, El 02",first,Eloise,"first name cut to 'El' and a birth year glued on; Eloise De Landevoisin Campb(ell), Concordia 2021 (surname cut the same way in both sources)"
+2021-capital-xc-challenge-F,"De Landevoisin Campb, El 02",name_raw,"De Landevoisin Campb, Eloise","first name cut to 'El' and a birth year glued on; Eloise De Landevoisin Campb(ell), Concordia 2021 (surname cut the same way in both sources)"
+2017-invitation-vert-or-F-universitaire,"Gûnther, Nina-Carta W95",first,Nina-Carla,"typo 'Nina-Carta' and age code 'W95'; Nina-Carla Günther, Université de Montréal (also 2021)"
+2017-invitation-vert-or-F-universitaire,"Gûnther, Nina-Carta W95",name_raw,"Günther, Nina-Carla","typo 'Nina-Carta' and age code 'W95'; Nina-Carla Günther, Université de Montréal (also 2021)"
+2013-aus-cross-country-championships-F,"Hach?, Jo?lle",first,Joëlle,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Hach?, Jo?lle",last,Haché,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Hach?, Jo?lle",name_raw,"Haché, Joëlle",the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Th?riault, Natalie",last,Thériault,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Th?riault, Natalie",name_raw,"Thériault, Natalie",the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Aub?, Genevi?ve",first,Geneviève,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Aub?, Genevi?ve",last,Aubé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-F,"Aub?, Genevi?ve",name_raw,"Aubé, Geneviève",the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-M,"Pellerin, J?r?mie",first,Jérémie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-M,"Pellerin, J?r?mie",name_raw,"Pellerin, Jérémie",the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-M,"H?bert, Dylan",last,Hébert,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2013-aus-cross-country-championships-M,"H?bert, Dylan",name_raw,"Hébert, Dylan",the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,FR?D?RIQUE LATRAVERSE,first,Frédérique,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,FR?D?RIQUE LATRAVERSE,name_raw,FRÉDÉRIQUE LATRAVERSE,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARGUERITE PLANTE-DUB?,last,Plante-Dubé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARGUERITE PLANTE-DUB?,name_raw,MARGUERITE PLANTE-DUBÉ,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIANA LONGPR?,last,Longpré,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIANA LONGPR?,name_raw,MARIANA LONGPRÉ,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,LISANNE GU?RIN,last,Guérin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,LISANNE GU?RIN,name_raw,LISANNE GUÉRIN,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,LAURA-?MILIE CYR,first,Laura-Émilie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,LAURA-?MILIE CYR,name_raw,LAURA-ÉMILIE CYR,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,CATHERINE GAGN?,last,Gagné,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,CATHERINE GAGN?,name_raw,CATHERINE GAGNÉ,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MAIT? BOUCHARD,first,Maité,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MAIT? BOUCHARD,name_raw,MAITÉ BOUCHARD,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,CHLO? PERREAULT,first,Chloé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,CHLO? PERREAULT,name_raw,CHLOÉ PERREAULT,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,ST?PHANIE GIROUX,first,Stéphanie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,ST?PHANIE GIROUX,name_raw,STÉPHANIE GIROUX,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIE-MICH?LE FISET,first,Marie-Michèle,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIE-MICH?LE FISET,name_raw,MARIE-MICHÈLE FISET,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIE-CHLO? TESSIER,first,Marie-Chloé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIE-CHLO? TESSIER,name_raw,MARIE-CHLOÉ TESSIER,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,L?ONIE GAUTHIER-RICHARD,first,Léonie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,L?ONIE GAUTHIER-RICHARD,name_raw,LÉONIE GAUTHIER-RICHARD,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIE-ANDR?E MOURANT,first,Marie-Andrée,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-F,MARIE-ANDR?E MOURANT,name_raw,MARIE-ANDRÉE MOURANT,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,MARC-ANDR? RAICHE,first,Marc-André,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,MARC-ANDR? RAICHE,name_raw,MARC-ANDRÉ RAICHE,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,SACHA PLANTE-DUB?,last,Plante-Dubé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,SACHA PLANTE-DUB?,name_raw,SACHA PLANTE-DUBÉ,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,KEVIN B?DARD,last,Bédard,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,KEVIN B?DARD,name_raw,KEVIN BÉDARD,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,MATHIEU LANDRY-C?T?,last,Landry-Côté,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,MATHIEU LANDRY-C?T?,name_raw,MATHIEU LANDRY-CÔTÉ,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,OLIVIER B?LAND,last,Béland,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,OLIVIER B?LAND,name_raw,OLIVIER BÉLAND,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,JEAN-DANIEL LAVALL?E,last,Lavallée,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,JEAN-DANIEL LAVALL?E,name_raw,JEAN-DANIEL LAVALLÉE,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,?TIENNE LAVOIE-TRUDEAU,first,Étienne,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,?TIENNE LAVOIE-TRUDEAU,name_raw,ÉTIENNE LAVOIE-TRUDEAU,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,STEVE FR?CHETTE,last,Fréchette,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-rseq-aus-interlocking-meet-M,STEVE FR?CHETTE,name_raw,STEVE FRÉCHETTE,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-don-mills-open-pre-oua-F,Ma?t? Dupuis,first,Maite,"accent not recoverable (the source prints '?'); spelt as on her 2013 Don Mills row ('Maite Dupuis', Unattached)"
+2015-don-mills-open-pre-oua-F,Ma?t? Dupuis,name_raw,Maite Dupuis,"accent not recoverable (the source prints '?'); spelt as on her 2013 Don Mills row ('Maite Dupuis', Unattached)"
+2015-cis-xc-championships-F,Marguerite Plante-Dub�,last,Plante-Dubé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,Marguerite Plante-Dub�,name_raw,Marguerite Plante-Dubé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,Lisanne Gu�rin,last,Guérin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,Lisanne Gu�rin,name_raw,Lisanne Guérin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,Gabrielle Pr�fontaine-Desharna,last,Préfontaine-Desharna,"the source lost the accent; é from her other races (Gabrielle Desharnais-Préfontaine, Sherbrooke 2014-18); surname order and truncation as printed"
+2015-cis-xc-championships-F,Gabrielle Pr�fontaine-Desharna,name_raw,Gabrielle Préfontaine-Desharna,"the source lost the accent; é from her other races (Gabrielle Desharnais-Préfontaine, Sherbrooke 2014-18); surname order and truncation as printed"
+2015-cis-xc-championships-F,R�becca Beaumont,first,Rébecca,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,R�becca Beaumont,name_raw,Rébecca Beaumont,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,Marie-Andr�e Marchand,first,Marie-Andrée,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,Marie-Andr�e Marchand,name_raw,Marie-Andrée Marchand,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,St�phanie Turgeon,first,Stéphanie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-F,St�phanie Turgeon,name_raw,Stéphanie Turgeon,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Marc-Andr� Raiche,first,Marc-André,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Marc-Andr� Raiche,name_raw,Marc-André Raiche,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Cl�ment Hely,first,Clément,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Cl�ment Hely,name_raw,Clément Hely,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,J�r�mie Pellerin,first,Jérémie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,J�r�mie Pellerin,name_raw,Jérémie Pellerin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Marc-Antoine Cr�peau,last,Crépeau,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Marc-Antoine Cr�peau,name_raw,Marc-Antoine Crépeau,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Charles No�l,last,Noël,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,Charles No�l,name_raw,Charles Noël,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,R�mi Poitras,first,Rémi,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2015-cis-xc-championships-M,R�mi Poitras,name_raw,Rémi Poitras,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Aur�lie Dub�-Lavoie,first,Aurélie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Aur�lie Dub�-Lavoie,last,Dubé-Lavoie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Aur�lie Dub�-Lavoie,name_raw,Aurélie Dubé-Lavoie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,R�becca Beaumont,first,Rébecca,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,R�becca Beaumont,name_raw,Rébecca Beaumont,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Marie-Andr�e Marchand,first,Marie-Andrée,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Marie-Andr�e Marchand,name_raw,Marie-Andrée Marchand,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Gabrielle Desharnais-Pr�fontai,last,Desharnais-Préfontai,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Gabrielle Desharnais-Pr�fontai,name_raw,Gabrielle Desharnais-Préfontai,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Catherine Gagn�,last,Gagné,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Catherine Gagn�,name_raw,Catherine Gagné,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,No�mie Gravel,first,Noémie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,No�mie Gravel,name_raw,Noémie Gravel,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,V�ronique Bilodeau,first,Véronique,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,V�ronique Bilodeau,name_raw,Véronique Bilodeau,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Klo� Gervais-P�pin,first,Kloé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Klo� Gervais-P�pin,last,Gervais-Pépin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Klo� Gervais-P�pin,name_raw,Kloé Gervais-Pépin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Chlo� Perreault,first,Chloé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Chlo� Perreault,name_raw,Chloé Perreault,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Mariana Longpr�,last,Longpré,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,Mariana Longpr�,name_raw,Mariana Longpré,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,�milie Alain,first,Émilie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-F,�milie Alain,name_raw,Émilie Alain,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Samu�l Poher,first,Samuël,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Samu�l Poher,name_raw,Samuël Poher,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,J�r�mie Pellerin,first,Jérémie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,J�r�mie Pellerin,name_raw,Jérémie Pellerin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Olivier B�land,last,Béland,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Olivier B�land,name_raw,Olivier Béland,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Marc-Antoine Cr�peau,last,Crépeau,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Marc-Antoine Cr�peau,name_raw,Marc-Antoine Crépeau,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,R�mi Poitras,first,Rémi,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,R�mi Poitras,name_raw,Rémi Poitras,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Jean-Fran�ois Thivierge,first,Jean-François,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2016-cis-u-sports-cross-country-championship-M,Jean-Fran�ois Thivierge,name_raw,Jean-François Thivierge,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-st-fx-invitational-M,Christian Hach?,last,Haché,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-st-fx-invitational-M,Christian Hach?,name_raw,Christian Haché,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-F,No?mie Saint-Laurent,first,Noemie,accent not recoverable (the saved page prints '?'; no other race of hers in the data): written without it
+2018-unb-stu-invitational-F,No?mie Saint-Laurent,name_raw,Noemie Saint-Laurent,accent not recoverable (the saved page prints '?'; no other race of hers in the data): written without it
+2018-unb-stu-invitational-F,Lauriane Beno?t,last,Benoît,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-F,Lauriane Beno?t,name_raw,Lauriane Benoît,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-F,Ma?ka Dion-Test,first,Maïka,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-F,Ma?ka Dion-Test,name_raw,Maïka Dion-Test,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-F,Marie-?v Desch?nes,first,Marie-Ève,"the saved page prints '?'; accents from Marie-Ève Deschênes (UQTR 2017, Trois-Rivières), the only runner of that name in the data"
+2018-unb-stu-invitational-F,Marie-?v Desch?nes,last,Deschênes,"the saved page prints '?'; accents from Marie-Ève Deschênes (UQTR 2017, Trois-Rivières), the only runner of that name in the data"
+2018-unb-stu-invitational-F,Marie-?v Desch?nes,name_raw,Marie-Ève Deschênes,"the saved page prints '?'; accents from Marie-Ève Deschênes (UQTR 2017, Trois-Rivières), the only runner of that name in the data"
+2018-unb-stu-invitational-M,F?lix Deschenes,first,Félix,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-M,F?lix Deschenes,name_raw,Félix Deschenes,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-M,Jean-Rapha?l Vinay,first,Jean-Raphaël,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-unb-stu-invitational-M,Jean-Rapha?l Vinay,name_raw,Jean-Raphaël Vinay,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-aus-championships-M,CHRISTIAN HACH?,last,Haché,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-aus-championships-M,CHRISTIAN HACH?,name_raw,CHRISTIAN HACHÉ,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Gabrielle Desharnais-Pr�fontai,last,Desharnais-Préfontai,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Gabrielle Desharnais-Pr�fontai,name_raw,Gabrielle Desharnais-Préfontai,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,P�n�lope Goudreault,first,Pénélope,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,P�n�lope Goudreault,name_raw,Pénélope Goudreault,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,�lodie De Coene,first,Élodie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,�lodie De Coene,name_raw,Élodie De Coene,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Klo� Gervais-P�pin,first,Kloé,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Klo� Gervais-P�pin,last,Gervais-Pépin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Klo� Gervais-P�pin,name_raw,Kloé Gervais-Pépin,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,St�phanie Turgeon,first,Stéphanie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,St�phanie Turgeon,name_raw,Stéphanie Turgeon,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,No�mie Desharnais-Pr�fontai,first,Noémie,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,No�mie Desharnais-Pr�fontai,last,Desharnais-Préfontai,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,No�mie Desharnais-Pr�fontai,name_raw,Noémie Desharnais-Préfontai,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Andr�anne Marquis,first,Andréanne,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Andr�anne Marquis,name_raw,Andréanne Marquis,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Isabella Barreto-C�t�,last,Barreto-Côté,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-F,Isabella Barreto-C�t�,name_raw,Isabella Barreto-Côté,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-M,F�lix Leblanc,first,Félix,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-M,F�lix Leblanc,name_raw,Félix Leblanc,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-M,Philibert Dumontier-M�nard,last,Dumontier-Ménard,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2018-u-sports-championships-M,Philibert Dumontier-M�nard,name_raw,Philibert Dumontier-Ménard,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2021-capital-xc-challenge-M,"Jessup, S?bastien",first,Sébastien,the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2021-capital-xc-challenge-M,"Jessup, S?bastien",name_raw,"Jessup, Sébastien",the source lost the accent ('?' or a replacement character); restored from the same runner's other races
+2014-roy-griak-invitational-M,Mattt Johnson,first,Matt,"typo 'Mattt' in the source; the Regina senior of 2014 (the older Matt Johnson, Regina 2010-14)"
+2014-roy-griak-invitational-M,Mattt Johnson,name_raw,Matt Johnson,"typo 'Mattt' in the source; the Regina senior of 2014 (the older Matt Johnson, Regina 2010-14)"
+2010-roy-griak-invitational-M,Johnson Matt,first,Matt,"printed surname first without a comma ('Johnson Matt'), parsed as first 'Johnson'; Regina freshman of 2010 (the older Matt Johnson)"
+2010-roy-griak-invitational-M,Johnson Matt,last,Johnson,"printed surname first without a comma ('Johnson Matt'), parsed as first 'Johnson'; Regina freshman of 2010 (the older Matt Johnson)"
+2010-roy-griak-invitational-M,Johnson Matt,name_raw,Matt Johnson,"printed surname first without a comma ('Johnson Matt'), parsed as first 'Johnson'; Regina freshman of 2010 (the older Matt Johnson)"
+2010-minot-state-invitational-M,"Johson, Matt",last,Johnson,typo 'Johson' in the source; U of Regina 2010 (the older Matt Johnson)
+2010-minot-state-invitational-M,"Johson, Matt",name_raw,"Johnson, Matt",typo 'Johson' in the source; U of Regina 2010 (the older Matt Johnson)
+2010-stewart-cup-alberta-provincial-M-open,"Johson, Matt",last,Johnson,typo 'Johson' in the source; U of Regina 2010 (the older Matt Johnson)
+2010-stewart-cup-alberta-provincial-M-open,"Johson, Matt",name_raw,"Johnson, Matt",typo 'Johson' in the source; U of Regina 2010 (the older Matt Johnson)
+2013-interlock-xc-M,"Beland1, Olivier",last,Beland,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2013-interlock-xc-M,"Beland1, Olivier",name_raw,"Beland, Olivier","OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2015-western-international-F,Erin 0'Higgins,last,O'Higgins,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2015-western-international-F,Erin 0'Higgins,name_raw,Erin O'Higgins,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2017-don-mills-open-F,Sydney Pat5tison,last,Pattison,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2017-don-mills-open-F,Sydney Pat5tison,name_raw,Sydney Pattison,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-F,Ella Campbel1,last,Campbell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-F,Ella Campbel1,name_raw,Ella Campbell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-F,Melanie Mitchel1,last,Mitchell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-F,Melanie Mitchel1,name_raw,Melanie Mitchell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-M,Andrew Peveri11,last,Peverill,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-M,Andrew Peveri11,name_raw,Andrew Peverill,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-M,Wi11 Cox,first,Will,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-M,Wi11 Cox,name_raw,Will Cox,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-M,Dawson Nancekievil1,last,Nancekievill,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-stfx-invitational-M,Dawson Nancekievil1,name_raw,Dawson Nancekievill,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-aus-meet-2-at-acadia-university-F,Ella Campbel1,last,Campbell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-aus-meet-2-at-acadia-university-F,Ella Campbel1,name_raw,Ella Campbell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-aus-meet-2-at-acadia-university-F,Bridget Keedwel1,last,Keedwell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-aus-meet-2-at-acadia-university-F,Bridget Keedwel1,name_raw,Bridget Keedwell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-aus-meet-2-at-acadia-university-M,Andrew Peveril1,last,Peverill,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2021-aus-meet-2-at-acadia-university-M,Andrew Peveril1,name_raw,Andrew Peverill,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2022-st-fx-invitational-xc-aus-1-M,Jack O'Connel1,last,O'Connell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2022-st-fx-invitational-xc-aus-1-M,Jack O'Connel1,name_raw,Jack O'Connell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2022-aus-x-country-champs-F,Ella Campbel1,last,Campbell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2022-aus-x-country-champs-F,Ella Campbel1,name_raw,Ella Campbell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2022-aus-x-country-champs-M,Wi11 Cox,first,Will,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2022-aus-x-country-champs-M,Wi11 Cox,name_raw,Will Cox,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2023-aus-cross-country-championships-M,Jack O'Connel1,last,O'Connell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2023-aus-cross-country-championships-M,Jack O'Connel1,name_raw,Jack O'Connell,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2023-aus-cross-country-championships-M,Isaac Cul1,last,Cull,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2023-aus-cross-country-championships-M,Isaac Cul1,name_raw,Isaac Cull,"OCR / typing slip in the source (a digit for a letter, e.g. '1' for 'l'); spelling from the same runner's other races"
+2025-mcgill-invitational-F,E2,name_raw,,"the source prints bib 763 (Montréal) with no name, only the eligibility code E2; the name is unknown"
+2025-mcgill-invitational-F,E2,last,,"the source prints bib 763 (Montréal) with no name, only the eligibility code E2; the name is unknown"
+2025-mcgill-invitational-F,E2,year_of_eligibility,E2,"the source prints bib 763 (Montréal) with no name, only the eligibility code E2; the name is unknown"

@@ -1,0 +1,44 @@
+team_raw,team_code,is_usports,meets,seasons,evidence
+TMU Bold,RYER,1,,,Toronto Metropolitan Bold (formerly Ryerson); OUA champs 2024 / 2026 Nationals entries; 'BOLD' tail not in teams.py SAFE_TAIL
+TMU BOLD,RYER,1,,,same school; 2025 OUA champs and 2026 Western Invitational print it in capitals
+Toronto Metro Bold,RYER,1,,,2026 OUA champs Hy-Tek short form of Toronto Metropolitan Bold
+TORONTO METRO BOLD,RYER,1,,,2025 Nationals team field
+Laurier Goldenhawks,WLAU,1,,,2024 Don Mills Open (SportMadeSimple); one-word 'Goldenhawks' does not match the 'GOLDEN HAWKS' alias
+Wilfrid Laurier Gold,WLAU,1,,,2024 OUA champs meet report truncates 'Wilfrid Laurier Golden Hawks' at 20 characters
+Nipissing University Lakers,NIPI,1,,,2024 Don Mills Open; Nipissing races OUA (code NIPI per CLAUDE.md edge-team decision)
+UQ Trois-Rivières,UQTR,1,,,2025 Capital XC Challenge; Université du Québec à Trois-Rivières (Patriotes)
+SFX X-WOMEN,STFX,1,,,2025 Nationals (Time Score & More) prints St. F.X. as 'SFX'
+SFX X-MEN,STFX,1,,,2025 Nationals (Time Score & More) prints St. F.X. as 'SFX'
+Windsor,WIND,1,2024-joe-piane-invitational|2025-joe-piane-notre-dame-invitational|2026-joe-piane-notr-e-dame-invitational,,"US meet, so the shared alias is marked us_meet_unsafe; at Joe Piane 'Windsor' is the Lancers (Windsor's own site posts the full results PDF each year; same athletes race OUA champs)"
+Trinity Western,,0,,2025|2026,"Rule: Trinity Western counts as U SPORTS in a season only if it has runners in that season's U SPORTS Nationals results. TWU is in the 2024 Nationals files, not in 2025 or 2026 (NAIA schedule), so non-U SPORTS for 2025-26"
+CAUL,,0,,,"Club d'athlétisme Université Laval: the Laval club team (age-class/open runners), not the Rouge et Or varsity team"
+Club d'athlétisme Université Laval,,0,,,"club, not varsity (see CAUL)"
+CMR Saint-Jean,,0,,,"Collège militaire royal de Saint-Jean. Rule: counts only in a season where it has runners in that season's U SPORTS Nationals results; none in 2024, 2025 or 2026, so non-U SPORTS all three seasons"
+Remparts,,0,,,"Collège militaire royal de Saint-Jean. Rule: counts only in a season where it has runners in that season's U SPORTS Nationals results; none in 2024, 2025 or 2026, so non-U SPORTS all three seasons"
+CMR REMPARTS ST-JEAN,,0,,,"Collège militaire royal de Saint-Jean. Rule: counts only in a season where it has runners in that season's U SPORTS Nationals results; none in 2024, 2025 or 2026, so non-U SPORTS all three seasons"
+CMR REMPARTS ST JEAN,,0,,,"Collège militaire royal de Saint-Jean. Rule: counts only in a season where it has runners in that season's U SPORTS Nationals results; none in 2024, 2025 or 2026, so non-U SPORTS all three seasons"
+C. A. Université Laval,,0,,,"Laval club (CAUL), printed in the CIVIL column of the 2025 RSEQ provincial results; not the Rouge et Or varsity team"
+DINO,CALG,1,2024-running-room-grand-prix-4-acac|2026-running-room-grand-prix-series-race-2|2026-running-room-grand-prix-series-race-4,,ACAC Grand Prix sheet code for the Calgary Dinos (Calgary-hosted series; Dinos athletes match the Stewart Cup / CW rosters). university teams at college meets count
+UofA,ALBE,1,2024-running-room-grand-prix-4-acac|2026-running-room-grand-prix-series-race-2|2026-running-room-grand-prix-series-race-4,,ACAC Grand Prix code for the University of Alberta Golden Bears / Pandas (Augustana campus is printed separately as UAA)
+UofC,CALG,1,2024-running-room-grand-prix-4-acac|2026-running-room-grand-prix-series-race-2|2026-running-room-grand-prix-series-race-4,,ACAC Grand Prix code for the University of Calgary
+UOFC,CALG,1,2024-running-room-grand-prix-4-acac|2026-running-room-grand-prix-series-race-2|2026-running-room-grand-prix-series-race-4,,ACAC Grand Prix code for the University of Calgary
+UAA,,0,2024-running-room-grand-prix-4-acac|2026-running-room-grand-prix-series-race-2|2026-running-room-grand-prix-series-race-4,,"University of Alberta Augustana (ACAC college campus, Camrose); college, not U SPORTS (Augustana treated as college elsewhere in the project)"
+SO Trinity Western,,0,,2025|2026,"Rule: Trinity Western counts as U SPORTS in a season only if it has runners in that season's U SPORTS Nationals results. TWU is in the 2024 Nationals files, not in 2025 or 2026 (NAIA schedule), so non-U SPORTS for 2025-26 (class tag glued to the team in the Hy-Tek text)"
+CMR St-jean,,0,,,CMR Saint-Jean short form in the 2026 RSEQ AthleticLIVE page; see CMR Saint-Jean
+Vert & Or Sherbrooke,SHER,1,,,2026 RSEQ AthleticLIVE team name for Sherbrooke; '&' drops out in normalisation so the 'VERT ET OR' aliases miss it
+UDM,UdeM,1,2026-invitation-ets-uqam-rseq-season-opener,,RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); Université de Montréal
+MCG,MCGI,1,2026-invitation-ets-uqam-rseq-season-opener,,RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); McGill
+CONC,CONC,1,2026-invitation-ets-uqam-rseq-season-opener,,RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); Concordia
+LAVA,LAVA,1,2026-invitation-ets-uqam-rseq-season-opener,,RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); Laval
+CAR,CARL,1,2026-invitation-ets-uqam-rseq-season-opener,,RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); Carleton
+CMR,,0,2026-invitation-ets-uqam-rseq-season-opener,,RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); CMR Saint-Jean: counts only in a season with runners at that season's U SPORTS Nationals; none in 2026 (see CMR Saint-Jean)
+COCH,,0,2026-invitation-ets-uqam-rseq-season-opener,,"RSEQ club code in the 'Cross de la rentrée' Hy-Tek print (saved by hand); COCH-AQ is a college (cégep) club code, not a university"
+Carleton (Ont.),CARL,1,,,Carleton University as printed by TFRRS (Hoffmann 2025)
+Université du Québec à Chicoutimi,UQAC,1,,,2026 Capital XC Challenge prints the full name; UQAC code per CLAUDE.md edge-team decision
+Piranhas ÉTS,ETS,1,,,2026 Capital XC Challenge: ÉTS Piranhas (RSEQ university team)
+THUNDERBIRDS,UBC,1,2024-vancouver-spirit-run|2025-vancouver-spirit-run|2026-vancouver-spirit-run,,Startline pages wrap 'UBC THUNDERBIRDS' and the 'UBC' line is lost in some rows; Thunderbirds = UBC
+TBIRD,UBC,1,2024-vancouver-spirit-run|2025-vancouver-spirit-run|2026-vancouver-spirit-run,,Startline short form of UBC Thunderbirds
+Ottawa University,OTTA,1,2024-ronald-c-hoffmann-invitational|2025-33rd-ronald-c-hoffmann-invitational|2026-ronald-c-hoffmann-invitational,,"uOttawa if names match. 19 of 23 Hoffmann 2024-25 runners appear as OTTA in other races (e.g. Sikka, McLeish, Fowler, Culhane); US-style class tags come from the Leone/TFRRS display; Hoffmann 2026 (TFRRS, saved 30 Nov): 8 of 10 names are OTTA in other 2026 races"
+Victoria (B.C.),VICT,1,2026-bill-dellinger-invitational,,"University of Victoria as printed by Watch Athletics (Bill Dellinger 2026, saved by hand); the Vikes recap names the meet; NCAA-style '(B.C.)' tag"
+Lakehead (Ont.),LAKE,1,2026-warrior-invitational,,"Lakehead University as printed by athletic.net (Warrior Invitational 2026, saved by hand from Lakehead's website); 'Ontario University Athletics' division on the page"
+OPEN (Calgary),CALG,1,2025-acac-running-room-grand-prix-lethbridge,,"use what we can. RacePro prints 'OPEN' for the university runners at ACAC GP Lethbridge 2025; the recipe relabels 'OPEN' as 'OPEN (Calgary)' only for the 16 of 21 named runners who race for Calgary in other 2025 races (ACAC_2025_OPEN_CALG); the other 5 stay 'OPEN' (non-U SPORTS)"

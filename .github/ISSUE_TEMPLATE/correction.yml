@@ -1,0 +1,42 @@
+name: Correction to results
+description: A result, name, team or year of eligibility that looks wrong.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping fix the data! Issues are public, so please don't include personal information beyond race results (no phone numbers, addresses, health details). For anything sensitive, such as removing your name, email jacob.halloran@dal.ca instead.
+  - type: input
+    id: runner
+    attributes:
+      label: Runner or team
+      description: As it appears in the ratings, in the Name (TEAM) format if you can.
+      placeholder: "e.g. Daniel Maguire (UPEI)"
+    validations:
+      required: true
+  - type: input
+    id: race
+    attributes:
+      label: Season and race
+      placeholder: "e.g. 2019, AUS championships, women"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong, and what it should be
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to official results, a roster, or a note on how you know (it's fine if it's your own race).
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: This issue contains no personal information beyond race results.
+          required: true

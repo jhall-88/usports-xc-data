@@ -1,0 +1,498 @@
+meet_id,season,date,result_url,local_path,file_format,sexes_guess,notes
+2010-28e-classique-de-cross-country-de-l-universite-de-moncton,2010,2010-09-18,https://www.trackie.com/results/28e-classique-de-cross-country-de-l-universite-de-moncton/798/,data/raw/results/2010/798_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2010-unb-open,2010,2010-10-09,https://www.trackie.com/results/unb-open/797/,data/raw/results/2010/797_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2010-oua-cross-country-championships,2010,2010-10-30,https://www.trackie.com/results/oua-cross-country-championships/2271/,data/raw/results/2010/2271_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2010-aus-cross-country-championships,2010,2010-10-30,https://www.trackie.com/results/aus-cross-country-championships/794/,data/raw/results/2010/794_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2010-rseq-championnat-provincial-de-cross-country,2010,2010-10-30,http://www.rseq-stats.ca/universitaire/cross-country/2010/101030-m.pdf,data/raw/gapfill_backfill/rseq_2010_101030-m.pdf,pdf,M,
+2010-rseq-championnat-provincial-de-cross-country,2010,2010-10-30,http://www.rseq-stats.ca/universitaire/cross-country/2010/101030-f.pdf,data/raw/gapfill_backfill/rseq_2010_101030-f.pdf,pdf,F,
+2010-cis-cross-country-championships,2010,2010-11-13,https://files.trackie.com/uploads/results/2010-cis-full-complete-results.pdf,data/raw/results/2010/2010-cis-full-complete-results.pdf,pdf,?,
+2011-aus-league-meet-1-st-marys-open,2011,2011-09-17,https://files.trackie.com/uploads/results/aus-league-meet-1.pdf,data/raw/results/2011/aus-league-meet-1.pdf,pdf,?,
+2011-mcgill-x-country-open,2011,2011-09-17,https://files.trackie.com/uploads/results/mcgill-x-country-open-2011.pdf,data/raw/results/2011/mcgill-x-country-open-2011.pdf,pdf,?,
+2011-queens-invitational,2011,2011-09-17,https://files.trackie.com/uploads/results/QueensXCountryResults2011.pdf,data/raw/results/2011/QueensXCountryResults2011.pdf,pdf,?,
+2011-cougar-trot-x-country,2011,2011-09-17,https://files.trackie.com/uploads/results/2011cougartrotresults.pdf,data/raw/results/2011/2011cougartrotresults.pdf,pdf,?,
+2011-aus-league-meet-2-open,2011,2011-09-24,https://www.trackie.com/results/aus-league-meet-2-open/1080/,data/raw/results/2011/1080_trackie_page.html,html,?,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2011-western-invitational-international-x-country,2011,2011-09-24,https://files.trackie.com/uploads/results/western_international_2011.pdf,data/raw/results/2011/western_international_2011.pdf,pdf,?,
+2011-st-martins-invite-university-of-victoria,2011,2011-09-24,https://www.trackie.com/results/st-martins-invite-university-of-victoria/1082/,data/raw/results/2011/1082_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2011-notre-dame-x-country-inv-gold-race-windsor,2011,2011-09-29,https://files.trackie.com/uploads/results/NotreDameGold2011.pdf,data/raw/results/2011/NotreDameGold2011.pdf,pdf,?,
+2011-university-of-saskatchewan-open,2011,2011-10-01,https://files.trackie.com/uploads/results/2011uofsopen.pdf,data/raw/results/2011/2011uofsopen.pdf,pdf,?,
+2011-sean-earl-lakefront-invite-mcmaster-western-toronto-windsor,2011,2011-10-01,https://files.trackie.com/uploads/results/SealEarl2011Results.pdf,data/raw/results/2011/SealEarl2011Results.pdf,pdf,?,
+2011-classique-de-xc-aus-meet-3-open,2011,2011-10-08,https://www.trackie.com/results/classique-de-xc-aus-meet-3-open/1093/,data/raw/results/2011/1093_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2011-cross-country-des-plaines-dabraham,2011,2011-10-08,https://files.trackie.com/uploads/results/2011-results-quebec-x-country.pdf,data/raw/results/2011/2011-results-quebec-x-country.pdf,pdf,?,
+2011-38th-annual-western-washington-university-invitational-uvic,2011,2011-10-08,https://files.trackie.com/uploads/results/VictoriaWashinton2011-results.pdf,data/raw/results/2011/VictoriaWashinton2011-results.pdf,pdf,?,
+2011-new-balance-vic-matthews-open,2011,2011-10-15,https://www.trackie.com/results/new-balance-vic-matthews-open/1097/,data/raw/results/2011/1097_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2011-aus-league-meet-4-dal-open,2011,2011-10-15,https://files.trackie.com/uploads/results/AUSLeague42011.pdf,data/raw/results/2011/AUSLeague42011.pdf,pdf,?,
+2011-university-of-british-columbia-open,2011,2011-10-22,https://files.trackie.com/uploads/results/UBC-X-Open-2011.pdf,data/raw/results/2011/UBC-X-Open-2011.pdf,pdf,?,
+2011-brook-open,2011,2011-10-22,https://files.trackie.com/uploads/results/Brook-Open2011.pdf,data/raw/results/2011/Brook-Open2011.pdf,pdf,?,
+2011-aus-x-country-champs,2011,2011-10-29,https://files.trackie.com/uploads/results/2011-10-29-AUS-champs.pdf,data/raw/results/2011/2011-10-29-AUS-champs.pdf,pdf,?,
+2011-oua-x-country-champs,2011,2011-10-29,https://www.trackie.com/results/oua-x-country-champs/1107/,data/raw/results/2011/1107_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2011-rseq-championnat-provincial-de-cross-country,2011,2011-10-29,https://files.trackie.com/uploads/results/QSSF-Prov-2011.pdf,data/raw/results/2011/QSSF-Prov-2011.pdf,pdf,?,
+2011-rseq-championnat-provincial-de-cross-country,2011,2011-10-29,http://www.rseq-stats.ca/universitaire/cross-country/2011/111029-m.pdf,data/raw/gapfill_backfill/rseq_2011_111029-m.pdf,pdf,M,
+2011-rseq-championnat-provincial-de-cross-country,2011,2011-10-29,http://www.rseq-stats.ca/universitaire/cross-country/2011/111029-f.pdf,data/raw/gapfill_backfill/rseq_2011_111029-f.pdf,pdf,F,
+2011-stewart-cup-alberta-provincial-senior,2011,2011-10-29,https://files.trackie.com/uploads/results/2011ProvincialOpenXCChampionships.pdf,data/raw/results/2011/2011ProvincialOpenXCChampionships.pdf,pdf,?,
+2011-british-columbia-xc-champs,2011,2011-10-29,https://files.trackie.com/uploads/results/bc-xc-2011.pdf,data/raw/results/2011/bc-xc-2011.pdf,pdf,?,
+2011-cis-x-country-championships,2011,2011-11-12,https://www.trackie.com/results/cis-x-country-championships/1114/,data/raw/results/2011/1114_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-world-university-cross-country-champs-fisu,2012,2012-04-14,https://files.trackie.com/uploads/results/FISU-X-2012.pdf,data/raw/results/2012/FISU-X-2012.pdf,pdf,?,
+2012-classique-u-de-moncton-xc,2012,2012-09-15,https://www.trackie.com/results/classique-u-de-moncton-xc/1621/,data/raw/results/2012/1621_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-cross-country-mcgill,2012,2012-09-15,https://www.trackie.com/results/cross-country-mcgill/1639/,data/raw/results/2012/1639_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-queens-invitational,2012,2012-09-15,https://www.trackie.com/results/queens-invitational/1659/,data/raw/results/2012/1659_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-blugold-invitational,2012,2012-09-21,https://files.trackie.com/uploads/results/Blugold-xc-2012.pdf,data/raw/results/2012/Blugold-xc-2012.pdf,pdf,?,
+2012-u-of-regina-cougar-trot-cross-country,2012,2012-09-22,https://files.trackie.com/uploads/results/2012_Cougar_Trot.pdf,data/raw/results/2012/2012_Cougar_Trot.pdf,pdf,?,
+2012-stfx-cross-country-open,2012,2012-09-22,https://files.trackie.com/uploads/results/AUS-League-Meet-2-2012.pdf,data/raw/results/2012/AUS-League-Meet-2-2012.pdf,pdf,?,
+2012-western-international-inv,2012,2012-09-22,https://files.trackie.com/uploads/results/2012_western_international_results.pdf,data/raw/results/2012/2012_western_international_results.pdf,pdf,?,
+2012-notre-dame-invitational,2012,2012-09-28,https://files.trackie.com/uploads/results/NotreDameXC2012.pdf,data/raw/results/2012/NotreDameXC2012.pdf,pdf,?,
+2012-paul-short-run,2012,2012-09-28,https://www.trackie.com/results/paul-short-run/1670/,data/raw/results/2012/1670_trackie_page.html,html,?,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-cross-country-vert-or,2012,2012-09-29,https://files.trackie.com/uploads/results/VertetOr2012XC.pdf,data/raw/results/2012/VertetOr2012XC.pdf,pdf,?,
+2012-roy-griak-inv,2012,2012-09-29,https://files.trackie.com/uploads/results/RoyGriak2012.pdf,data/raw/results/2012/RoyGriak2012.pdf,pdf,?,
+2012-don-mills-open,2012,2012-09-29,https://www.trackie.com/results/don-mills-open/1669/,data/raw/results/2012/1669_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-western-mustang-open,2012,2012-10-04,https://files.trackie.com/uploads/results/MustangOpen2012.pdf,data/raw/results/2012/MustangOpen2012.pdf,pdf,?,
+2012-acadia-university-cross-country-open,2012,2012-10-06,https://files.trackie.com/uploads/results/2012-AUS-Cross-Country-ACADIA.pdf,data/raw/results/2012/2012-AUS-Cross-Country-ACADIA.pdf,pdf,?,
+2012-cross-country-rouge-or,2012,2012-10-06,https://files.trackie.com/uploads/results/RougeEtOr2012-xc.pdf,data/raw/results/2012/RougeEtOr2012-xc.pdf,pdf,?,
+2012-unb-stu-cross-country-open,2012,2012-10-13,https://files.trackie.com/uploads/results/2012-10-13 UNB-STU-OPEN.pdf,data/raw/results/2012/2012-10-13 UNB-STU-OPEN.pdf,pdf,?,
+2012-new-balance-vic-matthews-open,2012,2012-10-13,https://www.trackie.com/results/new-balance-vic-matthews-open/1663/,data/raw/results/2012/1663_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-hargett-harrison-xc,2012,2012-10-13,https://files.trackie.com/uploads/results/HargetteXC2012.pdf,data/raw/results/2012/HargetteXC2012.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2012-beaver-classic,2012,2012-10-19,https://files.trackie.com/uploads/results/BeaverClassicXC2012.pdf,data/raw/results/2012/BeaverClassicXC2012.pdf,pdf,?,
+2012-brock-open,2012,2012-10-20,https://files.trackie.com/uploads/results/2012_Brock_Open.pdf,data/raw/results/2012/2012_Brock_Open.pdf,pdf,?,
+2012-ontario-university-oua-cross-country-championships,2012,2012-10-27,https://files.trackie.com/uploads/results/Results-OUA2012-XC.pdf,data/raw/results/2012/Results-OUA2012-XC.pdf,pdf,?,
+2012-aus-cross-country-championships,2012,2012-10-27,https://www.trackie.com/results/aus-cross-country-championships/1629/,data/raw/results/2012/1629_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-championnat-provincial-civil-collegial-et-universitaire,2012,2012-10-27,https://files.trackie.com/uploads/results/Championnat_provincial_de_cross_country_2012_resultats.pdf,data/raw/results/2012/Championnat_provincial_de_cross_country_2012_resultats.pdf,pdf,?,
+2012-alberta-xc-champs-stewart-memorial-xc-cup,2012,2012-10-27,https://files.trackie.com/uploads/results/Results_StewartCupXC_12.pdf,data/raw/results/2012/Results_StewartCupXC_12.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2012-bc-cross-country-championships,2012,2012-10-27,https://www.trackie.com/results/bc-cross-country-championships/1655/,data/raw/results/2012/1655_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2012-canadian-university-cis-cross-country-championships,2012,2012-11-10,https://files.trackie.com/uploads/results/2012CISX-Country.pdf,data/raw/results/2012/2012CISX-Country.pdf,pdf,?,
+2013-windsor-lancer-intrasquad,2013,2013-09-07,https://www.trackie.com/results/windsor-lancer-intrasquad/2304/,data/raw/results/2013/2304_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-laurentian-open,2013,2013-09-08,https://files.trackie.com/uploads/results/2013-laurentian-open-xc.pdf,data/raw/results/2013/2013-laurentian-open-xc.pdf,pdf,?,
+2013-unb-stu-cross-country-meet,2013,2013-09-14,https://files.trackie.com/uploads/results/unb-stu-invite-xc-2013.pdf,data/raw/results/2013/unb-stu-invite-xc-2013.pdf,pdf,?,
+2013-mcgill-open,2013,2013-09-14,https://files.trackie.com/uploads/results/2013-McGill-Open-XC.pdf,data/raw/results/2013/2013-McGill-Open-XC.pdf,pdf,?,
+2013-queens-invitational,2013,2013-09-14,https://files.trackie.com/uploads/results/QueensInvite2013-xc.pdf,data/raw/results/2013/QueensInvite2013-xc.pdf,pdf,?,
+2013-sundodger-invitational,2013,2013-09-14,https://www.trackie.com/results/sundodger-invitational/2324/,data/raw/results/2013/2324_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-u-of-regina-cougar-trot,2013,2013-09-14,https://files.trackie.com/uploads/results/CougarTrot2013.pdf,data/raw/results/2013/CougarTrot2013.pdf,pdf,?,
+2013-st-fx-cross-country-meet,2013,2013-09-21,https://files.trackie.com/uploads/results/2013_StFX_Invitational_Results.pdf,data/raw/results/2013/2013_StFX_Invitational_Results.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2013-western-international-invitational,2013,2013-09-21,https://files.trackie.com/uploads/results/2013-western-international-results-package.pdf,data/raw/results/2013/2013-western-international-results-package.pdf,pdf,?,
+2013-new-balance-vic-matthews-open,2013,2013-09-28,https://www.trackie.com/results/new-balance-vic-matthews-open/2260/,data/raw/results/2013/2260_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-roy-griak-invitational,2013,2013-09-28,https://files.trackie.com/uploads/results/RoyGriak2013.pdf,data/raw/results/2013/RoyGriak2013.pdf,pdf,?,
+2013-und-invitational,2013,2013-10-04,https://files.trackie.com/uploads/results/2013-xc-notre-dame.pdf,data/raw/results/2013/2013-xc-notre-dame.pdf,pdf,?,
+2013-uw-eau-claire-blugold-invite,2013,2013-10-04,https://files.trackie.com/uploads/results/2013_Blugold_Invitational.pdf,data/raw/results/2013/2013_Blugold_Invitational.pdf,pdf,?,
+2013-dal-smu-cross-country-meet,2013,2013-10-05,https://files.trackie.com/uploads/results/AUS-XC-meet3-2013.pdf,data/raw/results/2013/AUS-XC-meet3-2013.pdf,pdf,?,
+2013-university-of-waterloo-don-mills-open,2013,2013-10-05,https://www.trackie.com/results/university-of-waterloo-don-mills-open/2262/,data/raw/results/2013/2262_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-rouge-et-or-invitation,2013,2013-10-05,https://www.trackie.com/results/rouge-et-or-invitation/2265/,data/raw/results/2013/2265_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-u-of-s-open,2013,2013-10-05,https://files.trackie.com/uploads/results/2013USCCResultsFull.pdf,data/raw/results/2013/2013USCCResultsFull.pdf,pdf,?,
+2013-geneseo-invitational,2013,2013-10-05,https://files.trackie.com/uploads/results/Geneseo_Invite_2013.pdf,data/raw/results/2013/Geneseo_Invite_2013.pdf,pdf,?,
+2013-louisville-classic,2013,2013-10-05,https://files.trackie.com/uploads/results/2013-Louisville-Classic.pdf,data/raw/results/2013/2013-Louisville-Classic.pdf,pdf,?,
+2013-charles-bowles-invitational,2013,2013-10-05,https://www.trackie.com/results/charles-bowles-invitational/2372/,data/raw/results/2013/2372_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-western-mustang-open,2013,2013-10-10,https://files.trackie.com/uploads/results/MustangOpen2013.pdf,data/raw/results/2013/MustangOpen2013.pdf,pdf,?,
+2013-interlock-xc,2013,2013-10-12,https://files.trackie.com/uploads/results/2013InterconferenceXC-v2.pdf,data/raw/results/2013/2013InterconferenceXC-v2.pdf,pdf,?,
+2013-hamilton-college-invitational,2013,2013-10-12,https://www.trackie.com/results/hamilton-college-invitational/2316/,data/raw/results/2013/2316_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-ronald-c-hoffmann-inv,2013,2013-10-12,https://files.trackie.com/uploads/results/HoffmannResultsXC2013.pdf,data/raw/results/2013/HoffmannResultsXC2013.pdf,pdf,?,
+2013-running-room-augustana-grand-prix-4,2013,2013-10-12,https://files.trackie.com/uploads/results/2013AugustanaXCResults.pdf,data/raw/results/2013/2013AugustanaXCResults.pdf,pdf,?,
+2013-western-washington-classic,2013,2013-10-12,https://files.trackie.com/uploads/results/2013WWU40thAnnualClassicResult.pdf,data/raw/results/2013/2013WWU40thAnnualClassicResult.pdf,pdf,?,
+2013-lucian-rosa-invitational,2013,2013-10-12,https://www.trackie.com/results/lucian-rosa-invitational/2374/,data/raw/results/2013/2374_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-brock-open,2013,2013-10-19,https://files.trackie.com/uploads/results/2013-Brock-Open-Results.pdf,data/raw/results/2013/2013-Brock-Open-Results.pdf,pdf,?,
+2013-inland-empire-classic,2013,2013-10-19,https://files.trackie.com/uploads/results/XC-Inland-Empire2013.pdf,data/raw/results/2013/XC-Inland-Empire2013.pdf,pdf,?,
+2013-ron-pynn-invitational,2013,2013-10-19,https://www.trackie.com/results/ron-pynn-invitational/2331/,data/raw/results/2013/2331_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-bronco-invitational,2013,2013-10-19,https://www.trackie.com/results/bronco-invitational/2380/,data/raw/results/2013/2380_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-seattle-emerald-city-classic,2013,2013-10-19,https://files.trackie.com/uploads/results/EmeraldCityXC2013.pdf,data/raw/results/2013/EmeraldCityXC2013.pdf,pdf,?,
+2013-aus-cross-country-championships,2013,2013-10-26,https://www.trackie.com/results/aus-cross-country-championships/2008/,data/raw/results/2013/2008_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-oua-cross-country-championships,2013,2013-10-26,https://files.trackie.com/uploads/results/2013OUA-XC.pdf,data/raw/results/2013/2013OUA-XC.pdf,pdf,?,
+2013-resq-championnat-provincial,2013,2013-10-26,https://files.trackie.com/uploads/results/resultats-championnat-provincial-de-cross-country-2013.pdf,data/raw/results/2013/resultats-championnat-provincial-de-cross-country-2013.pdf,pdf,?,
+2013-resq-championnat-provincial,2013,2013-10-26,http://www.rseq-stats.ca/universitaire/cross-country/2013/131026-m.pdf,data/raw/gapfill_backfill/rseq_2013_131026-m.pdf,pdf,M,
+2013-resq-championnat-provincial,2013,2013-10-26,http://www.rseq-stats.ca/universitaire/cross-country/2013/131026-f.pdf,data/raw/gapfill_backfill/rseq_2013_131026-f.pdf,pdf,F,
+2013-stewart-memorial-x-country-cup,2013,2013-10-26,https://files.trackie.com/uploads/results/StewartCup2013.pdf,data/raw/results/2013/StewartCup2013.pdf,pdf,?,
+2013-b-c-cross-country-championships,2013,2013-10-26,https://www.trackie.com/results/b-c-cross-country-championships/2326/,data/raw/results/2013/2326_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2013-chris-mccubbins-manitoba-provincial-xc-champs,2013,2013-10-26,https://files.trackie.com/uploads/results/13_chris_mccubbins_provincials_individual_results.pdf,data/raw/results/2013/13_chris_mccubbins_provincials_individual_results.pdf,pdf,?,
+2013-cis-cross-country-championships,2013,2013-11-09,https://files.trackie.com/uploads/results/2013-cis-xc-complete.pdf,data/raw/results/2013/2013-cis-xc-complete.pdf,pdf,?,
+2014-fisu-cross-country-championships,2014,2014-03-22,https://files.trackie.com/uploads/results/fisu-cross-country-championships2014-03-22-12-58-16.pdf,data/raw/results/2014/fisu-cross-country-championships2014-03-22-12-58-16.pdf,pdf,?,
+2014-purple-and-white-intrasquad,2014,2014-09-06,https://files.trackie.com/uploads/results/purple-and-white-intrasquad2014-09-06-15-48-06.pdf,data/raw/results/2014/purple-and-white-intrasquad2014-09-06-15-48-06.pdf,pdf,?,
+2014-st-clair-university-of-windsor-open,2014,2014-09-06,https://www.trackie.com/results/st-clair-university-of-windsor-open/3586/,data/raw/results/2014/3586_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-laurentian-open-ramsey-tour-5km,2014,2014-09-07,https://www.trackie.com/results/laurentian-open-ramsey-tour-5km/3609/,data/raw/results/2014/3609_trackie_page.html,html,F,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-mcgill-open-mcgill-university,2014,2014-09-13,https://files.trackie.com/uploads/results/mcgill-open-mcgill-university2014-09-13-21-19-31.pdf,data/raw/results/2014/mcgill-open-mcgill-university2014-09-13-21-19-31.pdf,pdf,?,
+2014-acadia-invitational,2014,2014-09-13,https://files.trackie.com/uploads/results/acadia-invitational2014-09-19-14-03-06.pdf,data/raw/results/2014/acadia-invitational2014-09-19-14-03-06.pdf,pdf,?,
+2014-cougar-trot,2014,2014-09-13,https://files.trackie.com/uploads/results/cougar-trot2014-09-14-09-57-29.pdf,data/raw/results/2014/cougar-trot2014-09-14-09-57-29.pdf,pdf,?,
+2014-bison-time-trial,2014,2014-09-16,https://www.trackie.com/results/bison-time-trial/3440/,data/raw/results/2014/3440_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-western-international-xc,2014,2014-09-20,https://files.trackie.com/uploads/results/western-international-xc2014-09-20-12-40-17.pdf,data/raw/results/2014/western-international-xc2014-09-20-12-40-17.pdf,pdf,?,
+2014-new-balance-vic-matthews,2014,2014-09-20,https://www.trackie.com/results/new-balance-vic-matthews/3422/,data/raw/results/2014/3422_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-unb-stu-invitational,2014,2014-09-20,https://files.trackie.com/uploads/results/unb-stu-invitational2014-09-21-16-08-58.pdf,data/raw/results/2014/unb-stu-invitational2014-09-21-16-08-58.pdf,pdf,?,
+2014-sundodger-invitational,2014,2014-09-20,https://www.trackie.com/results/sundodger-invitational/3497/,data/raw/results/2014/3497_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-gonzaga-invitational,2014,2014-09-20,https://files.trackie.com/uploads/results/gonzaga-invitational2014-09-20-21-42-43.pdf,data/raw/results/2014/gonzaga-invitational2014-09-20-21-42-43.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2014-windsor-open,2014,2014-09-27,https://files.trackie.com/uploads/results/windsor-open2014-09-27-16-26-54.pdf,data/raw/results/2014/windsor-open2014-09-27-16-26-54.pdf,pdf,?,
+2014-harry-anderson-invitational,2014,2014-09-27,https://www.trackie.com/results/harry-anderson-invitational/3424/,data/raw/results/2014/3424_trackie_page.html,html,F,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-st-lawrence-university-invitational,2014,2014-09-27,https://files.trackie.com/uploads/results/st-lawrence-university-invitational2014-09-28-09-56-15.pdf,data/raw/results/2014/st-lawrence-university-invitational2014-09-28-09-56-15.pdf,pdf,?,
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakWMIII.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakWMII.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakMMIII.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakMMII.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakMGI.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakWGI.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakBG.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/m-xc/auto_pdf/2014-15/misc_non_event/14GriakGG.pdf,,,M,DOWNLOAD FAILED: HTTP 503
+2014-roy-griak-invitational,2014,2014-09-27,http://grfx.cstv.com/photos/schools/minn/sports/w-xc/auto_pdf/2014-15/misc_non_event/14GriakBM.pdf,,,F,DOWNLOAD FAILED: HTTP 503
+2014-standford-invitational,2014,2014-09-27,https://www.trackie.com/results/standford-invitational/3446/,data/raw/results/2014/3446_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-invitation-vert-or,2014,2014-09-27,https://www.trackie.com/results/invitation-vert-or/3450/,data/raw/results/2014/3450_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-st-lawrence-college-invitational,2014,2014-09-27,https://files.trackie.com/uploads/results/st-lawrence-college-invitational2014-09-27-16-44-21.pdf,data/raw/results/2014/st-lawrence-college-invitational2014-09-27-16-44-21.pdf,pdf,?,
+2014-notre-dame-invitational,2014,2014-10-03,https://files.trackie.com/uploads/results/notre-dame-invitational2014-10-03-20-25-42.pdf,data/raw/results/2014/notre-dame-invitational2014-10-03-20-25-42.pdf,pdf,?,
+2014-uw-eau-claire-blugold-open,2014,2014-10-03,https://www.trackie.com/results/uw-eau-claire-blugold-open/3608/,data/raw/results/2014/3608_trackie_page.html,html,?,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-don-mills-invitational,2014,2014-10-04,https://files.trackie.com/uploads/results/don-mills-invitational2014-10-05-15-58-22.pdf,data/raw/results/2014/don-mills-invitational2014-10-05-15-58-22.pdf,pdf,?,
+2014-lehigh-paul-short-run,2014,2014-10-04,http://www.lehighsports.com/sports/2014/6/20/PaulShortResults.aspx?path=paulshort,data/raw/results/2014/PaulShortResults.aspx_path=paulshort.html,html,?,
+2014-louisville-classic,2014,2014-10-04,https://files.trackie.com/uploads/results/louisville-classic2014-10-04-13-20-36.pdf,data/raw/results/2014/louisville-classic2014-10-04-13-20-36.pdf,pdf,?,
+2014-moncton-invitational-aus-meet-3,2014,2014-10-04,https://files.trackie.com/uploads/results/moncton-invitational-aus-meet-32014-10-04-15-49-28.pdf,data/raw/results/2014/moncton-invitational-aus-meet-32014-10-04-15-49-28.pdf,pdf,?,
+2014-sled-dog-open,2014,2014-10-04,https://www.trackie.com/results/sled-dog-open/3442/,data/raw/results/2014/3442_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-rouge-et-or-invitation,2014,2014-10-04,https://files.trackie.com/uploads/results/rouge-et-or-invitation2014-10-08-15-35-22.pdf,data/raw/results/2014/rouge-et-or-invitation2014-10-08-15-35-22.pdf,pdf,?,
+2014-mustang-open,2014,2014-10-09,https://files.trackie.com/uploads/results/mustang-open2014-10-09-21-45-34.pdf,data/raw/results/2014/mustang-open2014-10-09-21-45-34.pdf,pdf,?,
+2014-queens-open,2014,2014-10-11,https://files.trackie.com/uploads/results/queens-open2014-10-11-18-18-27.pdf,data/raw/results/2014/queens-open2014-10-11-18-18-27.pdf,pdf,?,
+2014-hamilton-college-invitational,2014,2014-10-11,https://www.trackie.com/results/hamilton-college-invitational/3426/,data/raw/results/2014/3426_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-wisconsin-parkside-invitational,2014,2014-10-11,https://www.trackie.com/results/wisconsin-parkside-invitational/3429/,data/raw/results/2014/3429_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-rseq-aus-interlocking-meet,2014,2014-10-11,https://files.trackie.com/uploads/results/rseq-aus-interlocking-meet2014-10-11-18-27-04.pdf,data/raw/results/2014/rseq-aus-interlocking-meet2014-10-11-18-27-04.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2014-western-washington-classic,2014,2014-10-11,https://files.trackie.com/uploads/results/western-washington-classic2014-10-11-18-33-52.pdf,data/raw/results/2014/western-washington-classic2014-10-11-18-33-52.pdf,pdf,?,
+2014-adidas-wisconsin-invite,2014,2014-10-17,http://www.harriersolutions.com/xclive/default.aspx,data/raw/results/2014/default.aspx.html,html,?,
+2014-brock-open,2014,2014-10-18,https://files.trackie.com/uploads/results/brock-open2014-10-21-10-30-26.pdf,data/raw/results/2014/brock-open2014-10-21-10-30-26.pdf,pdf,?,
+2014-ron-pynn-invitational,2014,2014-10-18,https://files.trackie.com/uploads/results/ron-pynn-invitational2014-10-18-23-20-46.pdf,data/raw/results/2014/ron-pynn-invitational2014-10-18-23-20-46.pdf,pdf,?,
+2014-northwest-inland-cross-country-classic,2014,2014-10-18,https://files.trackie.com/uploads/results/northwest-inland-cross-country-classic2014-10-18-23-01-03.pdf,data/raw/results/2014/northwest-inland-cross-country-classic2014-10-18-23-01-03.pdf,pdf,?,
+2014-oua-championships,2014,2014-10-25,https://files.trackie.com/uploads/results/oua-championships2014-10-25-13-20-08.pdf,data/raw/results/2014/oua-championships2014-10-25-13-20-08.pdf,pdf,?,
+2014-aus-championships,2014,2014-10-25,https://files.trackie.com/uploads/results/aus-championships2014-10-25-13-57-44.pdf,data/raw/results/2014/aus-championships2014-10-25-13-57-44.pdf,pdf,?,
+2014-stewart-cup,2014,2014-10-25,https://files.trackie.com/uploads/results/stewart-cup2014-10-25-18-29-06.pdf,data/raw/results/2014/stewart-cup2014-10-25-18-29-06.pdf,pdf,?,
+2014-chris-mccubbins-manitoba-provincial-champs,2014,2014-10-25,https://files.trackie.com/uploads/results/chris-mccubbins-manitoba-provincial-champs2014-10-28-08-52-01.pdf,data/raw/results/2014/chris-mccubbins-manitoba-provincial-champs2014-10-28-08-52-01.pdf,pdf,?,
+2014-rseq-championship,2014,2014-10-25,https://files.trackie.com/uploads/results/rseq-championship2014-10-25-19-30-34.pdf,data/raw/results/2014/rseq-championship2014-10-25-19-30-34.pdf,pdf,?,
+2014-bc-cross-country-championships,2014,2014-10-25,https://www.trackie.com/results/bc-cross-country-championships/3487/,data/raw/results/2014/3487_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2014-cis-championships,2014,2014-11-08,https://files.trackie.com/uploads/results/cis-championships2014-11-08-15-57-47.pdf,data/raw/results/2014/cis-championships2014-11-08-15-57-47.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2015-ub-stampeded-mcmaster-uni,2015,2015-09-12,https://www.trackie.com/results/ub-stampeded-mcmaster-uni/4475/,data/raw/results/2015/4475_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-western-intra-squad,2015,2015-09-12,https://files.trackie.com/uploads/results/western-intra-squad2015-09-12-12-53-25.pdf,data/raw/results/2015/western-intra-squad2015-09-12-12-53-25.pdf,pdf,?,
+2015-st-clair-u-windsor-inter-squad-meet,2015,2015-09-12,https://www.trackie.com/results/st-clair-u-windsor-inter-squad-meet/4478/,data/raw/results/2015/4478_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-smu-dal-invitational,2015,2015-09-12,https://files.trackie.com/uploads/results/smu-dal-invitational2015-09-12-13-17-14.pdf,data/raw/results/2015/smu-dal-invitational2015-09-12-13-17-14.pdf,pdf,?,
+2015-cougar-trot,2015,2015-09-12,https://files.trackie.com/uploads/results/cougar-trot2015-09-12-17-33-48.pdf,data/raw/results/2015/cougar-trot2015-09-12-17-33-48.pdf,pdf,?,
+2015-mcgill-martlet-open,2015,2015-09-12,https://files.trackie.com/uploads/results/mcgill-martlet-open2015-09-12-16-24-36.pdf,data/raw/results/2015/mcgill-martlet-open2015-09-12-16-24-36.pdf,pdf,?,
+2015-laurentian-open,2015,2015-09-13,https://files.trackie.com/uploads/results/ramsey-tour-5k2015-09-13-16-00-26.pdf,data/raw/results/2015/ramsey-tour-5k2015-09-13-16-00-26.pdf,pdf,?,
+2015-vancouver-spirit-run,2015,2015-09-13,https://www.trackie.com/results/vancouver-spirit-run/4483/,data/raw/results/2015/4483_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-msu-invitational,2015,2015-09-18,https://www.trackie.com/results/msu-invitational/4484/,data/raw/results/2015/4484_trackie_page.html,html,F,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-new-balance-vic-matthews-invitational,2015,2015-09-19,http://speedrivertiming.com/res/vic15/men.htm,data/raw/results/2015/men.htm,html,M,
+2015-new-balance-vic-matthews-invitational,2015,2015-09-19,http://speedrivertiming.com/res/vic15/women.htm,data/raw/results/2015/women.htm,html,F,
+2015-sundodger-invitational,2015,2015-09-19,https://www.trackie.com/results/sundodger-invitational/4486/,data/raw/results/2015/4486_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-invitation-vert-or,2015,2015-09-19,https://files.trackie.com/uploads/results/invitation-vert-or2015-09-21-12-46-09.pdf,data/raw/results/2015/invitation-vert-or2015-09-21-12-46-09.pdf,pdf,?,
+2015-western-international,2015,2015-09-26,https://files.trackie.com/uploads/results/western-international2015-09-26-12-23-14.pdf,data/raw/results/2015/western-international2015-09-26-12-23-14.pdf,pdf,?,
+2015-saint-lawrence-college-invitational,2015,2015-09-26,https://files.trackie.com/uploads/results/saint-lawrence-college-invitational2015-09-27-03-27-54.pdf,data/raw/results/2015/saint-lawrence-college-invitational2015-09-27-03-27-54.pdf,pdf,?,
+2015-stfx-invitational,2015,2015-09-26,https://files.trackie.com/uploads/results/stfx-invitational2015-09-26-15-43-13.pdf,data/raw/results/2015/stfx-invitational2015-09-26-15-43-13.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2015-roy-griak-invitational,2015,2015-09-26,https://files.trackie.com/uploads/results/roy-griak-invitational2015-09-26-15-50-43.pdf,data/raw/results/2015/roy-griak-invitational2015-09-26-15-50-43.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2015-paul-short,2015,2015-10-02,https://www.trackie.com/results/paul-short/4492/,data/raw/results/2015/4492_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-uw-eau-claire-blugold-invitational,2015,2015-10-02,https://www.trackie.com/results/uw-eau-claire-blugold-invitational/4594/,data/raw/results/2015/4594_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-don-mills-open-pre-oua,2015,2015-10-03,https://www.trackie.com/results/don-mills-open-pre-oua/4493/,data/raw/results/2015/4493_trackie_page.html,html,F,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-louisville-classic,2015,2015-10-03,https://files.trackie.com/uploads/results/louisville-classic2015-10-03-17-52-23.pdf,data/raw/results/2015/louisville-classic2015-10-03-17-52-23.pdf,pdf,?,
+2015-u-of-saskatchewan-open,2015,2015-10-03,https://files.trackie.com/uploads/results/u-of-saskatchewan-open2015-10-04-03-05-37.pdf,data/raw/results/2015/u-of-saskatchewan-open2015-10-04-03-05-37.pdf,pdf,?,
+2015-charles-bowles-invitational,2015,2015-10-03,https://files.trackie.com/uploads/results/charles-bowles-invitational2015-10-04-15-01-24.pdf,data/raw/results/2015/charles-bowles-invitational2015-10-04-15-01-24.pdf,pdf,?,
+2015-geneseo-mike-woods-invitational,2015,2015-10-03,https://www.trackie.com/results/geneseo-mike-woods-invitational/4497/,data/raw/results/2015/4497_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-aus-rseq-interlock,2015,2015-10-03,https://files.trackie.com/uploads/results/aus-rseq-interlock2015-10-03-17-21-40.pdf,data/raw/results/2015/aus-rseq-interlock2015-10-03-17-21-40.pdf,pdf,?,
+2015-hamilton-college-invitational,2015,2015-10-10,https://www.trackie.com/results/hamilton-college-invitational/4499/,data/raw/results/2015/4499_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-western-washington-classic,2015,2015-10-10,https://www.trackie.com/results/western-washington-classic/4500/,data/raw/results/2015/4500_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-wisconsin-adidas-invitational,2015,2015-10-16,http://www.harriersolutions.com/default.aspx,data/raw/results/2015/default.aspx.html,html,?,
+2015-canisius-alumni-classic-waterloo-laurentian,2015,2015-10-17,https://www.trackie.com/results/canisius-alumni-classic-waterloo-laurentian/4503/,data/raw/results/2015/4503_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-udem-invitational,2015,2015-10-17,https://www.trackie.com/results/udem-invitational/4504/,data/raw/results/2015/4504_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-invitation-des-inuks,2015,2015-10-17,https://files.trackie.com/uploads/results/invitation-des-inuks2015-10-18-03-53-46.pdf,data/raw/results/2015/invitation-des-inuks2015-10-18-03-53-46.pdf,pdf,?,
+2015-northwest-inland-classic-u-of-calgary,2015,2015-10-17,https://files.trackie.com/uploads/results/northwest-inland-classic2015-10-17-17-13-46.pdf,data/raw/results/2015/northwest-inland-classic2015-10-17-17-13-46.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2015-queens-open,2015,2015-10-17,https://files.trackie.com/uploads/results/queens-open2015-10-17-16-34-45.pdf,data/raw/results/2015/queens-open2015-10-17-16-34-45.pdf,pdf,?,
+2015-windsor-open,2015,2015-10-17,https://files.trackie.com/uploads/results/windsor-open2015-10-17-15-10-20.pdf,data/raw/results/2015/windsor-open2015-10-17-15-10-20.pdf,pdf,?,
+2015-running-room-grand-prix-5,2015,2015-10-17,https://files.trackie.com/uploads/results/running-room-grand-prix-52015-10-24-17-56-59.pdf,data/raw/results/2015/running-room-grand-prix-52015-10-24-17-56-59.pdf,pdf,?,
+2015-princeton-xc-inv-u-of-guelph,2015,2015-10-17,https://www.trackie.com/results/princeton-xc-inv-u-of-guelph/4595/,data/raw/results/2015/4595_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-und-on-pynn-classic-open-u-of-manitoba,2015,2015-10-17,https://files.trackie.com/uploads/results/und-on-pynn-classic-open-u-of-manitoba2015-10-18-03-46-17.pdf,data/raw/results/2015/und-on-pynn-classic-open-u-of-manitoba2015-10-18-03-46-17.pdf,pdf,?,
+2015-brock-open,2015,2015-10-24,https://files.trackie.com/uploads/results/brock-open2015-10-25-17-58-58.pdf,data/raw/results/2015/brock-open2015-10-25-17-58-58.pdf,pdf,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace1,data/raw/results/2015/2015BCXCChampionshipsRace1.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace2,data/raw/results/2015/2015BCXCChampionshipsRace2.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace10,data/raw/results/2015/2015BCXCChampionshipsRace10.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace9,data/raw/results/2015/2015BCXCChampionshipsRace9.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace6,data/raw/results/2015/2015BCXCChampionshipsRace6.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace7,data/raw/results/2015/2015BCXCChampionshipsRace7.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace8,data/raw/results/2015/2015BCXCChampionshipsRace8.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace4,data/raw/results/2015/2015BCXCChampionshipsRace4.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace5,data/raw/results/2015/2015BCXCChampionshipsRace5.html,html,?,
+2015-bc-provincial-championships,2015,2015-10-24,http://racedaytiming.ca/results/2015BCXCChampionshipsRace3,data/raw/results/2015/2015BCXCChampionshipsRace3.html,html,?,
+2015-aus-cross-country-championships,2015,2015-10-31,https://files.trackie.com/uploads/results/aus-cross-country-championships2015-10-31-14-12-13.pdf,data/raw/results/2015/aus-cross-country-championships2015-10-31-14-12-13.pdf,pdf,?,
+2015-stewart-cup,2015,2015-10-31,https://files.trackie.com/uploads/results/stewart-cup2015-10-31-17-33-14.pdf,data/raw/results/2015/stewart-cup2015-10-31-17-33-14.pdf,pdf,?,
+2015-oua-xc-championships,2015,2015-10-31,http://speedrivertiming.com/res/oua15wt.htm,data/raw/results/2015/oua15wt.htm,html,F,
+2015-oua-xc-championships,2015,2015-10-31,http://speedrivertiming.com/res/oua15mt.htm,data/raw/results/2015/oua15mt.htm,html,M,
+2015-chris-mccubbins-manitoba-cross-country-champs,2015,2015-10-31,https://www.trackie.com/results/chris-mccubbins-manitoba-cross-country-champs/4602/,data/raw/results/2015/4602_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2015-rseq-championnat-provincial,2015,2015-10-31,https://files.trackie.com/uploads/results/rseq-championnat-provincial2015-11-01-05-10-25.pdf,data/raw/results/2015/rseq-championnat-provincial2015-11-01-05-10-25.pdf,pdf,?,
+2015-cis-xc-championships,2015,2015-11-14,http://speedrivertiming.com/res/cis15mt.htm,data/raw/results/2015/cis15mt.htm,html,M,
+2015-cis-xc-championships,2015,2015-11-14,http://speedrivertiming.com/res/cis15wt.htm,data/raw/results/2015/cis15wt.htm,html,F,
+2016-lake-padden-relay,2016,2016-09-03,https://files.trackie.com/uploads/results/lake-padden-relay2016-09-08-05-45-21.pdf,data/raw/results/2016/lake-padden-relay2016-09-08-05-45-21.pdf,pdf,?,
+2016-western-purple-and-white-intrasquad,2016,2016-09-09,https://files.trackie.com/uploads/results/western-purple-and-white-intrasquad2016-09-10-10-19-48.pdf,data/raw/results/2016/western-purple-and-white-intrasquad2016-09-10-10-19-48.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016oa_10.txt,data/raw/results/2016/2016oa_10.txt,txt,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016oa_10.pdf,data/raw/results/2016/2016oa_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016cats_10.txt,data/raw/results/2016/2016cats_10.txt,txt,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016cats_10.pdf,data/raw/results/2016/2016cats_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016gender_10.txt,data/raw/results/2016/2016gender_10.txt,txt,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016gender_10.pdf,data/raw/results/2016/2016gender_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016alpha_10.pdf,data/raw/results/2016/2016alpha_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016teams_10.pdf,data/raw/results/2016/2016teams_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016catawards_10.pdf,data/raw/results/2016/2016catawards_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016genderawards_10.pdf,data/raw/results/2016/2016genderawards_10.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016oa_5.txt,data/raw/results/2016/2016oa_5.txt,txt,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016oa_5.pdf,data/raw/results/2016/2016oa_5.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016cats_5.txt,data/raw/results/2016/2016cats_5.txt,txt,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016cats_5.pdf,data/raw/results/2016/2016cats_5.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016gender_5.txt,data/raw/results/2016/2016gender_5.txt,txt,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016gender_5.pdf,data/raw/results/2016/2016gender_5.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016alpha_5.pdf,data/raw/results/2016/2016alpha_5.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016teams_5.pdf,data/raw/results/2016/2016teams_5.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016catawards_5.pdf,data/raw/results/2016/2016catawards_5.pdf,pdf,?,
+2016-dinos-dash,2016,2016-09-10,http://www.racepro.ca/races/dinodash/2016genderawards_5.pdf,data/raw/results/2016/2016genderawards_5.pdf,pdf,?,
+2016-windsor-blue-gold-intersquad,2016,2016-09-10,https://www.trackie.com/results/windsor-blue-gold-intersquad/5608/,data/raw/results/2016/5608_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-husson-harrier-invitational,2016,2016-09-10,https://files.trackie.com/uploads/results/husson-harrier-invitational2016-09-11-03-55-14.pdf,data/raw/results/2016/husson-harrier-invitational2016-09-11-03-55-14.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2016-laurentian-open,2016,2016-09-11,https://files.trackie.com/uploads/results/laurentian-open2016-09-11-14-17-41.pdf,data/raw/results/2016/laurentian-open2016-09-11-14-17-41.pdf,pdf,?,
+2016-bison-time-trial,2016,2016-09-15,https://www.trackie.com/results/bison-time-trial/5613/,data/raw/results/2016/5613_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-buffalo-invitational,2016,2016-09-16,https://files.trackie.com/uploads/results/buffalo-invitational2016-09-17-08-47-00.pdf,data/raw/results/2016/buffalo-invitational2016-09-17-08-47-00.pdf,pdf,?,
+2016-mcgill-open,2016,2016-09-17,https://files.trackie.com/uploads/results/mcgill-open2016-09-17-14-21-50.pdf,data/raw/results/2016/mcgill-open2016-09-17-14-21-50.pdf,pdf,?,
+2016-aus-league-meet-1-acadia-xc,2016,2016-09-17,https://www.trackie.com/results/aus-league-meet-1-acadia-xc/5617/,data/raw/results/2016/5617_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-u-of-r-cougar-trot-x-country,2016,2016-09-17,https://files.trackie.com/uploads/results/u-of-r-cougar-trot-x-country2016-09-18-03-54-23.pdf,data/raw/results/2016/u-of-r-cougar-trot-x-country2016-09-18-03-54-23.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2016-yellow-jacket-invitational,2016,2016-09-17,https://www.trackie.com/results/yellow-jacket-invitational/5620/,data/raw/results/2016/5620_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-bowdoin-invitational,2016,2016-09-17,https://files.trackie.com/uploads/results/bowdoin-invitational2016-09-18-03-59-24.pdf,data/raw/results/2016/bowdoin-invitational2016-09-18-03-59-24.pdf,pdf,?,
+2016-sundodger-invitational,2016,2016-09-17,https://files.trackie.com/uploads/results/sundodger-invitational2016-09-18-04-18-04.pdf,data/raw/results/2016/sundodger-invitational2016-09-18-04-18-04.pdf,pdf,?,
+2016-universite-de-moncton-xc-classic,2016,2016-09-24,https://www.trackie.com/results/universite-de-moncton-xc-classic/5409/,data/raw/results/2016/5409_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-cadl-invitation,2016,2016-09-24,https://files.trackie.com/uploads/results/cadl-invitation2016-09-29-02-22-30.pdf,data/raw/results/2016/cadl-invitation2016-09-29-02-22-30.pdf,pdf,?,
+2016-invitation-sherbrooke,2016,2016-09-24,https://files.trackie.com/uploads/results/invitation-sherbrooke2016-09-25-17-10-41.pdf,data/raw/results/2016/invitation-sherbrooke2016-09-25-17-10-41.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2016-western-international-invitational,2016,2016-09-24,https://files.trackie.com/uploads/results/western-international-invitational2016-09-24-10-42-56.pdf,data/raw/results/2016/western-international-invitational2016-09-24-10-42-56.pdf,pdf,?,
+2016-roy-griak-invitational,2016,2016-09-24,http://www.gophersports.com/sports/m-xc/spec-rel/roy-griak-invitational-results.html,,,M,DOWNLOAD FAILED: HTTP 404
+2016-trail-trot,2016,2016-09-25,http://zone4.ca/results.asp?id=8275&cat=all,data/raw/results/2016/results.asp_id=8275-cat=all.html,html,?,
+2016-trail-trot,2016,2016-09-25,http://zone4.ca/results.asp?id=8274&cat=all,data/raw/results/2016/results.asp_id=8274-cat=all.html,html,?,
+2016-north-face-dirty-feet-trail-run-4,2016,2016-09-25,http://www.dirtyfeet.ca/results-2/,,,?,"DOWNLOAD FAILED: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+2016-uw-eau-claire-blugold-invite,2016,2016-09-30,https://files.trackie.com/uploads/results/uw-eau-claire-blugold-invite2016-10-01-04-59-37.pdf,data/raw/results/2016/uw-eau-claire-blugold-invite2016-10-01-04-59-37.pdf,pdf,?,
+2016-rouge-et-or-invitation,2016,2016-10-01,https://files.trackie.com/uploads/results/rouge-et-or-invitation2016-10-01-15-56-29.pdf,data/raw/results/2016/rouge-et-or-invitation2016-10-01-15-56-29.pdf,pdf,?,
+2016-sault-college-invitational,2016,2016-10-01,https://files.trackie.com/uploads/results/sault-college-invitational2016-10-02-05-50-28.pdf,data/raw/results/2016/sault-college-invitational2016-10-02-05-50-28.pdf,pdf,?,
+2016-don-mills-open,2016,2016-10-01,https://files.trackie.com/uploads/results/don-mills-open2016-10-03-08-48-40.pdf,data/raw/results/2016/don-mills-open2016-10-03-08-48-40.pdf,pdf,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AB.html,data/raw/results/2016/R100116AB.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AC.html,data/raw/results/2016/R100116AC.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AD.html,data/raw/results/2016/R100116AD.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AE.html,data/raw/results/2016/R100116AE.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AF.html,data/raw/results/2016/R100116AF.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AG.html,data/raw/results/2016/R100116AG.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AH.html,data/raw/results/2016/R100116AH.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AI.html,data/raw/results/2016/R100116AI.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AL.html,data/raw/results/2016/R100116AL.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AM.html,data/raw/results/2016/R100116AM.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AN.html,data/raw/results/2016/R100116AN.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AQ.html,data/raw/results/2016/R100116AQ.html,html,?,
+2016-paul-short-run,2016,2016-10-01,http://runhigh.com/2016RESULTS/R100116AP.html,data/raw/results/2016/R100116AP.html,html,?,
+2016-greater-louisville-classic,2016,2016-10-01,https://files.trackie.com/uploads/results/greater-louisville-classic2016-10-02-03-45-34.pdf,data/raw/results/2016/greater-louisville-classic2016-10-02-03-45-34.pdf,pdf,?,
+2016-university-of-saskatchewan-open,2016,2016-10-01,https://www.trackie.com/results/university-of-saskatchewan-open/5647/,data/raw/results/2016/5647_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-charles-bowles-invitational,2016,2016-10-01,http://livestats.willamette.edu/bowles/,data/raw/results/2016/bowles.html,html,?,
+2016-mike-woods-geneseo-xc-invitational,2016,2016-10-01,https://www.trackie.com/results/mike-woods-geneseo-xc-invitational/5752/,data/raw/results/2016/5752_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-aus-league-meet-3-halifax-xc,2016,2016-10-08,https://files.trackie.com/uploads/results/aus-league-meet-3-halifax-xc2016-10-08-16-25-34.pdf,data/raw/results/2016/aus-league-meet-3-halifax-xc2016-10-08-16-25-34.pdf,pdf,?,
+2016-western-washington-classic,2016,2016-10-08,https://files.trackie.com/uploads/results/western-washington-classic2016-10-09-12-54-33.pdf,data/raw/results/2016/western-washington-classic2016-10-09-12-54-33.pdf,pdf,?,
+2016-bradley-classic,2016,2016-10-14,http://shazamracing.com/bradley-classic-peoria-il-2/,,,?,DOWNLOAD FAILED: HTTP 404
+2016-crimson-classic,2016,2016-10-14,http://live.pttiming.com/xc-ptt.html?mid=102,data/raw/results/2016/xc-ptt.html_mid=102,html,?,
+2016-rseq-aus-interlock-unb-stu-xc-invitational,2016,2016-10-15,https://files.trackie.com/uploads/results/rseq-aus-interlock-unb-stu-xc-invitational2016-10-17-10-25-14.pdf,data/raw/results/2016/rseq-aus-interlock-unb-stu-xc-invitational2016-10-17-10-25-14.pdf,pdf,?,
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2012/09/16AugustanaACAC5kmResults.pdf,data/raw/results/2016/16AugustanaACAC5kmResults.pdf,html,?,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2012/09/16AugustanaACAC8kmResults.pdf,data/raw/results/2016/16AugustanaACAC8kmResults.pdf,html,?,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2012/09/2016GPRCGP4women.pdf,data/raw/results/2016/2016GPRCGP4women.pdf,html,F,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2012/09/2016GPRCGP4men.pdf,data/raw/results/2016/2016GPRCGP4men.pdf,html,?,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2016/09/2016LakelandGP3women.pdf,data/raw/results/2016/2016LakelandGP3women.pdf,html,F,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2016/09/2016LakelandGP3men.pdf,data/raw/results/2016/2016LakelandGP3men.pdf,html,?,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2016/09/2016SAITGP2women.pdf,data/raw/results/2016/2016SAITGP2women.pdf,html,F,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2016/09/2016SAITGP2men.pdf,data/raw/results/2016/2016SAITGP2men.pdf,html,?,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2016/09/2016ConcordiaGP1women.pdf,data/raw/results/2016/2016ConcordiaGP1women.pdf,html,F,expected PDF but got HTML
+2016-running-room-grand-prix-5-augustana,2016,2016-10-15,http://augustanarunning.ca/wp-content/uploads/2016/09/2016ConcordiaGP1men.pdf,data/raw/results/2016/2016ConcordiaGP1men.pdf,html,?,expected PDF but got HTML
+2016-queens-invitational,2016,2016-10-15,https://files.trackie.com/uploads/results/queens-invitational2016-10-15-14-47-31.pdf,data/raw/results/2016/queens-invitational2016-10-15-14-47-31.pdf,pdf,?,
+2016-canisius-alumni-classic,2016,2016-10-15,https://www.trackie.com/results/canisius-alumni-classic/5723/,data/raw/results/2016/5723_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-ron-pynn-invitational,2016,2016-10-15,https://www.trackie.com/results/ron-pynn-invitational/5725/,data/raw/results/2016/5725_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-northwest-inland-cross-country-classic,2016,2016-10-15,https://files.trackie.com/uploads/results/northwest-inland-cross-country-classic2016-10-16-05-01-07.pdf,data/raw/results/2016/northwest-inland-cross-country-classic2016-10-16-05-01-07.pdf,pdf,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41127,data/raw/results/2016/display-results.xhtml_raceid=41127.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41128,data/raw/results/2016/display-results.xhtml_raceid=41128.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41129,data/raw/results/2016/display-results.xhtml_raceid=41129.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41130,data/raw/results/2016/display-results.xhtml_raceid=41130.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41131,data/raw/results/2016/display-results.xhtml_raceid=41131.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41132,data/raw/results/2016/display-results.xhtml_raceid=41132.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41133,data/raw/results/2016/display-results.xhtml_raceid=41133.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41134,data/raw/results/2016/display-results.xhtml_raceid=41134.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41135,data/raw/results/2016/display-results.xhtml_raceid=41135.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41136,data/raw/results/2016/display-results.xhtml_raceid=41136.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41137,data/raw/results/2016/display-results.xhtml_raceid=41137.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41138,data/raw/results/2016/display-results.xhtml_raceid=41138.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,https://www.sportstats.ca/display-results.xhtml?raceid=41222,data/raw/results/2016/display-results.xhtml_raceid=41222.html,html,?,
+2016-capital-xc-challenge,2016,2016-10-15,http://results.sportstats.ca/res2016/cxcc_teamscores.html,,,?,DOWNLOAD FAILED: HTTP 404
+2016-university-of-toronto-open,2016,2016-10-16,https://files.trackie.com/uploads/results/university-of-toronto-open2016-10-16-11-53-17.pdf,data/raw/results/2016/university-of-toronto-open2016-10-16-11-53-17.pdf,pdf,?,
+2016-reino-keski-salmi-memorial,2016,2016-10-16,http://www.interiorrunningassociation.com/reino-run-8k.html,,,?,DOWNLOAD FAILED: HTTP 404
+2016-brock-open,2016,2016-10-22,https://files.trackie.com/uploads/results/brock-open2016-10-22-17-00-08.pdf,data/raw/results/2016/brock-open2016-10-22-17-00-08.pdf,pdf,?,
+2016-saskatchewan-age-class,2016,2016-10-22,https://files.trackie.com/uploads/results/saskatchewan-age-class2016-10-25-04-20-51.pdf,data/raw/results/2016/saskatchewan-age-class2016-10-25-04-20-51.pdf,pdf,?,
+2016-kal-park-cross-country,2016,2016-10-23,http://www.interiorrunningassociation.com/kal-park-9k.html,,,?,DOWNLOAD FAILED: HTTP 404
+2016-bc-cross-country-championships,2016,2016-10-29,http://racedaytiming.ca/results.html,,,?,DOWNLOAD FAILED: HTTP 404
+2016-aus-cross-country-championships,2016,2016-10-29,https://files.trackie.com/uploads/results/aus-cross-country-championships2016-10-29-13-28-36.pdf,data/raw/results/2016/aus-cross-country-championships2016-10-29-13-28-36.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,https://www.trackie.com/track-and-field/results_docs/rseq2016-xc.pdf,,,?,DOWNLOAD FAILED: HTTP 404
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/1-bf.pdf,data/raw/results/2016/1-bf.pdf,pdf,F,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/1-bf-equipes.pdf,data/raw/results/2016/1-bf-equipes.pdf,pdf,F,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/2-bg.pdf,data/raw/results/2016/2-bg.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/2-bg-equipes.pdf,data/raw/results/2016/2-bg-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/3-cf.pdf,data/raw/results/2016/3-cf.pdf,pdf,F,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/3-cf-equipes.pdf,data/raw/results/2016/3-cf-equipes.pdf,pdf,F,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/4-cg.pdf,data/raw/results/2016/4-cg.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/4-cg-equipes.pdf,data/raw/results/2016/4-cg-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/9-juvf.pdf,data/raw/results/2016/9-juvf.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/9-juvf-equipes.pdf,data/raw/results/2016/9-juvf-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/10-juvh.pdf,data/raw/results/2016/10-juvh.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/10-juvh-equipes.pdf,data/raw/results/2016/10-juvh-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/junf-v2.pdf,data/raw/results/2016/junf-v2.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/junf-equipes-v2.pdf,data/raw/results/2016/junf-equipes-v2.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/junh-v2.pdf,data/raw/results/2016/junh-v2.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/junh-equipes-v2.pdf,data/raw/results/2016/junh-equipes-v2.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/5-senf.pdf,data/raw/results/2016/5-senf.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/5-senf-equipe.pdf,data/raw/results/2016/5-senf-equipe.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/6-senh.pdf,data/raw/results/2016/6-senh.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/6-senh-equipe.pdf,data/raw/results/2016/6-senh-equipe.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/11-vetf.pdf,data/raw/results/2016/11-vetf.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/11-veth.pdf,data/raw/results/2016/11-veth.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/11-veth-equipes.pdf,data/raw/results/2016/11-veth-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/8-collf.pdf,data/raw/results/2016/8-collf.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/8-collf-equipes.pdf,data/raw/results/2016/8-collf-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/7-collh.pdf,data/raw/results/2016/7-collh.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/7-collh-equipes.pdf,data/raw/results/2016/7-collh-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/5-unif.pdf,data/raw/results/2016/5-unif.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/5-unif-equipes.pdf,data/raw/results/2016/5-unif-equipes.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/6-unih.pdf,data/raw/results/2016/6-unih.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/6-unih-equipe.pdf,data/raw/results/2016/6-unih-equipe.pdf,pdf,?,
+2016-championnats-provinciaux-civils-collegial,2016,2016-10-29,http://athletisme-quebec.ca/medias/11-csr.pdf,data/raw/results/2016/11-csr.pdf,pdf,?,
+2016-stewart-cup,2016,2016-10-29,https://files.trackie.com/uploads/results/stewart-cup2016-10-30-05-06-02.pdf,data/raw/results/2016/stewart-cup2016-10-30-05-06-02.pdf,pdf,?,
+2016-chris-mccubbins-provincial-cross-country-championship,2016,2016-10-29,https://files.trackie.com/uploads/results/chris-mccubbins-provincial-cross-country-championship2016-10-31-15-38-17.pdf,data/raw/results/2016/chris-mccubbins-provincial-cross-country-championship2016-10-31-15-38-17.pdf,pdf,?,
+2016-larry-nicholas-memorial,2016,2016-10-30,http://www.kelownarunningclub.com/pages/larry-nicholas.html,,,?,DOWNLOAD FAILED: HTTP 404
+2016-oua-championship,2016,2016-10-30,https://www.trackie.com/results/oua-championship/5662/,data/raw/results/2016/5662_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2016-cis-u-sports-cross-country-championship,2016,2016-11-12,http://speedrivertiming.com/res/cismt16.htm,data/raw/results/2016/cismt16.htm,html,M,
+2016-cis-u-sports-cross-country-championship,2016,2016-11-12,http://speedrivertiming.com/res/ciswt16.htm,data/raw/results/2016/ciswt16.htm,html,F,
+2017-laurentian-open-ramsey-tour,2017,2017-09-10,https://files.trackie.com/uploads/results/laurentian-open-ramsey-tour2017-09-10-18-02-54.pdf,data/raw/results/2017/laurentian-open-ramsey-tour2017-09-10-18-02-54.pdf,pdf,?,
+2017-u-of-buffalo-stampede-invite,2017,2017-09-15,https://www.trackie.com/results/u-of-buffalo-stampede-invite/6358/,data/raw/results/2017/6358_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-thompson-rivers-university-xc-invitational,2017,2017-09-16,https://www.trackie.com/results/thompson-rivers-university-xc-invitational/6362/,data/raw/results/2017/6362_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-unb-stu-invitational,2017,2017-09-16,https://www.trackie.com/results/unb-stu-invitational/6366/,data/raw/results/2017/6366_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-u-of-r-cougar-trot-cross-country,2017,2017-09-16,https://files.trackie.com/uploads/results/u-of-r-cougar-trot-cross-country2017-09-17-05-41-30.pdf,data/raw/results/2017/u-of-r-cougar-trot-cross-country2017-09-17-05-41-30.pdf,pdf,?,
+2017-queens-xc-open,2017,2017-09-16,https://files.trackie.com/uploads/results/queens-xc-open2017-09-16-15-42-44.pdf,data/raw/results/2017/queens-xc-open2017-09-16-15-42-44.pdf,pdf,?,
+2017-sundodger-invite,2017,2017-09-16,https://files.trackie.com/uploads/results/sundodger-invite2017-09-17-05-46-13.pdf,data/raw/results/2017/sundodger-invite2017-09-17-05-46-13.pdf,pdf,?,
+2017-roy-griak-invitational-cross-country,2017,2017-09-23,https://files.trackie.com/uploads/results/roy-griak-invitational-cross-country2017-09-23-13-56-26.pdf,data/raw/results/2017/roy-griak-invitational-cross-country2017-09-23-13-56-26.pdf,pdf,?,
+2017-invitation-vert-or,2017,2017-09-23,https://files.trackie.com/uploads/results/invitation-vert-or2017-09-24-04-16-52.pdf,data/raw/results/2017/invitation-vert-or2017-09-24-04-16-52.pdf,pdf,?,
+2017-smu-dal-cross-country-invitational,2017,2017-09-23,https://files.trackie.com/uploads/results/smu-dal-cross-country-invitational2017-09-23-14-05-44.pdf,data/raw/results/2017/smu-dal-cross-country-invitational2017-09-23-14-05-44.pdf,pdf,?,
+2017-western-international,2017,2017-09-23,https://files.trackie.com/uploads/results/western-international2017-09-24-07-15-38.pdf,data/raw/results/2017/western-international2017-09-24-07-15-38.pdf,pdf,?,
+2017-purple-valley-classic,2017,2017-09-23,https://www.trackie.com/results/purple-valley-classic/6382/,data/raw/results/2017/6382_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-paul-short-run,2017,2017-09-29,http://www.runhigh.com/2017RESULTS/R092917A1A.html,data/raw/results/2017/R092917A1A.html,html,?,
+2017-classique-de-cross-country-udem,2017,2017-09-30,http://www.anb.ca/documents/uploads/UdeM%20XC%20Classic%202017%20Results.pdf,data/raw/results/2017/UdeM XC Classic 2017 Results.pdf,pdf,?,
+2017-u-of-s-sled-dog-open-cross-country,2017,2017-09-30,https://www.trackie.com/results/u-of-s-sled-dog-open-cross-country/6399/,data/raw/results/2017/6399_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-don-mills-open,2017,2017-09-30,https://www.trackie.com/results/don-mills-open/6400/,data/raw/results/2017/6400_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-greater-louisville-classic,2017,2017-09-30,http://files.milesplit.us/live_results/279503/index.html,,,?,"DOWNLOAD FAILED: ConnectionError: HTTPConnectionPool(host='files.milesplit.us', port=80): Max retries exceeded with url: /live_results/279503/index.html ("
+2017-charles-bowles-willamette-invite,2017,2017-09-30,http://livestats.willamette.edu/bowles/,data/raw/results/2016/bowles.html,html,?,
+2017-indiana-invite,2017,2017-09-30,http://iuhoosiers.com/documents/2017/9/30/2017_Sam_Bell_Invitational_Womens_Results.pdf,data/raw/results/2017/2017_Sam_Bell_Invitational_Womens_Results.pdf,html,F,expected PDF but got HTML
+2017-indiana-invite,2017,2017-09-30,http://iuhoosiers.com/documents/2017/9/30/2017_Sam_Bell_Invitational_Mens_Results.pdf,data/raw/results/2017/2017_Sam_Bell_Invitational_Mens_Results.pdf,html,M,expected PDF but got HTML
+2017-3th-annual-mike-woods-geneseo-xc-invite,2017,2017-09-30,https://www.trackie.com/results/3th-annual-mike-woods-geneseo-xc-invite/6504/,data/raw/results/2017/6504_trackie_page.html,html,F,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-invitation-rouge-et-or-cross-country,2017,2017-10-07,https://files.trackie.com/uploads/results/invitation-rouge-et-or-cross-country2017-10-07-16-43-47.pdf,data/raw/results/2017/invitation-rouge-et-or-cross-country2017-10-07-16-43-47.pdf,pdf,?,
+2017-wwu-classic,2017,2017-10-08,http://grfx.cstv.com/photos/schools/wwu/sports/c-xc/auto_pdf/2017-18/box_score/stats_20171007aaa.pdf,,,?,DOWNLOAD FAILED: HTTP 503
+2017-marauder-bayfront-open,2017,2017-10-13,https://files.trackie.com/uploads/results/results_men.7k_2017_marauder_bayfront.pdf,data/raw/results/2017/results_men.7k_2017_marauder_bayfront.pdf,pdf,?,
+2017-bradley-pink-classic,2017,2017-10-13,https://files.trackie.com/uploads/results/BradleyPinkClassic2017XC.pdf,data/raw/results/2017/BradleyPinkClassic2017XC.pdf,pdf,?,
+2017-princeton-invite,2017,2017-10-14,https://www.trackie.com/results/princeton-invite/6417/,data/raw/results/2017/6417_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2017-ronn-pynn-invitational,2017,2017-10-14,https://files.trackie.com/uploads/results/2017-Ronn-Pynn_Invitational.pdf,data/raw/results/2017/2017-Ronn-Pynn_Invitational.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2017-stfx-cross-country-invitational,2017,2017-10-14,https://files.trackie.com/uploads/results/StFX_Invitational_Men_2017.pdf,data/raw/results/2017/StFX_Invitational_Men_2017.pdf,pdf,?,
+2017-northwest-inland-classic,2017,2017-10-14,https://files.trackie.com/uploads/results/Inland_D12017.pdf,data/raw/results/2017/Inland_D12017.pdf,pdf,?,
+2017-capital-xc-challenge-open-university,2017,2017-10-14,https://files.trackie.com/uploads/results/Jim-Howe-Memorial-XC_Race-Individual-Results-Men.pdf,data/raw/results/2017/Jim-Howe-Memorial-XC_Race-Individual-Results-Men.pdf,pdf,M,
+2017-reino-run-8k,2017,2017-10-15,http://www.interiorrunningassociation.com/reino-run-8k.html,,,?,DOWNLOAD FAILED: HTTP 404
+2017-emu-fall-classic,2017,2017-10-20,https://files.trackie.com/uploads/results/2017_10_20_EMU_Fall_Classic.pdf,data/raw/results/2017/2017_10_20_EMU_Fall_Classic.pdf,pdf,?,
+2017-sask-age-class-x-country-championship,2017,2017-10-21,https://files.trackie.com/uploads/results/2017Provincial-Age-Class.pdf,data/raw/results/2017/2017Provincial-Age-Class.pdf,pdf,?,
+2017-brock-xc-open,2017,2017-10-21,https://files.trackie.com/uploads/results/2017-Brock-Open-RESULTS.pdf,data/raw/results/2017/2017-Brock-Open-RESULTS.pdf,pdf,?,
+2017-larry-nicholas-memorial-9k,2017,2017-10-22,http://www.kelownarunningclub.com/pages/larry-nicholas.html,,,?,DOWNLOAD FAILED: HTTP 404
+2017-bc-cross-country-championships,2017,2017-10-28,http://racedaytiming.ca/results.html,,,?,DOWNLOAD FAILED: HTTP 404
+2017-stewart-cup,2017,2017-10-28,https://files.trackie.com/uploads/results/2017StewartCupResultsFULL.pdf,data/raw/results/2017/2017StewartCupResultsFULL.pdf,pdf,?,
+2017-chris-mccubbins-age-group-cross-country-championship,2017,2017-10-28,https://files.trackie.com/uploads/results/2017AthleticsManitobaXCChamps.pdf,data/raw/results/2017/2017AthleticsManitobaXCChamps.pdf,pdf,?,
+2017-championnats-provinciaux-cross-country-colegial-universitaire-et-civils,2017,2017-10-28,https://files.trackie.com/uploads/results/RSEQ-Full2017-XC.pdf,data/raw/results/2017/RSEQ-Full2017-XC.pdf,pdf,?,
+2017-subway-aus-championship,2017,2017-10-28,https://files.trackie.com/uploads/results/2017_Subway_AUS-s_Cross_Country_Championship_-_results.pdf,data/raw/results/2017/2017_Subway_AUS-s_Cross_Country_Championship_-_results.pdf,pdf,?,
+2017-oua-xc-championships,2017,2017-10-28,http://www.windsortiming.com/LiveResults/2017/OUACross/,data/raw/results/2017/OUACross.html,html,?,
+2017-usports-cross-country-championship,2017,2017-11-12,http://racedaytiming.ca/results/2017USPORTSXCMen,data/raw/results/2017/2017USPORTSXCMen.html,html,?,
+2017-usports-cross-country-championship,2017,2017-11-12,http://racedaytiming.ca/results/2017USPORTSXCWomen,data/raw/results/2017/2017USPORTSXCWomen.html,html,F,
+2018-fisu-cross-country-champs,2018,2018-04-07,https://files.trackie.com/uploads/results/2018FISUXCResults.pdf,data/raw/results/2018/2018FISUXCResults.pdf,pdf,?,
+2018-sundodger-invitational,2018,2018-09-08,https://files.trackie.com/uploads/results/2018_Sundodger_Results.pdf,data/raw/results/2018/2018_Sundodger_Results.pdf,pdf,?,
+2018-laurentian-university-xc,2018,2018-09-09,https://files.trackie.com/uploads/results/2018-laurentian-open-results.pdf,data/raw/results/2018/2018-laurentian-open-results.pdf,pdf,?,
+2018-u-of-buffalo-stampede-invite,2018,2018-09-14,https://www.trackie.com/results/u-of-buffalo-stampede-invite/7029/,data/raw/results/2018/7029_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2018-bison-time-trial,2018,2018-09-14,https://files.trackie.com/uploads/results/2018_BISON_TIME_TRIAL_RESULTS.pdf,data/raw/results/2018/2018_BISON_TIME_TRIAL_RESULTS.pdf,pdf,?,
+2018-queens-invitational,2018,2018-09-15,https://files.trackie.com/uploads/results/QUENXC-18.pdf,data/raw/results/2018/QUENXC-18.pdf,pdf,?,
+2018-upei-invitational,2018,2018-09-15,https://files.trackie.com/uploads/results/upei_senior_ALL.pdf,data/raw/results/2018/upei_senior_ALL.pdf,pdf,?,
+2018-cougar-trot,2018,2018-09-15,https://files.trackie.com/uploads/results/2018-Cougar-Trot-Results.pdf,data/raw/results/2018/2018-Cougar-Trot-Results.pdf,pdf,?,
+2018-mcgill-invitational,2018,2018-09-15,https://files.trackie.com/uploads/results/2018McGillResults.pdf,data/raw/results/2018/2018McGillResults.pdf,pdf,?,
+2018-bill-salter-western-international,2018,2018-09-22,https://files.trackie.com/uploads/results/revised-results_men-8k_2018-bill-salter-wi.pdf,data/raw/results/2018/revised-results_men-8k_2018-bill-salter-wi.pdf,pdf,?,
+2018-st-fx-invitational,2018,2018-09-22,https://files.trackie.com/uploads/results/StFX_Invitational_Cross_Country_results_2018.pdf,data/raw/results/2018/StFX_Invitational_Cross_Country_results_2018.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2018-st-olaf-invitational,2018,2018-09-22,https://www.trackie.com/results/st-olaf-invitational/7037/,data/raw/results/2018/7037_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2018-vancouver-spirit-run,2018,2018-09-23,http://vancouverspiritrun.com/results/,data/raw/results/2018/results.html,html,?,
+2018-loyola-lakefront-invite,2018,2018-09-29,https://www.trackie.com/results/loyola-lakefront-invite/7039/,data/raw/results/2018/7039_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AB.html,data/raw/results/2018/R092918AB.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AB.pdf,data/raw/results/2018/R092918AB.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AC.html,data/raw/results/2018/R092918AC.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AC.pdf,data/raw/results/2018/R092918AC.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AD.html,data/raw/results/2018/R092918AD.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AD.pdf,data/raw/results/2018/R092918AD.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AE.html,data/raw/results/2018/R092918AE.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AE.pdf,data/raw/results/2018/R092918AE.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AF.html,data/raw/results/2018/R092918AF.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AF.pdf,data/raw/results/2018/R092918AF.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AG.html,data/raw/results/2018/R092918AG.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AG.pdf,data/raw/results/2018/R092918AG.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AH.html,data/raw/results/2018/R092918AH.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AH.pdf,data/raw/results/2018/R092918AH.pdf,pdf,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AI.html,data/raw/results/2018/R092918AI.html,html,?,
+2018-paul-short-run,2018,2018-09-29,http://runhigh.com/2018RESULTS/R092918AI.pdf,data/raw/results/2018/R092918AI.pdf,pdf,?,
+2018-don-mills-open,2018,2018-09-29,https://www.trackie.com/results/don-mills-open/7041/,data/raw/results/2018/7041_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2018-u-of-saskatchewan-sled-dog-open,2018,2018-09-29,https://files.trackie.com/uploads/results/2018-UofS-Sled-Dog-Cross-Country-Open-all-Competitors.pdf,data/raw/results/2018/2018-UofS-Sled-Dog-Cross-Country-Open-all-Competitors.pdf,pdf,?,
+2018-stanford-invitational,2018,2018-09-29,http://www.rtspt.com/events/stanford/xcinvite18/,data/raw/results/2018/xcinvite18.html,html,?,
+2018-sherbrooke-xc-open,2018,2018-09-29,https://files.trackie.com/uploads/results/vert-et-or-2018-180929-m-f.pdf,data/raw/results/2018/vert-et-or-2018-180929-m-f.pdf,pdf,M,
+2018-40th-annual-mike-woods-geneseo-invite,2018,2018-09-29,https://www.trackie.com/results/40th-annual-mike-woods-geneseo-invite/7141/,data/raw/results/2018/7141_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2018-marauders-bayfront-open,2018,2018-10-12,https://files.trackie.com/uploads/results/2018-marauder-bayfront-final1.pdf,data/raw/results/2018/2018-marauder-bayfront-final1.pdf,pdf,?,
+2018-texas-a-m-arturo-barrios-invite,2018,2018-10-13,https://files.trackie.com/uploads/results/2018TexasAM_Results.pdf,data/raw/results/2018/2018TexasAM_Results.pdf,pdf,?,
+2018-princeton-invitational,2018,2018-10-13,https://www.tfrrs.org/results/xc/13881/Princeton_Cross_Country_Invitational,data/raw/results/2018/Princeton_Cross_Country_Invitational.html,html,?,
+2018-udem-invitational,2018,2018-10-13,https://www.trackie.com/results/udem-invitational/7049/,data/raw/results/2018/7049_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2018-vikes-xc-invitational,2018,2018-10-13,https://racedaytiming.ca/results.html,,,?,DOWNLOAD FAILED: HTTP 404
+2018-northwest-inland-classic,2018,2018-10-13,https://files.trackie.com/uploads/results/2018_Inland_Empire.pdf,data/raw/results/2018/2018_Inland_Empire.pdf,pdf,?,
+2018-und-ron-pynn-invitational,2018,2018-10-13,https://files.trackie.com/uploads/results/2018_Ron_Pynn_Classic_Results.pdf,data/raw/results/2018/2018_Ron_Pynn_Classic_Results.pdf,pdf,?,
+2018-capital-xc-challenge-jim-howe-open,2018,2018-10-13,https://www.sportstats.ca/display-results.xhtml?raceid=94510,data/raw/results/2018/display-results.xhtml_raceid=94510.html,html,?,
+2018-capital-xc-challenge-jim-howe-open,2018,2018-10-13,https://www.sportstats.ca/display-results.xhtml?raceid=97858,data/raw/results/2018/display-results.xhtml_raceid=97858.html,html,?,
+2018-capital-xc-challenge-jim-howe-open,2018,2018-10-13,https://www.sportstats.ca/display-results.xhtml?raceid=94511,data/raw/results/2018/display-results.xhtml_raceid=94511.html,html,?,
+2018-capital-xc-challenge-jim-howe-open,2018,2018-10-13,https://www.sportstats.ca/display-results.xhtml?raceid=97859,data/raw/results/2018/display-results.xhtml_raceid=97859.html,html,?,
+2018-capital-xc-challenge-jim-howe-open,2018,2018-10-13,http://results.sportstats.ca/res2018/CapitalXC_saturday_jim.htm,,,?,DOWNLOAD FAILED: HTTP 404
+2018-emu-fall-classic,2018,2018-10-19,https://emueagles.com/documents/2018/10/19//2018_10_19_EMU_Fall_Classic_Finish_Order.pdf?id=5639,data/raw/results/2018/2018_10_19_EMU_Fall_Classic_Finish_Order.pdf_id=5639,html,?,
+2018-brock-open,2018,2018-10-20,https://files.trackie.com/uploads/results/2018-Brock-Open-Results.pdf,data/raw/results/2018/2018-Brock-Open-Results.pdf,pdf,?,
+2018-oua-xc-championships,2018,2018-10-27,https://files.trackie.com/uploads/results/2018OUAXCResults2.pdf,data/raw/results/2018/2018OUAXCResults2.pdf,pdf,?,
+2018-aus-championships,2018,2018-10-27,https://files.trackie.com/uploads/results/2018_AUS_Cross_Country_Championship_Results.pdf,data/raw/results/2018/2018_AUS_Cross_Country_Championship_Results.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace1_1.5km,data/raw/results/2018/2018BCXCRace1_1.5km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace2_2km,data/raw/results/2018/2018BCXCRace2_2km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace3_2km,data/raw/results/2018/2018BCXCRace3_2km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace4_6km,data/raw/results/2018/2018BCXCRace4_6km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace4_8km,data/raw/results/2018/2018BCXCRace4_8km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace5_8km,data/raw/results/2018/2018BCXCRace5_8km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace6_3km,data/raw/results/2018/2018BCXCRace6_3km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace7_3km,data/raw/results/2018/2018BCXCRace7_3km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace8_3km,data/raw/results/2018/2018BCXCRace8_3km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace9_4km,data/raw/results/2018/2018BCXCRace9_4km.html,html,?,
+2018-bc-xc-champs,2018,2018-10-27,https://racedaytiming.ca/results/2018BCXCRace10_5km,data/raw/results/2018/2018BCXCRace10_5km.html,html,?,
+2018-rseq-championship,2018,2018-10-27,https://files.trackie.com/uploads/results/RSEQ2018XC.pdf,data/raw/results/2018/RSEQ2018XC.pdf,pdf,?,
+2018-stewart-cup,2018,2018-10-28,https://files.trackie.com/uploads/results/Stewart-Cup-Results-2018.pdf,data/raw/results/2018/Stewart-Cup-Results-2018.pdf,pdf,?,
+2018-chris-mccubbins-manitoba-xc-champs,2018,2018-10-28,https://files.trackie.com/uploads/results/2018-10-29-15-57-00-827961249-494881.pdf,data/raw/results/2018/2018-10-29-15-57-00-827961249-494881.pdf,pdf,?,
+2018-u-sports-championships,2018,2018-11-10,https://speedrivertiming.com/res/usxc18mt.htm,data/raw/results/2018/usxc18mt.htm,html,M,
+2018-u-sports-championships,2018,2018-11-10,https://speedrivertiming.com/res/usxc18wt.htm,data/raw/results/2018/usxc18wt.htm,html,F,
+2018-u-sports-championships,2018,2018-11-10,https://runsignup.com/Race/Results/68950/?embed&resultSetId=137220,data/raw/results/2018/68950_embed-resultSetId=137220.html,html,?,
+2019-western-purple-white-intrasquad,2019,2019-09-07,https://files.trackie.com/uploads/results/2019-intrasquad_womens-5k-results.pdf,data/raw/results/2019/2019-intrasquad_womens-5k-results.pdf,pdf,F,
+2019-ramsey-tour-laurentian-open-varsity-5km,2019,2019-09-08,https://files.trackie.com/uploads/results/2019-laurentian-open-5km-results.pdf,data/raw/results/2019/2019-laurentian-open-5km-results.pdf,pdf,?,
+2019-manitoba-bisons-time-trial,2019,2019-09-12,https://files.trackie.com/uploads/results/2019_BISON_TIME_TRIAL_RESULTS.pdf,data/raw/results/2019/2019_BISON_TIME_TRIAL_RESULTS.pdf,pdf,?,
+2019-mcgill-open-cross-country-meet,2019,2019-09-13,https://files.trackie.com/uploads/results/McGillXC2019Results.pdf,data/raw/results/2019/McGillXC2019Results.pdf,pdf,?,
+2019-university-buffalo-stampede,2019,2019-09-13,https://files.trackie.com/uploads/results/2019-UB_Stampedes_Results.pdf,data/raw/results/2019/2019-UB_Stampedes_Results.pdf,pdf,?,
+2019-spiked-shoe-invite,2019,2019-09-13,https://files.trackie.com/uploads/results/2019-Spiked-Shoe_Invite.pdf,data/raw/results/2019/2019-Spiked-Shoe_Invite.pdf,pdf,?,
+2019-17th-annual-cougar-trot,2019,2019-09-14,https://files.trackie.com/uploads/results/2019_cougar_trot_results.pdf,data/raw/results/2019/2019_cougar_trot_results.pdf,pdf,?,
+2019-central-washington-university-xc,2019,2019-09-14,https://files.trackie.com/uploads/results/19XC_CWU_Invite_Results.pdf,data/raw/results/2019/19XC_CWU_Invite_Results.pdf,pdf,?,
+2019-stfx-cross-country-invitational,2019,2019-09-21,https://files.trackie.com/uploads/results/2019XInvitationalResults.pdf,data/raw/results/2019/2019XInvitationalResults.pdf,pdf,?,
+2019-steve-burgess-memorial-race,2019,2019-09-21,https://www.racepro.ca/steveburgess/,data/raw/results/2019/steveburgess.html,html,?,
+2019-bill-salter-western-international,2019,2019-09-21,https://files.trackie.com/uploads/results/results_2019-western-invite.pdf,data/raw/results/2019/results_2019-western-invite.pdf,pdf,?,
+2019-st-olaf-invite,2019,2019-09-21,http://www.fastfinishtiming.com/19CCRoadResults/OlafInviteWomen6k.htm,,,F,DOWNLOAD FAILED: HTTP 404
+2019-st-olaf-invite,2019,2019-09-21,http://www.fastfinishtiming.com/19CCRoadResults/OlafInviteMen8k.htm,,,?,DOWNLOAD FAILED: HTTP 404
+2019-loyola-lakefront-invite,2019,2019-09-27,https://files.trackie.com/uploads/results/2019-Loyola-Lakefront-results.pdf,data/raw/results/2019/2019-Loyola-Lakefront-results.pdf,pdf,?,
+2019-uofs-sled-dog-open,2019,2019-09-28,https://files.trackie.com/uploads/results/2019-Sled-Dog-XC-Results-All-Version-2.pdf,data/raw/results/2019/2019-Sled-Dog-XC-Results-All-Version-2.pdf,pdf,?,
+2019-invitation-vert-or,2019,2019-09-28,https://files.trackie.com/uploads/results/2019-190928.pdf,data/raw/results/2019/2019-190928.pdf,pdf,?,
+2019-victoria-vikes-invite,2019,2019-09-28,https://www.trackie.com/results/victoria-vikes-invite/7718/,data/raw/results/2019/7718_trackie_page.html,html,MF,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2019-paul-short-run,2019,2019-10-05,http://results.tfmeetpro.com/Mitchell_Timing/46_th_Lehigh_Paul_Short_Run/,data/raw/results/2019/46_th_Lehigh_Paul_Short_Run.html,html,?,
+2019-capital-xc-challenge,2019,2019-10-05,https://files.trackie.com/uploads/results/capital-xc-university-open-results.pdf,data/raw/results/2019/capital-xc-university-open-results.pdf,pdf,?,
+2019-don-mills-open,2019,2019-10-05,https://www.speedrivertiming.com/res/dm19.htm,data/raw/results/2019/dm19.htm,html,?,
+2019-acadia-invitational,2019,2019-10-05,https://files.trackie.com/uploads/results/Acadia_Invitational_2019.pdf,data/raw/results/2019/Acadia_Invitational_2019.pdf,pdf,?,scanned/image-only PDF (no text layer)
+2019-marauder-bayfront-open,2019,2019-10-11,http://sportmadesimple.com/results/Marauder/index.html,data/raw/results/2019/index.html,html,?,
+2019-course-uqam-aus-rseq-interlock,2019,2019-10-12,https://files.trackie.com/uploads/results/uquam-2019-results.pdf,data/raw/results/2019/uquam-2019-results.pdf,pdf,?,
+2019-hoffman-invitational,2019,2019-10-12,https://www.trackie.com/results/hoffman-invitational/7711/,data/raw/results/2019/7711_trackie_page.html,html,M,inline results in Trackie page body (parse the <main> block); sexes_guess from page text
+2019-northwest-inland-classic,2019,2019-10-12,https://files.trackie.com/uploads/results/2019_Inland_Empire_Championships.pdf,data/raw/results/2019/2019_Inland_Empire_Championships.pdf,pdf,?,
+2019-western-washington-classic,2019,2019-10-12,https://files.trackie.com/uploads/results/10.12.19_XC_WWU Classic.pdf,data/raw/results/2019/10.12.19_XC_WWU Classic.pdf,pdf,?,
+2019-ubco-invite,2019,2019-10-12,https://files.trackie.com/uploads/results/2019-UBCO_invite_results.pdf,data/raw/results/2019/2019-UBCO_invite_results.pdf,pdf,?,
+2019-vic-matthews-invite,2019,2019-10-18,https://www.speedrivertiming.com/res/vm19.htm,data/raw/results/2019/vm19.htm,html,?,
+2019-und-ron-pynn-invite,2019,2019-10-19,https://files.trackie.com/uploads/results/ron_pynn_cc_10.19.19_1.pdf,data/raw/results/2019/ron_pynn_cc_10.19.19_1.pdf,pdf,?,
+2019-bc-cross-country-championships,2019,2019-10-26,https://racedaytiming.ca/results/2019BCXCRace4-8K,data/raw/results/2019/2019BCXCRace4-8K.html,html,?,
+2019-oua-cross-country-championships,2019,2019-10-26,http://sportmadesimple.com/results/OUAXC19/index.html,data/raw/results/2019/7701_index.html,html,?,
+2019-rseq-cross-country-champs,2019,2019-10-26,https://www.sportstats.ca/display-results.xhtml?raceid=102484,data/raw/results/2019/display-results.xhtml_raceid=102484.html,html,?,
+2019-canada-west-cross-country-champs,2019,2019-10-26,https://files.trackie.com/uploads/results/CANWEST-2019-Overall.pdf,data/raw/results/2019/CANWEST-2019-Overall.pdf,pdf,?,
+2019-subway-aus-championships,2019,2019-10-26,https://files.trackie.com/uploads/results/2019-AUS-Final-updated-oct-27.pdf,data/raw/results/2019/2019-AUS-Final-updated-oct-27.pdf,pdf,?,
+2019-chris-mccubbins-manitoba-champs,2019,2019-10-27,https://files.trackie.com/uploads/results/2019-10-27-23-08-02-1568090481-494881.pdf,data/raw/results/2019/2019-10-27-23-08-02-1568090481-494881.pdf,pdf,?,
+2019-u-sports-cross-country-championships,2019,2019-11-09,https://runsignup.com/race/results/?raceId=82972,data/raw/results/2019/results_raceId=82972.html,html,?,

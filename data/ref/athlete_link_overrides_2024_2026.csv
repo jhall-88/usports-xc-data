@@ -1,0 +1,9 @@
+sex,name_keys,season_from,season_to,team_code,team_raw_regex,athlete_id,reason
+M,sambennett,2023,2023,,Campbellsville,M:x:bennett-sam,"E01: keeps the 2010-23 grouping (a 2023 US college row, likely another runner); the scorer's 2010-23 pre-check compares the athlete partition"
+M,mackenzielascelle,2022,2023,,,M:x:lascelle-mackenzie,E02: keeps the 2010-23 grouping of two club / junior rows; the 2024-25 Victoria rows keep their own id (profile_id can group them for display)
+F,alexjobin,2023,2023,,,F:x:jobin-alex,E03: keeps the 2010-23 grouping of an unattached 2023 row
+F,alexandreajobin,2023,2023,,,F:x:jobin-alexandrea,E03: keeps the 2010-23 grouping of an unattached 2023 row
+M,williamcowling,2026,2026,GUEL,,M:cowling-will,"F01: nickname / full first name, Guelph 2023-24 and 2026: same school; one runner"
+M,tazchunthomastse|tszthomastse|thomastse,2026,2026,YORK,,M:tse-thomas,"D (name leak), York 2026: a bracketed preferred name split one runner into three ids"
+M,joeliu,2024,2026,WEST,,M:liu-joe@2024WEST,"F15: the Western 2024 runner is not the Concordia 2011 runner (13 years apart, common name): split"
+M,matthewoniel,2026,2026,OTTA,,M:oneill-matthew,"Hoffmann 2026 (TFRRS) prints O'Niel for the Ottawa runner listed as O'Neill in three other 2026 races (same school, same season): one runner"

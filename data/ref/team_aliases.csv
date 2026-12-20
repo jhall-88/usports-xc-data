@@ -1,0 +1,589 @@
+alias_normalised,team_code,team_name,conference,is_usports,context,notes
+ACA,ACAD,Acadia University,AUS,1,,from pdfA_common
+ACADIA,ACAD,Acadia University,AUS,1,,from teams.py
+ACADIA AXEMEN,ACAD,Acadia University,AUS,1,,from teams.py
+ACADIA AXEMEN AND AXEWOMEN,ACAD,Acadia University,AUS,1,,from merge-step
+ACADIA AXEMEN AX,ACAD,Acadia University,AUS,1,,from merge-step
+ACADIA AXEMEN AXEWOMEN,ACAD,Acadia University,AUS,1,,from html_common
+ACADIA AXEWOMEN,ACAD,Acadia University,AUS,1,,from teams.py
+ACADIA GRADS,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+ACADIA UNINVERSITY,ACAD,Acadia University,AUS,1,,from backfill merge (2010-13); typo
+ACADIA UNIVERSITY,ACAD,Acadia University,AUS,1,,from html_common
+ACADIA UNIVERSITY AXEWOMEN,ACAD,Acadia University,AUS,1,,from pdfA_common
+ACD,ACAD,Acadia University,AUS,1,us_meet_unsafe,from teams.py
+AIGLES BLEUS,MONC,Université de Moncton,AUS,1,,from pdfA_common
+ALBERTA,ALBE,University of Alberta,CW,1,,from teams.py
+ALBERTA BEARS A,ALBE,University of Alberta,CW,1,,"from backfill merge (2010-13); A squad, 2011-13 Saskatchewan Open"
+ALBERTA GOLDEN BEARS,ALBE,University of Alberta,CW,1,,from teams.py
+ALBERTA GOLDEN BEARS AND PANDAS,ALBE,University of Alberta,CW,1,,from merge-step
+ALBERTA GOLDEN BEARS PANDAS,ALBE,University of Alberta,CW,1,,from teams.py
+ALBERTA PANDAS,ALBE,University of Alberta,CW,1,,from teams.py
+ALGOMA,ALGO,Algoma University,OUA,1,,from teams.py
+ALGOMA THUNDERBIRDS,ALGO,Algoma University,OUA,1,,from html_common
+ALGOMA U,ALGO,Algoma University,OUA,1,,from pdfA_common
+ALGOMA UNIVERSITY,ALGO,Algoma University,OUA,1,,from teams.py
+ALGOMA UNIVERSITY THUNDERBIRDS,ALGO,Algoma University,OUA,1,,from merge-step
+ALUMNI,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+ALUMNI WATERLOO,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+AUGUSTANA COLLEGE,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+BEARS PANDAS,ALBE,University of Alberta,CW,1,,from backfill merge (2010-13); Stewart Memorial / Stewart Cup
+BISON ATHLET,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+BISONS,,,,,,from merge-step; ambiguous: mascot only; team inferred per athlete from same-season races
+BRITISH COLUMB,UBC,University of British Columbia,CW,1,,from pdfA_common
+BRITISH COLUMBIA,UBC,University of British Columbia,CW,1,,from html_common
+BROCK,BROC,Brock University,OUA,1,,from teams.py
+BROCK BADGERS,BROC,Brock University,OUA,1,,from teams.py
+BROCK RUNNING CLUB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+BROCK UNIVERSITY,BROC,Brock University,OUA,1,,from teams.py
+C A SHERBROOKE,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+C A UNIVERSITE LAVAL,LAVA,Université Laval,RSEQ,1,,from teams.py
+CALGARY,CALG,University of Calgary,CW,1,,from teams.py
+CALGARY DINOS,CALG,University of Calgary,CW,1,,from teams.py
+CALGARY PHOE,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+CAPE BRETON,CAPE,Cape Breton University,AUS,1,,from teams.py
+CAPE BRETON CAPERS,CAPE,Cape Breton University,AUS,1,,from pdfA_common
+CAPE BRETON UNIVERSITY,CAPE,Cape Breton University,AUS,1,,from pdfA_common
+CARABINS,UdeM,Université de Montréal,RSEQ,1,,from teams.py
+CARABINS UDEM,UdeM,Université de Montréal,RSEQ,1,,from merge-step
+CARABINS UNIVERSITE,UdeM,Université de Montréal,RSEQ,1,,from pdfA_common
+CARLETON,CARL,Carleton University,RSEQ,1,us_meet_unsafe,from teams.py
+CARLETON NORDIC,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+CARLETON RAVEN,CARL,Carleton University,RSEQ,1,,from merge-step
+CARLETON RAVENS,CARL,Carleton University,RSEQ,1,,from teams.py
+CARLETON UNIV,CARL,Carleton University,RSEQ,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 'Carleton Univ.' at 2013 Hamilton College; Carleton College prints 'College')
+CARLETON UNIVERSITY,CARL,Carleton University,RSEQ,1,,from teams.py
+CBU,CAPE,Cape Breton University,AUS,1,us_meet_unsafe,from teams.py
+CHICOUTIMI,,,,,,from backfill merge (2010-13); ambiguous: UQAC or Cegep de Chicoutimi; team inferred per athlete from same-season races
+CITADINS,UQAM,UQAM Citadins,RSEQ,1,,from teams.py
+CLUB U MONTREAL,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+CLUB UDEM,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+CONCORDIA,CONC,Concordia University,RSEQ,1,us_meet_unsafe,from teams.py
+CONCORDIA STINGER,CONC,Concordia University,RSEQ,1,,from merge-step
+CONCORDIA STINGERS,CONC,Concordia University,RSEQ,1,,from teams.py
+CONCORDIA UNIVERSITY,CONC,Concordia University,RSEQ,1,us_meet_unsafe,from pdfA_common
+COUGARS,,,,,,from merge-step; ambiguous: mascot only (Regina or Mount Royal); team inferred per athlete from same-season races
+DAL,DALH,Dalhousie University,AUS,1,us_meet_unsafe,from teams.py
+DALHOUSE,DALH,Dalhousie University,AUS,1,,from pdfA_common
+DALHOUSE TIGERS,DALH,Dalhousie University,AUS,1,,from pdfA_common
+DALHOUSIE,DALH,Dalhousie University,AUS,1,,from teams.py
+DALHOUSIE CLUB,,,,0,,from backfill merge (2010-13); club entry
+DALHOUSIE TIGER,DALH,Dalhousie University,AUS,1,,from merge-step
+DALHOUSIE TIGERS,DALH,Dalhousie University,AUS,1,,from teams.py
+DALHOUSIE UN,DALH,Dalhousie University,AUS,1,,from pdfA_common
+DALHOUSIE UNIVERISITY,DALH,Dalhousie University,AUS,1,,from html_common
+DALHOUSIE UNIVERISTY,DALH,Dalhousie University,AUS,1,,from html_common
+DALHOUSIE UNIVERSITY,DALH,Dalhousie University,AUS,1,,from html_common
+DATHOUSIE TIGERS,DALH,Dalhousie University,AUS,1,,from merge-step
+DE SHERBROOKE,SHER,Université de Sherbrooke,RSEQ,1,,from pdfA_common
+DU QC A CHICOUTIMI,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from pdfA_common
+DU QC A MONTREAL,UQAM,UQAM Citadins,RSEQ,1,,from pdfA_common
+DU QC A TROIS RIVIERES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from pdfA_common
+ECOLE DE TEC,ETS,École de technologie supérieure,RSEQ,1,,from merge-step
+ECOLE DE TECHNOLOGIE SUPERIEURE,ETS,École de technologie supérieure,RSEQ,1,,from merge-step
+ETS,ETS,École de technologie supérieure,RSEQ,1,us_meet_unsafe,from teams.py
+ETS PIRANHAS,ETS,École de technologie supérieure,RSEQ,1,,from merge-step
+GOLDEN HAWKS,,,,,,from merge-step; ambiguous: mascot only; team inferred per athlete from same-season races
+GRANT MACEWAN,MACE,MacEwan University,CW,1,,from merge-step
+GRANT MACEWAN UNIVERSITY,MACE,MacEwan University,CW,1,,from merge-step
+GUELPH,GUEL,University of Guelph,OUA,1,,from teams.py
+GUELPH GRYPHONS,GUEL,University of Guelph,OUA,1,,from teams.py
+GUEST,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+HUSKIES,,,,,,from merge-step; ambiguous: mascot only (Saskatchewan or Saint Mary's); team inferred per athlete from same-season races
+HUSKIES GREEN,SASK,University of Saskatchewan,CW,1,,"from backfill merge (2010-13); squad colours are Saskatchewan's, Stewart Memorial 2013"
+HUSKIES WHITE,SASK,University of Saskatchewan,CW,1,,from backfill merge (2010-13); squad colours are Saskatchewan's
+INUK,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from pdfA_common
+INUK UQAC,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from backfill merge (2010-13); 2012 Rouge et Or
+L ETS,ETS,École de technologie supérieure,RSEQ,1,,from teams.py
+L UQAC,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from teams.py
+L UQTR,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from teams.py
+LAKEHEAD,LAKE,Lakehead University,OUA,1,,from teams.py
+LAKEHEAD T WOLVES,LAKE,Lakehead University,OUA,1,,"from backfill merge (2010-13); 2012 CIS, 2013 OUA"
+LAKEHEAD THNDERWL,LAKE,Lakehead University,OUA,1,,from pdfA_common
+LAKEHEAD THNDRWOLVES,LAKE,Lakehead University,OUA,1,,from pdfA_common
+LAKEHEAD THUNDER WOLVES,LAKE,Lakehead University,OUA,1,,from merge-step
+LAKEHEAD THUNDERWOLV,LAKE,Lakehead University,OUA,1,,from pdfA_common
+LAKEHEAD THUNDERWOLVES,LAKE,Lakehead University,OUA,1,,from teams.py
+LAKEHEAD THUNDRWLVS,LAKE,Lakehead University,OUA,1,,from merge-step 29 Nov 2026 (M1 team alias audit; Hy-Tek truncation at 2018 OUA champs)
+LAKEHEAD UNIVERISTY,LAKE,Lakehead University,OUA,1,,from merge-step 29 Nov 2026 (M1 team alias audit; typo at 2014 Don Mills)
+LAKEHEAD UNIVERSITY,LAKE,Lakehead University,OUA,1,,from teams.py
+LAU CHICOUTIMI,,,,,,from backfill merge (2010-13); ambiguous: name fragment + 'Chicoutimi' (2013 interlock); team inferred per athlete
+LAURENTIAN,LAUR,Laurentian University,OUA,1,us_meet_unsafe,from teams.py
+LAURENTIAN LADY VEES,LAUR,Laurentian University,OUA,1,,from backfill merge (2010-13); women's mascot
+LAURENTIAN UNIVE,LAUR,Laurentian University,OUA,1,,from html_common
+LAURENTIAN UNIVERSITY,LAUR,Laurentian University,OUA,1,,from teams.py
+LAURENTIAN VOYAGER,LAUR,Laurentian University,OUA,1,,from pdfA_common
+LAURENTIAN VOYAGERS,LAUR,Laurentian University,OUA,1,,from pdfA_common
+LAURENTIAN VOYAGEURS,LAUR,Laurentian University,OUA,1,,from teams.py
+LAURENTIAN VOYAGUERS,LAUR,Laurentian University,OUA,1,,from html_common
+LAURIER,WLAU,Wilfrid Laurier University,OUA,1,,from teams.py
+LAURIER BRANTFORD,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+LAURIER GOLDEN HAWKS,WLAU,Wilfrid Laurier University,OUA,1,,from teams.py
+LAVAL,LAVA,Université Laval,RSEQ,1,,from teams.py
+LAVAL ROUGE ET OR,LAVA,Université Laval,RSEQ,1,,from html_common
+LETH,LETH,University of Lethbridge,CW,1,us_meet_unsafe,from pdfA_common
+LETHBRIDGE,LETH,University of Lethbridge,CW,1,,from teams.py
+LETHBRIDGE PRONGHORN,LETH,University of Lethbridge,CW,1,,from merge-step
+LETHBRIDGE PRONGHORNS,LETH,University of Lethbridge,CW,1,,from teams.py
+MAC MARAUDERS,MCMA,McMaster University,OUA,1,,from merge-step
+MACEWAN,MACE,MacEwan University,CW,1,,from merge-step
+MACEWAN GRIFFINS,MACE,MacEwan University,CW,1,,from merge-step
+MACEWAN U,MACE,MacEwan University,CW,1,,from merge-step
+MACEWAN UNIVERSITY,MACE,MacEwan University,CW,1,,from merge-step
+MACU,MACE,MacEwan University,CW,1,,from merge-step
+MANITOBA,MANI,University of Manitoba,CW,1,,from teams.py
+MANITOBA BISON,MANI,University of Manitoba,CW,1,,from merge-step
+MANITOBA BISONS,MANI,University of Manitoba,CW,1,,from teams.py
+MCGILL,MCGI,McGill University,RSEQ,1,,from teams.py
+MCGILL MARTLETS,MCGI,McGill University,RSEQ,1,,from teams.py
+MCGILL MARTLETS REDBIRDS,MCGI,McGill University,RSEQ,1,,from merge-step
+MCGILL MARTLETS REDMEN,MCGI,McGill University,RSEQ,1,,from html_common
+MCGILL OLYMPIC CLUB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+MCGILL REDBIRDS,MCGI,McGill University,RSEQ,1,,from teams.py
+MCGILL REDMEN,MCGI,McGill University,RSEQ,1,,from pdfA_common
+MCGILL U,MCGI,McGill University,RSEQ,1,,from merge-step
+MCGILL UNIV,MCGI,McGill University,RSEQ,1,,from pdfA_common
+MCGILL UNIVERSITY,MCGI,McGill University,RSEQ,1,,from teams.py
+MCMASTER,MCMA,McMaster University,OUA,1,,from teams.py
+MCMASTER MARAUDER,MCMA,McMaster University,OUA,1,,from pdfA_common
+MCMASTER MARAUDERS,MCMA,McMaster University,OUA,1,,from teams.py
+MCMASTER UNIVERSITY,MCMA,McMaster University,OUA,1,,from teams.py
+MEMORIAL,MEM,Memorial University,AUS,1,us_meet_unsafe,from teams.py
+MEMORIAL SEA HAW,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL SEA HAWKS,MEM,Memorial University,AUS,1,,from html_common
+MEMORIAL SEAHAWKS,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL U,MEM,Memorial University,AUS,1,,from html_common
+MEMORIAL UNI,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL UNIV,MEM,Memorial University,AUS,1,,from pdfA_common
+MEMORIAL UNIVERSITY,MEM,Memorial University,AUS,1,us_meet_unsafe,from teams.py
+MEMORIAL UNIVERSITY OF,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL UNIVERSITY OF NE,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL UNIVERSITY OF NEWFOUNDLAN,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL UNIVERSITY OF NEWFOUNDLAND,MEM,Memorial University,AUS,1,,from merge-step
+MEMORIAL UNIVERSITY SEAHAWKS,MEM,Memorial University,AUS,1,,from pdfA_common
+MGILL,MCGI,McGill University,RSEQ,1,,from pdfA_common
+MNC,MONC,Université de Moncton,AUS,1,us_meet_unsafe,from teams.py
+MONCTON,MONC,Université de Moncton,AUS,1,,from teams.py
+MONCTON AIGLES BLE,MONC,Université de Moncton,AUS,1,,from merge-step
+MONCTON AIGLES BLEU,MONC,Université de Moncton,AUS,1,,from html_common
+MONCTON AIGLES BLEUS,MONC,Université de Moncton,AUS,1,,from html_common
+MONTR AL CARABINS,UdeM,Université de Montréal,RSEQ,1,,from html_common
+MONTREAL,UdeM,Université de Montréal,RSEQ,1,,from teams.py
+MONTREAL CARABINS,UdeM,Université de Montréal,RSEQ,1,,from merge-step
+MOUNT ALLISON,MTA,Mount Allison University,AUS,1,,from teams.py
+MOUNT ALLISON MOUNTIES,MTA,Mount Allison University,AUS,1,,from pdfA_common
+MOUNT ROYAL,MRU,Mount Royal University,CW,1,,from merge-step; Canada West member (code MRU); not seen in 2014-2019 results
+MOUNT ROYAL COUGARS,MRU,Mount Royal University,CW,1,,from merge-step
+MOUNT ROYAL UNIVERSITY,MRU,Mount Royal University,CW,1,,from pdfA_common
+MRU,MRU,Mount Royal University,CW,1,,from pdfA_common
+MTA,MTA,Mount Allison University,AUS,1,us_meet_unsafe,from teams.py
+MU,MACE,MacEwan University,CW,1,us_meet_unsafe,from merge-step; 2019 CW champs 'MU' = MacEwan University (same athletes race as MacEwan elsewhere in 2019)
+MUN,MEM,Memorial University,AUS,1,us_meet_unsafe,from teams.py
+NEW BRUNSWICK,,,,,,"from backfill merge (2010-13); ambiguous: the province or UNB; the 2013 interlock / CIS runners are UNB in their other 2013 races (resolved per athlete), the one 2016 runner (Shayne Dobson, Moncton 2010-13 and 2017) is not"
+NIPISSING,NIPI,Nipissing University,OUA,1,,from teams.py
+NIPISSING LAKERS,NIPI,Nipissing University,OUA,1,,from teams.py
+NIPISSING UNIVERSITY,NIPI,Nipissing University,OUA,1,,from teams.py
+NIPPISING LAKERS,NIPI,Nipissing University,OUA,1,,from html_common
+NIPPISSING UNIVE,NIPI,Nipissing University,OUA,1,,from pdfA_common
+NIPPISSING UNIVERSITY,NIPI,Nipissing University,OUA,1,,from html_common
+OPEN,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+OTTAWA,OTTA,University of Ottawa,OUA,1,us_meet_unsafe,from teams.py
+OTTAWA GEE GEE,OTTA,University of Ottawa,OUA,1,,from merge-step
+OTTAWA GEE GEES,OTTA,University of Ottawa,OUA,1,,from teams.py
+OTTAWA LIONS,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+OTTAWA LIONS T F C,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+PATRIOTES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from teams.py
+PATRIOTES UQTR,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from html_common
+PEI,UPEI,University of Prince Edward Island,AUS,1,us_meet_unsafe,from teams.py
+QUEBEC A MONTREAL,UQAM,UQAM Citadins,RSEQ,1,,from backfill merge (2010-13); 'Universite du Quebec a Montreal' without the prefix
+QUEEN S,QUEE,Queen's University,OUA,1,us_meet_unsafe,from teams.py
+QUEEN S ALUMNAE LDRC,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+QUEEN S ALUMNI,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+QUEEN S EXH,QUEE,Queen's University,OUA,1,,from pdfA_common
+QUEEN S GAEL,QUEE,Queen's University,OUA,1,,from merge-step
+QUEEN S GAELS,QUEE,Queen's University,OUA,1,,from teams.py
+QUEEN S GOLDEN GAEL,QUEE,Queen's University,OUA,1,,from pdfA_common
+QUEEN S GOLDEN GAELS,QUEE,Queen's University,OUA,1,,from pdfA_common
+QUEEN S UNIVERSITY,QUEE,Queen's University,OUA,1,,from teams.py
+QUEENS,QUEE,Queen's University,OUA,1,us_meet_unsafe,from teams.py
+QUEENS GAEL,QUEE,Queen's University,OUA,1,,from merge-step
+QUEENS GAELS,QUEE,Queen's University,OUA,1,,from teams.py
+QUEENS UNIVERSITY,QUEE,Queen's University,OUA,1,us_meet_unsafe,from pdfA_common
+REDS,UNB,University of New Brunswick,AUS,1,us_meet_unsafe,from teams.py
+REGINA,REGI,University of Regina,CW,1,us_meet_unsafe,from teams.py
+REGINA COUGAR,REGI,University of Regina,CW,1,,from merge-step
+REGINA COUGARS,REGI,University of Regina,CW,1,,from teams.py
+RMC,RMC,Royal Military College,OUA,1,,from teams.py
+RMC EXH,RMC,Royal Military College,OUA,1,,from merge-step
+RMC OF CANADA,RMC,Royal Military College,OUA,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2013 Hamilton College)
+RMC PALADINS,RMC,Royal Military College,OUA,1,,from merge-step
+RMCC,RMC,Royal Military College,OUA,1,,from merge-step
+ROUGE ET OR,LAVA,Université Laval,RSEQ,1,,from teams.py
+ROUGE ET OR LAVAL,LAVA,Université Laval,RSEQ,1,,from merge-step
+ROYAL MILITARY COLLE,RMC,Royal Military College,OUA,1,,from backfill merge (2010-13); Hy-Tek truncation; 'ROYAL MILITARY COLLE 3' = RMC runner 3 at Queen's Inv.
+ROYAL MILITARY COLLEGE,RMC,Royal Military College,OUA,1,,from teams.py
+ROYAL MILITARY COLLEGE OF CANADA,RMC,Royal Military College,OUA,1,,from merge-step
+RYERSON,RYER,Toronto Metropolitan (Ryerson),OUA,1,,from teams.py
+RYERSON RAMS,RYER,Toronto Metropolitan (Ryerson),OUA,1,,from teams.py
+RYERSON UNIVERSITY,RYER,Toronto Metropolitan (Ryerson),OUA,1,,from html_common
+SAINT MARY S,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+SAINT MARY S HUS,STMA,Saint Mary's University,AUS,1,,from merge-step
+SAINT MARY S HUSKIES,STMA,Saint Mary's University,AUS,1,,from merge-step
+SAINT MARY S UNIVERSITY,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from merge-step
+SAINT MARYS,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+SAINT MARYS HUSKIES,STMA,Saint Mary's University,AUS,1,,from merge-step
+SAINT MARYS UNIVERSITY,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from merge-step
+SAINT THOMAS,STTH,St. Thomas University,AUS,1,us_meet_unsafe,from backfill merge (2010-13); 2012 AUS champs (also a US school name)
+SASK HUSKIES GREEN,SASK,University of Saskatchewan,CW,1,,from backfill merge (2010-13); squad colours are Saskatchewan's (Saint Mary's is maroon)
+SASK HUSKIES WHITE,SASK,University of Saskatchewan,CW,1,,from backfill merge (2010-13); squad colours are Saskatchewan's
+SASKATCHEWAN,SASK,University of Saskatchewan,CW,1,,from teams.py
+SASKATCHEWAN HUS,SASK,University of Saskatchewan,CW,1,,from html_common
+SASKATCHEWAN HUSKIE,SASK,University of Saskatchewan,CW,1,,from merge-step
+SASKATCHEWAN HUSKIES,SASK,University of Saskatchewan,CW,1,,from teams.py
+SHERBROOKE,SHER,Université de Sherbrooke,RSEQ,1,,from teams.py
+SHERBROOKE CLUB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+SHERBROOKE V,SHER,Université de Sherbrooke,RSEQ,1,,from merge-step
+SHERBROOKE VERT ET O,SHER,Université de Sherbrooke,RSEQ,1,,from merge-step
+SHERBROOKE VERT ET OR,SHER,Université de Sherbrooke,RSEQ,1,,from html_common
+SHERBROOKE VERT ETOR,SHER,Université de Sherbrooke,RSEQ,1,,from merge-step
+SHERBROOKE VERT OR,SHER,Université de Sherbrooke,RSEQ,1,,from pdfA_common
+SMU,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+ST F UNIVERSITY,STFX,St. Francis Xavier University,AUS,1,,from backfill merge (2010-13); 2013 StFX meet
+ST F X,STFX,St. Francis Xavier University,AUS,1,,from html_common
+ST F X X MEN X WOMEN,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+ST FRANCIS,STFX,St. Francis Xavier University,AUS,1,us_meet_unsafe,from pdfA_common
+ST FRANCIS X,STFX,St. Francis Xavier University,AUS,1,,from pdfA_common
+ST FRANCIS XAV,STFX,St. Francis Xavier University,AUS,1,,from pdfA_common
+ST FRANCIS XAVIER,STFX,St. Francis Xavier University,AUS,1,,from teams.py
+ST FRANCIS XAVIER UNIVERS,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+ST FRANCIS XAVIER UNIVERSITY,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+ST FRANCIS XAVIER X,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+ST FRANCIS XAVIER X MEN X WOMEN,STFX,St. Francis Xavier University,AUS,1,,from html_common
+ST FX,STFX,St. Francis Xavier University,AUS,1,,from teams.py
+ST FX X MEN,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+ST FX X WOMEN,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+ST MARY,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+ST MARY S,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+ST MARY S HUS,STMA,Saint Mary's University,AUS,1,,from merge-step
+ST MARY S HUSKIES,STMA,Saint Mary's University,AUS,1,,from html_common
+ST MARY S U,STMA,Saint Mary's University,AUS,1,,from html_common
+ST MARY S UNIVERSITY,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from merge-step
+ST MARYS,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+ST MARYS HUSKIES,STMA,Saint Mary's University,AUS,1,,from pdfA_common
+ST MARYS UNIVERSITY,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from merge-step
+ST THOMAS,STTH,St. Thomas University,AUS,1,us_meet_unsafe,from teams.py
+ST THOMAS TOMMI,STTH,St. Thomas University,AUS,1,,from merge-step
+ST THOMAS TOMMIES,STTH,St. Thomas University,AUS,1,,from html_common
+ST THOMAS U,STTH,St. Thomas University,AUS,1,us_meet_unsafe,from merge-step
+ST THOMAS UNIV,STTH,St. Thomas University,AUS,1,us_meet_unsafe,from merge-step
+ST THOMAS UNIVERSITY,STTH,St. Thomas University,AUS,1,us_meet_unsafe,from teams.py
+ST THOMAS V,STTH,St. Thomas University,AUS,1,,from merge-step
+STF,STFX,St. Francis Xavier University,AUS,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 'StFХ' with a Cyrillic Х at 2014 RSEQ-AUS interlock)
+STFX,STFX,St. Francis Xavier University,AUS,1,,from teams.py
+STFX MEN,STFX,St. Francis Xavier University,AUS,1,,from pdfA_common
+STFX WOMEN,STFX,St. Francis Xavier University,AUS,1,,from pdfA_common
+STFX X MEN,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+STFX X WOMEN,STFX,St. Francis Xavier University,AUS,1,,from merge-step
+STMU,STMA,Saint Mary's University,AUS,1,us_meet_unsafe,from teams.py
+STU,STTH,St. Thomas University,AUS,1,us_meet_unsafe,from teams.py
+STU MENS,STTH,St. Thomas University,AUS,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2015 StFX invitational)
+THOMPSON RIVERS,TRU,Thompson Rivers University,CW,1,,from merge-step
+THOMPSON RIVERS UNIV BC,TRU,Thompson Rivers University,CW,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2014 Western Washington Classic)
+THOMPSON RIVERS UNIVERSITY,TRU,Thompson Rivers University,CW,1,,from merge-step
+THOMPSON RIVERS WOLFPACK,TRU,Thompson Rivers University,CW,1,,from merge-step
+TMU,RYER,Toronto Metropolitan (Ryerson),OUA,1,,from teams.py
+TORONTO,TORO,University of Toronto,OUA,1,,from teams.py
+TORONTO METROPOLITAN,RYER,Toronto Metropolitan (Ryerson),OUA,1,,from teams.py
+TORONTO METROPOLITAN BOLD,RYER,Toronto Metropolitan (Ryerson),OUA,1,,from teams.py
+TORONTO VARSITY BLUE,TORO,University of Toronto,OUA,1,,from pdfA_common
+TORONTO VARSITY BLUES,TORO,University of Toronto,OUA,1,,from teams.py
+TORONTO VARSITYBLUES,TORO,University of Toronto,OUA,1,,from merge-step
+TORONTOVARSITYBLUES,TORO,University of Toronto,OUA,1,,from merge-step
+TRENT,TREN,Trent University,OUA,1,,from teams.py
+TRENT EXCALABUR,TREN,Trent University,OUA,1,,"from backfill merge (2010-13); misspelt mascot, 2013 OUA champs"
+TRENT EXCALIBUR,TREN,Trent University,OUA,1,,from teams.py
+TRENT UNIVERSITY,TREN,Trent University,OUA,1,,from teams.py
+TRINITY COLLEGE,,,,0,,"from backfill merge (2010-13); Trinity College (Hartford, NCAA D3) at the 2013 Rouge et Or; not Trinity Western"
+TRINITY WESTERN,TRIN,Trinity Western University,CW,1,,from teams.py
+TRINITY WESTERN SPARTANS,TRIN,Trinity Western University,CW,1,,from teams.py
+TRINITY WESTERN UNIV,TRIN,Trinity Western University,CW,1,,from pdfA_common
+TRINITY WESTERN UNIV BC,TRIN,Trinity Western University,CW,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2014 Western Washington Classic)
+TRINITY WESTERN UNIVERSITY,TRIN,Trinity Western University,CW,1,,from teams.py
+TRINITYWESTERNSPARTANS,TRIN,Trinity Western University,CW,1,,from backfill merge (2010-13); parser local short form
+TRINITYWESTERNSPARTN,TRIN,Trinity Western University,CW,1,,"from backfill merge (2010-13); squashed name, 2012 CIS"
+TRINITYWSTRNSPARTANS,TRIN,Trinity Western University,CW,1,,"from backfill merge (2010-13); squashed name, 2013 CIS"
+TROIS RIVIERES,,,,,,from backfill merge (2010-13); ambiguous: UQTR or Cegep de Trois-Rivieres (collegial races are handled by -col); team inferred per athlete from same-season races
+TRU,TRU,Thompson Rivers University,CW,1,us_meet_unsafe,from merge-step
+TRU WOLFPACK,TRU,Thompson Rivers University,CW,1,,from merge-step
+TWU,TRIN,Trinity Western University,CW,1,us_meet_unsafe,from teams.py
+U ALBERTA,ALBE,University of Alberta,CW,1,,from pdfA_common
+U CAL ATHLETICS,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+U CAL DINOS,CALG,University of Calgary,CW,1,,from merge-step
+U CALGARY,CALG,University of Calgary,CW,1,,from pdfA_common
+U CARLETON,CARL,Carleton University,RSEQ,1,,from pdfA_common
+U CONCORDIA,CONC,Concordia University,RSEQ,1,,from pdfA_common
+U DE M,,,,,,from merge-step; ambiguous: Montreal or Moncton; team inferred per athlete from same-season races
+U DE M AIGLES BLEUS,MONC,Université de Moncton,AUS,1,,from pdfA_common
+U DE MONCTON,MONC,Université de Moncton,AUS,1,,from html_common
+U DE MONCTON AIGLES BLEUS,MONC,Université de Moncton,AUS,1,,from merge-step
+U DE SHERBROOKE,SHER,Université de Sherbrooke,RSEQ,1,,from html_common
+U LAVAL,LAVA,Université Laval,RSEQ,1,,from teams.py
+U MB BISONS,MANI,University of Manitoba,CW,1,,from merge-step
+U MCGILL,MCGI,McGill University,RSEQ,1,,from pdfA_common
+U N B,UNB,University of New Brunswick,AUS,1,,from html_common
+U OF,,,,,,from merge-step; ambiguous: truncation; team inferred per athlete from same-season races
+U OF A,ALBE,University of Alberta,CW,1,us_meet_unsafe,from pdfA_common
+U OF A BEARS,ALBE,University of Alberta,CW,1,,from merge-step
+U OF A PANDAS,ALBE,University of Alberta,CW,1,,from merge-step
+U OF ALBERTA,ALBE,University of Alberta,CW,1,,from pdfA_common
+U OF C,CALG,University of Calgary,CW,1,us_meet_unsafe,from merge-step
+U OF C ATHLE,,,,0,,"University of Calgary athletics club (truncated), not the Dinos; the Stewart Cup meet rule in src/teams.py is overridden by data/ref/team_meet_aliases.csv"
+U OF C ATHLETIC,,,,0,,"University of Calgary athletics club (truncated), not the Dinos"
+U OF C ATHLETICS,,,,0,,"University of Calgary athletics club, not the Dinos varsity team"
+U OF C ATHLETICS CLUB,,,,0,,"University of Calgary athletics club, not the Dinos"
+U OF C DINOS,CALG,University of Calgary,CW,1,,from merge-step
+U OF CALGARY,CALG,University of Calgary,CW,1,,from pdfA_common
+U OF GUELPH,GUEL,University of Guelph,OUA,1,,from html_common
+U OF L,LETH,University of Lethbridge,CW,1,us_meet_unsafe,from merge-step
+U OF LETHBRIDGE,LETH,University of Lethbridge,CW,1,,from merge-step
+U OF M,MANI,University of Manitoba,CW,1,us_meet_unsafe,from html_common
+U OF M BISONS,MANI,University of Manitoba,CW,1,,from merge-step
+U OF MANITOBA,MANI,University of Manitoba,CW,1,,from pdfA_common
+U OF OTTAWA,OTTA,University of Ottawa,OUA,1,,from html_common
+U OF R,REGI,University of Regina,CW,1,us_meet_unsafe,from merge-step
+U OF R COUGARS,REGI,University of Regina,CW,1,,from merge-step
+U OF REGINA,REGI,University of Regina,CW,1,,from pdfA_common
+U OF S,SASK,University of Saskatchewan,CW,1,us_meet_unsafe,from merge-step
+U OF S A,SASK,University of Saskatchewan,CW,1,us_meet_unsafe,from backfill merge (2010-13); Saskatchewan A squad
+U OF S B,SASK,University of Saskatchewan,CW,1,us_meet_unsafe,from backfill merge (2010-13); Saskatchewan B squad
+U OF S GREEN,SASK,University of Saskatchewan,CW,1,us_meet_unsafe,from backfill merge (2010-13); Saskatchewan green squad
+U OF S HUSKIES,SASK,University of Saskatchewan,CW,1,,from merge-step
+U OF S WHITE,SASK,University of Saskatchewan,CW,1,us_meet_unsafe,from backfill merge (2010-13); Saskatchewan white squad
+U OF SASKATCHEWAN,SASK,University of Saskatchewan,CW,1,,from pdfA_common
+U OF T,TORO,University of Toronto,OUA,1,,from teams.py
+U OF T VARSITY BLUES,TORO,University of Toronto,OUA,1,,from merge-step
+U OF TORONTO,TORO,University of Toronto,OUA,1,,from html_common
+U OF VICTORIA,VICT,University of Victoria,CW,1,,from pdfA_common
+U OF WATERLOO,WATE,University of Waterloo,OUA,1,,from html_common
+U OF WESTERN ONTARIO,WEST,Western University,OUA,1,,from html_common
+U OF WINDSOR,WIND,University of Windsor,OUA,1,,from html_common
+U OTTAWA,OTTA,University of Ottawa,OUA,1,,from merge-step
+U P E I,UPEI,University of Prince Edward Island,AUS,1,,from html_common
+U P E I PANTHERS,UPEI,University of Prince Edward Island,AUS,1,,from html_common
+U PEI,UPEI,University of Prince Edward Island,AUS,1,,from html_common
+U Q A 3 RIVIERES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from merge-step
+U Q A C,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from merge-step
+U Q A CHICOUTIMI,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from merge-step
+U Q A M,UQAM,UQAM Citadins,RSEQ,1,,from merge-step
+U Q A MONTREAL,UQAM,UQAM Citadins,RSEQ,1,,from merge-step
+U Q A RIMOUSKI,UQAR,Université du Québec à Rimouski,RSEQ,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 'U Q à Rimouski' at 2017 Vert & Or)
+U Q T R,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from merge-step
+U QUEBEC A CHICOUTIMI,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from pdfA_common
+U QUEBEC A MONTRE,UQAM,UQAM Citadins,RSEQ,1,,from pdfA_common
+U QUEBEC A MONTREAL,UQAM,UQAM Citadins,RSEQ,1,,from pdfA_common
+U QUEBEC A RIMOUSKI,UQAR,Université du Québec à Rimouski,RSEQ,1,,from merge-step
+U QUEBEC A TROIS RIVIE,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from pdfA_common
+U QUEBEC A TROIS RIVIERES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from pdfA_common
+U QUEBEC EN OUTAOUAIS,UQO,Université du Québec en Outaouais,RSEQ,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2014 RSEQ champs)
+U QUEBEC RIMOUSKI,UQAR,Université du Québec à Rimouski,RSEQ,1,,from merge-step
+U QUENNS,QUEE,Queen's University,OUA,1,,"from backfill merge (2010-13); typo, 2011 CIS champs"
+U REG COUGARS,REGI,University of Regina,CW,1,,from merge-step
+U SHERBROOKE,SHER,Université de Sherbrooke,RSEQ,1,,from pdfA_common
+U SK HUSKIES,SASK,University of Saskatchewan,CW,1,,from merge-step
+U TRINITY WESTER,TRIN,Trinity Western University,CW,1,,"from backfill merge (2010-13); truncation, 2011 CIS"
+U UDEM,UdeM,Université de Montréal,RSEQ,1,,from pdfA_common
+U VIC,VICT,University of Victoria,CW,1,,from merge-step
+U VICTORIA,VICT,University of Victoria,CW,1,,from pdfA_common
+U WESTRN ONTARIO,WEST,Western University,OUA,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2013 Louisville)
+UAA,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UALBERTA,ALBE,University of Alberta,CW,1,,from backfill merge (2010-13); parser local short form
+UBC,UBC,University of British Columbia,CW,1,,from teams.py
+UBC OKANAGAN,UBCO,UBC Okanagan,CW,1,,from teams.py
+UBC OKANAGAN HEAT,UBCO,UBC Okanagan,CW,1,,from teams.py
+UBC T BIRDS,UBC,University of British Columbia,CW,1,,from merge-step
+UBC TBIRDS,UBC,University of British Columbia,CW,1,,from merge-step
+UBC THUNDERBIRDS,UBC,University of British Columbia,CW,1,,from teams.py
+UBCO,UBCO,UBC Okanagan,CW,1,,from teams.py
+UBCO HEAT,UBCO,UBC Okanagan,CW,1,,from pdfA_common
+UBCT,UBC,University of British Columbia,CW,1,,from merge-step
+UCAC,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UCAL,CALG,University of Calgary,CW,1,us_meet_unsafe,from merge-step
+UCAL DINOS,CALG,University of Calgary,CW,1,,from merge-step
+UDEM,UdeM,Université de Montréal,RSEQ,1,,from teams.py
+UDEM CARABINS,UdeM,Université de Montréal,RSEQ,1,,from merge-step
+UDM,,,,,,from backfill merge (2010-13); ambiguous outside the Atlantic (Montreal or Moncton); in Atlantic meets the region rule gives Moncton; the 2012 Vic Matthews 'UDM' runners are Moncton athletes and resolve from their AUS races
+UMONCTON,MONC,Université de Moncton,AUS,1,,from backfill merge (2010-13); 2012 AUS champs
+UNA,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UNATTACHED,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UNB,UNB,University of New Brunswick,AUS,1,us_meet_unsafe,from teams.py
+UNB FREDERICTON,UNB,University of New Brunswick,AUS,1,,from pdfA_common
+UNB REDS,UNB,University of New Brunswick,AUS,1,,from teams.py
+UNB VARSITY REDS,UNB,University of New Brunswick,AUS,1,,from pdfA_common
+UNI TROIS RIVIERES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from merge-step
+UNIV DE MONCTON,MONC,Université de Moncton,AUS,1,,from html_common
+UNIV DE MONTREAL,UdeM,Université de Montréal,RSEQ,1,,from pdfA_common
+UNIV DU QC A RIMOUSKI,UQAR,Université du Québec à Rimouski,RSEQ,1,,from merge-step
+UNIV DU QC EN OUTAOUAIS,UQO,Université du Québec en Outaouais,RSEQ,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2015 RSEQ champs)
+UNIV OF,,,,,,from merge-step; ambiguous: truncation; team inferred per athlete from same-season races
+UNIV OF ALBERT,ALBE,University of Alberta,CW,1,,from pdfA_common
+UNIV OF ALBERTA,ALBE,University of Alberta,CW,1,,from pdfA_common
+UNIV OF BRITISH COLUMBIA,UBC,University of British Columbia,CW,1,,from merge-step
+UNIV OF CALGARY,CALG,University of Calgary,CW,1,,from html_common
+UNIV OF MANITOBA,MANI,University of Manitoba,CW,1,,from merge-step
+UNIV OF OTTAWA,OTTA,University of Ottawa,OUA,1,,from pdfA_common
+UNIV OF TORONT,TORO,University of Toronto,OUA,1,,from pdfA_common
+UNIV OF TORONTO,TORO,University of Toronto,OUA,1,,from pdfA_common
+UNIV OF VICTORIA,VICT,University of Victoria,CW,1,,from merge-step 29 Nov 2026 (M1 team alias audit; explicit 'Univ. of' so safe at US meets; 2013 Charles Bowles)
+UNIV OF WATERLOO,WATE,University of Waterloo,OUA,1,,from pdfA_common
+UNIV OF WESTERN ONTARIO,WEST,Western University,OUA,1,,from pdfA_common
+UNIV OF WINDSOR,WIND,University of Windsor,OUA,1,,from html_common
+UNIV TORONTO,TORO,University of Toronto,OUA,1,,from pdfA_common
+UNIV TORONTO TC,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UNIV TROIS RIVIERES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from merge-step
+UNIV VICTORIA BC,VICT,University of Victoria,CW,1,,from pdfA_common
+UNIVERSIT DE MONTR AL,UdeM,Université de Montréal,RSEQ,1,,from html_common
+UNIVERSIT DE SHERBROOKE,SHER,Université de Sherbrooke,RSEQ,1,,from html_common
+UNIVERSIT LAVAL,LAVA,Université Laval,RSEQ,1,,from html_common
+UNIVERSITE,,,,,,from merge-step; ambiguous: truncation; team inferred per athlete from same-season races
+UNIVERSITE D,,,,,,from merge-step; ambiguous: truncation of 'Universite de ...'; team inferred per athlete from same-season races
+UNIVERSITE DE MO,,,,,,from backfill merge (2010-13); ambiguous: Hy-Tek truncation (Montreal or Moncton); Atlantic meets give Moncton by the region rule
+UNIVERSITE DE MONCTON,MONC,Université de Moncton,AUS,1,,from teams.py
+UNIVERSITE DE MONCTON AIGLES BLEUS,MONC,Université de Moncton,AUS,1,,from pdfA_common
+UNIVERSITE DE MONTR,UdeM,Université de Montréal,RSEQ,1,,from pdfA_common
+UNIVERSITE DE MONTRE,UdeM,Université de Montréal,RSEQ,1,,from pdfA_common
+UNIVERSITE DE MONTREAL,UdeM,Université de Montréal,RSEQ,1,,from teams.py
+UNIVERSITE DE MONTREAL CARABINS,UdeM,Université de Montréal,RSEQ,1,,from merge-step
+UNIVERSITE DE SHERBROOKE,SHER,Université de Sherbrooke,RSEQ,1,,from teams.py
+UNIVERSITE DE SHERBROOKE VERT ET OR,SHER,Université de Sherbrooke,RSEQ,1,,from merge-step
+UNIVERSITE DU QUEBEC,,,,,,from merge-step; ambiguous: truncation; team inferred per athlete from same-season races
+UNIVERSITE DU QUEBEC A,,,,,,from merge-step; ambiguous: truncation (UQAM/UQTR/UQAC); team inferred per athlete from same-season races
+UNIVERSITE DU QUEBEC A RIMOUSKI,UQAR,Université du Québec à Rimouski,RSEQ,1,,from merge-step
+UNIVERSITE DU QUEBEC A TROIS RIVIERES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from html_common
+UNIVERSITE DU QUEBEC EN OUTAOUAIS,UQO,Université du Québec en Outaouais,RSEQ,1,,from merge-step
+UNIVERSITE LAVAL,LAVA,Université Laval,RSEQ,1,,from teams.py
+UNIVERSITE LAVAL ROUGE ET OR,LAVA,Université Laval,RSEQ,1,,from merge-step
+UNIVERSITE MCGILL,MCGI,McGill University,RSEQ,1,,from pdfA_common
+UNIVERSITE QUEBEC A MONTREAL,UQAM,UQAM Citadins,RSEQ,1,,from html_common
+UNIVERSITY,,,,,,from merge-step; ambiguous: truncation; team inferred per athlete from same-season races
+UNIVERSITY D,,,,,,from merge-step; ambiguous: Hy-Tek truncation ('University de Moncton' or other); team inferred per athlete from same-season races
+UNIVERSITY DE MONCTON,MONC,Université de Moncton,AUS,1,,from html_common
+UNIVERSITY O,,,,,,from merge-step; ambiguous: Hy-Tek truncation of 'University of ...'; team inferred per athlete from same-season races
+UNIVERSITY OF,,,,,,from merge-step; ambiguous: truncation; team inferred per athlete from same-season races
+UNIVERSITY OF ALBERTA,ALBE,University of Alberta,CW,1,,from teams.py
+UNIVERSITY OF BRITISH COLUMBIA,UBC,University of British Columbia,CW,1,,from html_common
+UNIVERSITY OF CALGARY,CALG,University of Calgary,CW,1,,from teams.py
+UNIVERSITY OF CALGARY DINOS,CALG,University of Calgary,CW,1,,from html_common
+UNIVERSITY OF GUELPH,GUEL,University of Guelph,OUA,1,,from teams.py
+UNIVERSITY OF LETHBRIDGE,LETH,University of Lethbridge,CW,1,,from teams.py
+UNIVERSITY OF MANITOBA,MANI,University of Manitoba,CW,1,,from teams.py
+UNIVERSITY OF MANITOBA BISONS,MANI,University of Manitoba,CW,1,,from merge-step
+UNIVERSITY OF NB,UNB,University of New Brunswick,AUS,1,,from backfill merge (2010-13); parser local short form
+UNIVERSITY OF NEW,UNB,University of New Brunswick,AUS,1,,from merge-step
+UNIVERSITY OF NEW BRUNSWI,UNB,University of New Brunswick,AUS,1,,from merge-step
+UNIVERSITY OF NEW BRUNSWICK,UNB,University of New Brunswick,AUS,1,,from teams.py
+UNIVERSITY OF OTTAWA,OTTA,University of Ottawa,OUA,1,,from teams.py
+UNIVERSITY OF PEI,UPEI,University of Prince Edward Island,AUS,1,,from pdfA_common
+UNIVERSITY OF PRINCE EDWA,UPEI,University of Prince Edward Island,AUS,1,,from merge-step
+UNIVERSITY OF PRINCE EDWARD ISLAND,UPEI,University of Prince Edward Island,AUS,1,,from teams.py
+UNIVERSITY OF REGINA,REGI,University of Regina,CW,1,,from teams.py
+UNIVERSITY OF SASKATCHEWA,SASK,University of Saskatchewan,CW,1,,from merge-step
+UNIVERSITY OF SASKATCHEWAN,SASK,University of Saskatchewan,CW,1,,from teams.py
+UNIVERSITY OF SASKATCHEWAN HUSKIES,SASK,University of Saskatchewan,CW,1,,from merge-step
+UNIVERSITY OF TORONT,TORO,University of Toronto,OUA,1,,from pdfA_common
+UNIVERSITY OF TORONTO,TORO,University of Toronto,OUA,1,,from teams.py
+UNIVERSITY OF TORONTO TRACK CLUB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UNIVERSITY OF VICTORIA,VICT,University of Victoria,CW,1,,from teams.py
+UNIVERSITY OF W,,,,,,from merge-step; ambiguous: truncation (Waterloo/Windsor/Western); team inferred per athlete from same-season races
+UNIVERSITY OF WATERL,WATE,University of Waterloo,OUA,1,,from pdfA_common
+UNIVERSITY OF WATERLOO,WATE,University of Waterloo,OUA,1,,from teams.py
+UNIVERSITY OF WESTERN,WEST,Western University,OUA,1,,from merge-step
+UNIVERSITY OF WESTERN ONT,WEST,Western University,OUA,1,,from html_common
+UNIVERSITY OF WESTERN ONTARIO,WEST,Western University,OUA,1,,from html_common
+UNIVERSITY OF WINDSOR,WIND,University of Windsor,OUA,1,,from teams.py
+UNIVERSITYDE MONCTON,MONC,Université de Moncton,AUS,1,,from merge-step
+UNNATTACHED,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UOF ALBERTA,ALBE,University of Alberta,CW,1,us_meet_unsafe,from pdfA_common
+UOF CALGARY,CALG,University of Calgary,CW,1,,from pdfA_common
+UOF CALGARY ALUMNI,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UOF MANITOBA,MANI,University of Manitoba,CW,1,,from pdfA_common
+UOF REGINA,REGI,University of Regina,CW,1,,from pdfA_common
+UOF SASKATCHEWAN,SASK,University of Saskatchewan,CW,1,,from pdfA_common
+UOFA,ALBE,University of Alberta,CW,1,us_meet_unsafe,from pdfA_common
+UOFA BEARS,ALBE,University of Alberta,CW,1,,from merge-step
+UOFA PANDAS,ALBE,University of Alberta,CW,1,,from merge-step
+UOFC,CALG,University of Calgary,CW,1,us_meet_unsafe,from merge-step
+UOFC ALUMNI NB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UOFC ATHLEITC CLUB,,,,0,,"University of Calgary athletics club (typo in source), not the Dinos"
+UOFC DINOS,CALG,University of Calgary,CW,1,,from merge-step
+UOFM,MANI,University of Manitoba,CW,1,us_meet_unsafe,from merge-step
+UOFM BISONS,MANI,University of Manitoba,CW,1,,from merge-step
+UOFR,REGI,University of Regina,CW,1,us_meet_unsafe,from merge-step
+UOFR COUGARS,REGI,University of Regina,CW,1,,from merge-step
+UOFS,SASK,University of Saskatchewan,CW,1,us_meet_unsafe,from merge-step
+UOFS HUSKIES,SASK,University of Saskatchewan,CW,1,,from merge-step
+UOFT,TORO,University of Toronto,OUA,1,,from teams.py
+UOFT VARSITY BLUES,TORO,University of Toronto,OUA,1,,from merge-step
+UOTTAWA,OTTA,University of Ottawa,OUA,1,,from teams.py
+UPEI,UPEI,University of Prince Edward Island,AUS,1,,from teams.py
+UPEI PANTHERS,UPEI,University of Prince Edward Island,AUS,1,,from pdfA_common
+UQAC,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from teams.py
+UQAC DE L INUK,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from pdfA_common
+UQAC INUK,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from pdfA_common
+UQAC INUKS,UQAC,Université du Québec à Chicoutimi,RSEQ,1,,from merge-step
+UQAM,UQAM,UQAM Citadins,RSEQ,1,,from teams.py
+UQAM CITADINS,UQAM,UQAM Citadins,RSEQ,1,,from html_common
+UQAN,UQAM,UQAM Citadins,RSEQ,1,,"from backfill merge (2010-13); typo, 2011 Plaines d'Abraham (one row)"
+UQAR,UQAR,Université du Québec à Rimouski,RSEQ,1,,from merge-step; not a U SPORTS member; counted under the 28 Nov rule (raced RSEQ university champs); unconfirmed
+UQAR LEVIS,UQAR,Université du Québec à Rimouski,RSEQ,1,,"from backfill merge (2010-13); UQAR Levis campus, 2013 Rouge et Or"
+UQO,UQO,Université du Québec en Outaouais,RSEQ,1,,from merge-step; not a U SPORTS member; counted under the 28 Nov rule (raced Quebec university invitationals); unconfirmed
+UQTR,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from teams.py
+UQTR PATRIOTES,UQTR,Université du Québec à Trois-Rivières,RSEQ,1,,from html_common
+USASK,SASK,University of Saskatchewan,CW,1,,from teams.py
+USASK CLUB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+USASK HUSKIES,SASK,University of Saskatchewan,CW,1,,from pdfA_common
+UTTAWA,OTTA,University of Ottawa,OUA,1,,from merge-step
+UTTC,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UVIC,VICT,University of Victoria,CW,1,,from teams.py
+UVIC TRACK C,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+UVIC VIKES,VICT,University of Victoria,CW,1,,from merge-step
+UWO,WEST,Western University,OUA,1,,from pdfA_common
+UWO TRACK,,,,0,,"from backfill merge (2010-13); Western track club, not the varsity team"
+V O,SHER,Université de Sherbrooke,RSEQ,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 'V&O' = Vert & Or at 2018 Sherbrooke XC open; 19 of 22 names are SHER elsewhere)
+VANCOUVER THUNDERBIRDS,,,,0,,"29 Nov (gap-fill merge): the Vancouver Thunderbirds club, not UBC varsity. Checked every season it appears (BC XC 2012-14 and 2022-23, WWU 2011/2015/2016, TWU Open 2022, Spirit Run 2022, 2024-26 team strings): UBC is listed separately (UBC Thunderbirds / British Columbia) in each of those races. Also stops the prefix rule mapping 'Vancouver Th...' to UBC"
+VARSITY BLUES,TORO,University of Toronto,OUA,1,,from merge-step
+VERT ET OR,SHER,Université de Sherbrooke,RSEQ,1,,from teams.py
+VERT ET OR U DE S,SHER,Université de Sherbrooke,RSEQ,1,,from merge-step
+VICTORIA,VICT,University of Victoria,CW,1,us_meet_unsafe,from teams.py
+VICTORIA VIKES,VICT,University of Victoria,CW,1,,from teams.py
+WARRIORS,,,,,,from merge-step; ambiguous: mascot only; team inferred per athlete from same-season races
+WATERLOO,WATE,University of Waterloo,OUA,1,,from teams.py
+WATERLOO ALUMNI,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WATERLOO RC,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WATERLOO RUNNING CLUB,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WATERLOO WARRIORS,WATE,University of Waterloo,OUA,1,,from teams.py
+WESTERN,WEST,Western University,OUA,1,us_meet_unsafe,from teams.py
+WESTERN ALUM,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WESTERN ALUM EXH,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WESTERN ESPOIR,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WESTERN ESPOIRS,,,,0,,from merge-step; not a U SPORTS team (club / alumni / college / unattached)
+WESTERN MUSTANG,WEST,Western University,OUA,1,,from merge-step
+WESTERN MUSTANGS,WEST,Western University,OUA,1,,from teams.py
+WESTERN ONTARIO,WEST,Western University,OUA,1,,from html_common
+WESTERN REDSHIRT,WEST,Western University,OUA,1,,from merge-step
+WESTERN REDSHIRTS,WEST,Western University,OUA,1,,from merge-step
+WESTERN U CAN,WEST,Western University,OUA,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 'Western U. (CAN)' at 2014 Louisville)
+WESTERN UNIV,WEST,Western University,OUA,1,us_meet_unsafe,from pdfA_common
+WESTERN UNIVERSITY,WEST,Western University,OUA,1,,from teams.py
+WILFRED LAURIER,WLAU,Wilfrid Laurier University,OUA,1,,from backfill merge (2010-13); misspelling
+WILFRID LAURIER,WLAU,Wilfrid Laurier University,OUA,1,,from teams.py
+WILFRID LAURIER UNIV,WLAU,Wilfrid Laurier University,OUA,1,,from pdfA_common
+WILFRID LAURIER UNIVERSITY,WLAU,Wilfrid Laurier University,OUA,1,,from teams.py
+WINDSOR,WIND,University of Windsor,OUA,1,us_meet_unsafe,from teams.py
+WINDSOR LANCERS,WIND,University of Windsor,OUA,1,,from teams.py
+WINDSOR ON,WIND,University of Windsor,OUA,1,,from merge-step 29 Nov 2026 (M1 team alias audit; 2011 Sean Earl Lakefront; 13 of 15 names are WIND elsewhere)
+WLU,WLAU,Wilfrid Laurier University,OUA,1,us_meet_unsafe,from html_common
+WOLFPACK,TRU,Thompson Rivers University,CW,1,,from merge-step
+X MEN,STFX,St. Francis Xavier University,AUS,1,,"from backfill merge (2010-13); mascot, 2012 CIS (runner names carry 'ST. FX')"
+X WOMEN,STFX,St. Francis Xavier University,AUS,1,,from backfill merge (2010-13); mascot
+YORK,YORK,York University,OUA,1,us_meet_unsafe,from teams.py
+YORK LIONS,YORK,York University,OUA,1,,from teams.py
+YORK UNIVERSITY,YORK,York University,OUA,1,,from teams.py

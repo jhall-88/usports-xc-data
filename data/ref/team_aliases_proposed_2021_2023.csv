@@ -1,0 +1,39 @@
+team_raw,team_code,is_usports,meet_regex,apply,evidence
+LAV,LAVA,1,,1,3-letter codes on the 2022 RSEQ-AUS interlock and 2023 Rouge et Or sheets; the team-score table on the same sheet lists 'Laval' / 'Laval Rouge-et-Or'
+SHR,SHER,1,,1,same sheets; team table lists 'Sherbrooke' / 'Sherbrooke Vert-et-Or'
+UDM,UdeM,1,interlock-rseq|rouge-et-or|vert-or|vert-et-or,1,Quebec meets only (team table lists 'Montréal'); in Atlantic meets UdeM/UDM stays Moncton via teams.py REGION_OVERRIDES
+CONC,CONC,1,interlock-rseq|rouge-et-or,1,team table lists 'Concordia' / 'Concordia Stingers'
+MCG,MCGI,1,interlock-rseq,1,team table on the 2022 interlock sheet lists McGill
+UQI,UQAC,1,interlock-rseq|rouge-et-or,1,"same athlete (Dufour, Alexis) is UQI at the 2022 interlock and INUK (UQAC) at the 2023 Rouge et Or"
+ALB,ALBE,1,stewart-cup,1,Stewart Cup sheets: CW team codes (ALB/CAL/SASK/MAN/REG) carry Canada West places
+CAL,CALG,1,stewart-cup,1,Stewart Cup CW team code
+SASK,SASK,1,stewart-cup,1,Stewart Cup CW team code
+MAN,MANI,1,stewart-cup,1,Stewart Cup CW team code
+REG,REGI,1,stewart-cup,1,Stewart Cup CW team code
+STMU,,0,stewart-cup,1,"at the Alberta Stewart Cup STMU is St. Mary's University Calgary (ACAC college), not Saint Mary's (Halifax); teams.py maps it to STMA"
+TMU BOLD,RYER,1,,1,Toronto Metropolitan Bold (alias 'TMU' exists; the mascot 'Bold' is not a safe tail in teams.py)
+LAKEHEAD THDERWOLVES,LAKE,1,,1,truncated mascot (same family as the 2018 'LAKEHEAD THUNDRWLVS' gap)
+SHERBROOKEVERT ET OR,SHER,1,,1,missing space in the McGill 2021 printout
+CARABINS DE MONTRÉAL,UdeM,1,,1,McGill 2022 printout
+PATRIOTES DE L'UQTR,UQTR,1,,1,McGill 2021 printout
+CITADINS UQAM,UQAM,1,,1,McGill 2021 printout
+CITADINS DE L'UQAM,UQAM,1,,1,McGill 2022 printout
+INUK DE L'UQAC,UQAC,1,,1,McGill 2021 / Capital 2021 printouts
+PIRANHAS ÉTS,ETS,1,,1,McGill 2022 / Capital 2021 / Vert et Or 2023
+PIRANHAS DE L'ÉTS,ETS,1,,1,McGill 2021 printout
+Dalhousie Tiqers,DALH,1,,1,OCR misread of 'Dalhousie Tigers' (scanned Atlantic Chip sheets)
+Moncton Aiqles Bleu,MONC,1,,1,OCR misread of 'Moncton Aigles Bleu'
+Moncton Aiales Bleu,MONC,1,,1,OCR misread of 'Moncton Aigles Bleu'
+SFX X-Women,STFX,1,,1,Western Invitational 2023 MeetPro team string
+SFX X-Men,STFX,1,,1,Western Invitational 2023 MeetPro team string
+University of To,TORO,1,marauder-bayfront,1,MeetPro truncation at Bayfront 2023; that file's per-team sheets list 'University of Toronto'
+Windsor,WIND,1,live-in-lou|falcon-invitational|emu-fall,1,"US meets found through the Windsor Lancers schedule (golancers.ca), which posted these result files; teams.py treats 'Windsor' as unsafe at US meets"
+RCMR,CMRSJ,0,,0,"Royal Military College Saint-Jean (CMR Saint-Jean). Races RSEQ university meets and the 2022-23 RSEQ championships. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+CMR,CMRSJ,0,,0,"as RCMR. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+CMR SAINT JEAN,CMRSJ,0,,0,"as RCMR. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+CMR DE ST JEAN,CMRSJ,0,,0,"as RCMR. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+CMSJ,CMRSJ,0,,0,"as RCMR. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+REMPARTS CMR S J,CMRSJ,0,,0,"as RCMR (Remparts = CMR Saint-Jean teams). Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+ROYAL MILITARY COLLEGE SAINT JEAN RMC SAINT JEAN,CMRSJ,0,,0,"as RCMR. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+UNBC,UNBC,0,,0,"University of Northern BC at the 2021 TWU Open; not in xc_universities.csv. Rule: counts as U SPORTS in a season only if the team has runners in that season's U SPORTS Nationals; absent from the 2021, 2022 and 2023 Nationals files, so non-U SPORTS for all three seasons"
+TWU,TRIN,1,,0,"already resolved by src/teams.py (no change). Listed for the Nationals rule: Trinity Western has runners in the 2021, 2022 and 2023 Nationals files, so it stays U SPORTS all three seasons"

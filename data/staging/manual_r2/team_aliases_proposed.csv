@@ -1,0 +1,9 @@
+team_raw,team_code,is_usports,meet_regex,apply,evidence
+Victoria,VICT,1,beaver-classic,1,"RunnerSpace school column at the 2012 Beaver Classic; the team link is UVic's group (University of Victoria Track and Field and Cross Country) and the team scores print 'U. of Victoria'"
+University of Manitoba Alumni,,0,,1,alumni entry at the 2012 Ron Pynn (TFRRS team 'University of Manitoba Alumni'; UND printout 'U of Manitoba Alumni'): not a varsity runner
+CÉGEP de Trois-Rivieres (UQTR),UQTR,1,unb-stu-invitational,1,"athletic.net team record at the 2018 UNB AUS/RSEQ interlock varsity races; 9 of 11 men and the women checked race for UQTR at 2018 Rouge et Or / McGill / RSEQ champs"
+STFX St Francis Xavier,STFX,1,unb-stu-invitational,1,athletic.net team name (St. Francis Xavier University)
+St Mary's (Halifax),STMA,1,unb-stu-invitational,1,athletic.net team name; runners are Saint Mary's at the 2018 AUS champs
+U of New Brunswick Fredericton UNB Reds,UNB,1,unb-stu-invitational,1,athletic.net team name; runners are UNB at the 2018 AUS champs
+St. Thomas U (NB),STTH,1,unb-stu-invitational,1,athletic.net team name; runners are STU at the 2018 AUS champs
+Saint Francis Xavier,STFX,1,paul-short-run,1,"Leone team column at the 2022 Paul Short (women's Gold race); StFX news: StFX women raced; distinct from 'Saint Francis (Pa.)'"

@@ -1,0 +1,55 @@
+team_code,team,conference
+ACAD,Acadia University,AUS
+ALBE,University of Alberta,CW
+ALGO,Algoma University,OUA
+BROC,Brock University,OUA
+CALG,University of Calgary,CW
+CAPE,Cape Breton University,AUS
+CARL,Carleton University,RSEQ
+CONC,Concordia University,RSEQ
+DALH,Dalhousie University,AUS
+ETS,École de technologie supérieure,RSEQ
+GUEL,University of Guelph,OUA
+LAKE,Lakehead University,OUA
+LAUR,Laurentian University,OUA
+LAVA,Université Laval,RSEQ
+LETH,University of Lethbridge,CW
+MACE,MacEwan University,CW
+MANI,University of Manitoba,CW
+MCGI,McGill University,RSEQ
+MCMA,McMaster University,OUA
+MEM,Memorial University,AUS
+MONC,Université de Moncton,AUS
+MRU,Mount Royal University,CW
+MTA,Mount Allison University,AUS
+NIPI,Nipissing University,OUA
+OTTA,University of Ottawa,OUA
+QUEE,Queen's University,OUA
+REGI,University of Regina,CW
+RMC,Royal Military College,OUA
+RYER,Toronto Metropolitan (Ryerson),OUA
+SASK,University of Saskatchewan,CW
+SHER,Université de Sherbrooke,RSEQ
+STFX,St. Francis Xavier University,AUS
+STMA,Saint Mary's University,AUS
+STTH,St. Thomas University,AUS
+TORO,University of Toronto,OUA
+TREN,Trent University,OUA
+TRIN,Trinity Western University,CW
+TRU,Thompson Rivers University,CW
+UBC,University of British Columbia,CW
+UBCO,UBC Okanagan,CW
+UNB,University of New Brunswick,AUS
+UPEI,University of Prince Edward Island,AUS
+UQAC,Université du Québec à Chicoutimi,RSEQ
+UQAM,UQAM Citadins,RSEQ
+UQAR,Université du Québec à Rimouski,RSEQ
+UQO,Université du Québec en Outaouais,RSEQ
+UQTR,Université du Québec à Trois-Rivières,RSEQ
+UdeM,Université de Montréal,RSEQ
+VICT,University of Victoria,CW
+WATE,University of Waterloo,OUA
+WEST,Western University,OUA
+WIND,University of Windsor,OUA
+WLAU,Wilfrid Laurier University,OUA
+YORK,York University,OUA

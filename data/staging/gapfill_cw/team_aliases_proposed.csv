@@ -1,0 +1,32 @@
+team_raw,team_code,is_usports,meet_regex,apply,evidence
+Regina,REGI,1,roy-griak|minot|cougar-trot|uofs-open|inland|sled-dog|stewart,1,"bare 'Regina' at US/prairie invitationals = University of Regina Cougars (Regina's own schedule/recaps list these meets; e.g. 2010 Minot file prints 'U of Regina' for the same runners)"
+U of Regina,REGI,1,,1,University of Regina (Minot 2010 Hy-Tek school column)
+U. of Victor,VICT,1,st-martins|western-washington,1,"truncated 'U. of Victoria' in the 2012 St Martin's Hy-Tek school column; UVic's 2012-13 schedule lists the meet"
+Victoria BC,VICT,1,wwu|western-washington,1,"WWU Invitational school column ('Victoria BC' / 'Univ Victoria BC'); UVic schedule"
+Univ Victoria BC,VICT,1,wwu|western-washington,1,WWU 2011 school column
+Victoria,VICT,1,wwu|western-washington|st-martins|bowles|sundodger|stanford,1,bare 'Victoria' at US invitationals = University of Victoria (no other Victoria team in these fields)
+Trinity Western BC,TRIN,1,wwu|western-washington,1,WWU 2010 school column
+Trinity Western Univ BC,TRIN,1,wwu|western-washington,1,WWU 2011 school column
+Univ British Columbia,UBC,1,wwu|western-washington,1,WWU 2011 school column (UBC raced NAIA in 2010-17; code kept so the merge rule decides)
+U of Manitoba Gold,MANI,1,mccubbins,1,Bisons entered as U of Manitoba Gold/Brown teams at the Manitoba age-class provincials
+U of Manitoba Brown,MANI,1,mccubbins,1,as above
+Uof Sask Green,SASK,1,,1,University of Saskatchewan B teams (Green/White) at the U of S Open / Sask provincials
+U of Sask White,SASK,1,,1,as above
+Huskie Bite,SASK,1,uofs-open,0,"team names at the 2010 U of S Open that look like Huskie B squads; unconfirmed (could be Huskie Athletics club teams): apply=0, undecided"
+Huskie Bark,SASK,1,uofs-open,0,as above
+Alberta Bears B,ALBE,1,,1,Golden Bears B squad (team scoring 'Alberta Bears B/C')
+Alberta Bears C,ALBE,1,,1,Golden Bears C squad
+UBC0,UBCO,1,,1,typo for UBCO (UBC Okanagan) in the 2018 UBCO Invitational table
+U of C Athletics,CALG,1,,0,"University of Calgary track club string; same question as UVic Track Club (club vs varsity): apply=0, undecided"
+U of C Athletic,CALG,1,,0,as above (truncated)
+UNIVERSITY OF VICTORIA TR,VICT,1,,0,"UVic Track Club string at BC XC 2010; current rule keeps UVic Track Club non-U SPORTS: apply=0, undecided"
+Uvic Track C,VICT,1,,0,as above (BC XC 2012/2014 parts already in the data)
+U of R,REGI,1,saskatchewan|sask-,1,University of Regina in the Sask provincial result lists ('U of R')
+U of S,SASK,1,saskatchewan|sask-,1,University of Saskatchewan in the Sask provincial result lists ('U of S')
+UofC,CALG,1,jordan-fish,1,University of Calgary code in the 2015 Jordan Fish (ACAC Grand Prix) team column
+URC,REGI,0,cougar-trot,0,"'URC' at the 2010 Cougar Trot is probably the U of R Cougars club/varsity entry (Kelly Wiebe, Regina's top runner, is listed URC); unconfirmed: apply=0"
+U.McGilI,MCGI,1,plaines,1,OCR reads 'U.McGill' as 'U.McGilI' in the 2011 Plaines women's list (team table on the same page: 'U.McGill')
+U.McGill,MCGI,1,plaines,1,2011 Plaines team column
+UBC Thunderbi,UBC,1,bc-cross-country,1,"truncated 'UBC Thunderbirds' in the 2022 BC XC MeetPro team column (team scoring: '1 UBC Thunderbirds'); 'Vancouver Thu' is the Vancouver Thunderbirds club, left non-U SPORTS"
+Vancouver Thu,,0,bc-cross-country,1,"OVERRIDE of data/ref/team_aliases.csv (VANCOUVER THUNDERBIRDS -> UBC, prefix-matched): at BC XC 2022 the team scoring lists 'UBC Thunderbirds' and 'Vancouver Thunderbirds' as separate teams, and the Vancouver Thunderbirds entries are club/post-collegiate runners (e.g. the women's winner and runner-up). Check this alias in the live table too"
+Vancouver Thunderbi,,0,bc-cross-country,1,as above (truncated)
